@@ -1,0 +1,5 @@
+name: { en: Cauliflower, de: Blumenkohl }
+draw: whole white cauliflower with green leaves and one loose floret
+search: categories:"en:cauliflowers"
+grams: { piece: 600 }
+nutrition: { product: "0073296071825", kcal: 28, protein: 1.1, carbs: 5.6, fat: 0, fiber: 2.2 }

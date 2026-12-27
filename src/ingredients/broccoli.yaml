@@ -1,0 +1,4 @@
+name: { en: Broccoli, de: Brokkoli }
+draw: whole green broccoli head with one loose floret
+search: categories:"en:broccoli"
+nutrition: { product: "00173216", kcal: 34, protein: 4.3, carbs: 3.2, fat: 0.6, fiber: 1.9 }

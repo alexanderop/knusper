@@ -1,0 +1,53 @@
+title: { en: Crispy chicken tenders, de: Knusprige Chicken Tenders }
+summary:
+  en: Homemade nuggets for grown-ups. Real chicken, crunchy panko, no deep fryer.
+  de: Selbst gemachte Nuggets für Erwachsene. Echtes Hähnchen, knuspriges Panko, keine Fritteuse.
+source: { name: Feel Good Foodie, url: "https://feelgoodfoodie.net/recipe/air-fryer-chicken-tenders/" }
+image: ./crispy-chicken-tenders.webp
+imagePrompt: Five crunchy golden panko-breaded chicken tenders, one cut open showing juicy white chicken, with a small bowl of yogurt dip, on a white plate
+color: mint
+diet: meat
+servings: 4
+time: { prep: 10, cook: 8 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [8, 12], plate: upper, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: chicken, item: chicken-breast, amount: 680, unit: g, name: { en: "chicken tenders, or breast cut into strips", de: "Hähnchen-Innenfilets oder Brust in Streifen" } }
+  - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: salt, de: Salz } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
+  - { id: egg, item: egg, amount: 1, unit: piece, name: { en: "large egg", de: "großes Ei" } }
+  - { id: panko, item: panko, amount: 60, unit: g, name: { en: panko breadcrumbs, de: Panko-Paniermehl } }
+  - { id: garlic, item: garlic-powder, amount: 1, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: onion, item: onion-powder, amount: 0.5, unit: tsp, name: { en: onion powder, de: Zwiebelpulver } }
+  - { id: paprika, item: paprika, amount: 0.5, unit: tsp, name: { en: paprika powder, de: Paprikapulver } }
+  - { id: oil, item: olive-oil, name: { en: olive oil spray, de: Olivenöl-Spray } }
+steps:
+  - title: { en: Season the chicken, de: Hähnchen würzen }
+    text:
+      en: Pat the chicken dry and season it with the salt and pepper.
+      de: Hähnchen trocken tupfen und mit Salz und Pfeffer würzen.
+    uses: [chicken, salt, pepper]
+  - title: { en: Set up two bowls, de: Zwei Schüsseln vorbereiten }
+    text:
+      en: Whisk the egg in the first bowl. Mix the panko with the garlic, onion, and paprika powder in the second.
+      de: Ei in der ersten Schüssel verquirlen. In der zweiten Panko mit Knoblauch-, Zwiebel- und Paprikapulver mischen.
+    uses: [egg, panko, garlic, onion, paprika]
+  - title: { en: Coat the strips, de: Streifen panieren }
+    text:
+      en: Dip each strip in the egg, then press it into the panko on all sides.
+      de: Jeden Streifen erst ins Ei tauchen, dann rundum ins Panko drücken.
+  - title: { en: First side, de: Erste Seite }
+    text:
+      en: Put the crisper plate in the upper position. Lay the strips on it without touching and spray them with oil.
+      de: Crisper-Platte in die obere Position einsetzen. Streifen mit Abstand darauflegen und mit Öl einsprühen.
+    uses: [oil]
+    temp: 200
+    timer: 4
+  - title: { en: Flip and finish, de: Wenden und fertig garen }
+    text:
+      en: Turn the strips over. They are done when they are golden and reach 74 °C inside. Thick strips need up to 4 minutes more.
+      de: Streifen wenden. Sie sind fertig, wenn sie goldbraun sind und innen 74 °C erreichen. Dicke Streifen brauchen bis zu 4 Minuten länger.
+    temp: 200
+    timer: 4

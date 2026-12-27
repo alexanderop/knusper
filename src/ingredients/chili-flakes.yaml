@@ -1,5 +1,5 @@
 name: { en: Chili flakes, de: Chiliflocken }
 draw: small heap of red chili flakes with seeds
 search: dried chilli flakes
-grams: { tsp: 1.5 }
+grams: { tsp: 1.5, pinch: 0.2 }
 nutrition: { product: "9555114007403", kcal: 387, protein: 15.6, carbs: 57.4, fat: 10.5, fiber: 0 }

@@ -1,0 +1,6 @@
+name: { en: Lemon, de: Zitrone }
+draw: whole yellow lemon next to a cut half
+search: lemon juice
+per: 100 ml
+grams: { tsp: 5, tbsp: 15 }
+nutrition: { product: "4007415025044", kcal: 23, protein: 0.5, carbs: 5, fat: 0, fiber: 0.5 }

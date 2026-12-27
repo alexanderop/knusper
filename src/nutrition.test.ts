@@ -31,6 +31,11 @@ describe('sumNutrition', () => {
     expect(perPerson.kcal).toBeCloseTo(28);
   });
 
+  it('counts only the edible part of a gram', () => {
+    const { perPerson } = sumNutrition([{ id: 'feta', item: { id: 'feta' }, amount: 100, unit: 'g', grams: 0.5 }], 1, foods);
+    expect(perPerson.kcal).toBeCloseTo(138);
+  });
+
   it('lists ingredients without an amount, unless they have no calories', () => {
     const { uncounted } = sumNutrition(
       [

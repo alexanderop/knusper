@@ -65,6 +65,7 @@ h3 {
   line-height: 0.92;
   letter-spacing: -0.01em;
   text-wrap: balance;
+  overflow-wrap: anywhere;
 }
 
 a {
@@ -299,7 +300,7 @@ ui-segmented-control-indicator[data-activation-direction='none'] {
   display: flex;
   flex-direction: column;
   height: 100%;
-  padding: 1.75rem var(--gutter) 0.5rem;
+  padding: 1.75rem min(var(--gutter), 2.25rem) 0.5rem;
   overflow: hidden;
   text-decoration: none;
 }
@@ -309,7 +310,7 @@ ui-segmented-control-indicator[data-activation-direction='none'] {
 }
 
 .recipes h2 {
-  font-size: clamp(3rem, 13vw, 4rem);
+  font-size: clamp(2.5rem, 13vw, 3.5rem);
 }
 
 .tile-facts {
@@ -389,7 +390,7 @@ ui-segmented-control-indicator[data-activation-direction='none'] {
 }
 
 .recipe-head h1 {
-  font-size: clamp(3.75rem, 17vw, 8rem);
+  font-size: clamp(2.75rem, 16vw, 7.5rem);
 }
 
 .recipe-intro > p {
@@ -492,6 +493,7 @@ ui-toast[data-ending-style] {
 
 .recipe-body {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 3rem;
   padding: 2.5rem var(--gutter) 9rem;
   border-radius: 2rem 2rem 0 0;
@@ -573,6 +575,8 @@ ui-toast[data-ending-style] {
 .ingredient-text {
   display: grid;
   min-width: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   line-height: 1.3;
 }
 

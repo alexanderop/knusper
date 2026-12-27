@@ -1,0 +1,54 @@
+title: { en: Potato wedges, de: Kartoffelecken }
+summary:
+  en: Crisp outside, fluffy inside. A short bath in hot water is the trick.
+  de: Außen knusprig, innen weich. Der Trick ist ein kurzes Bad in heißem Wasser.
+source: { name: Well Plated, url: "https://www.wellplated.com/air-fryer-potato-wedges/" }
+image: ./potato-wedges.webp
+imagePrompt: A pile of crispy golden-brown potato wedges with skin on and coarse salt, on a pale blue plate
+color: tomato
+diet: vegan
+servings: 4
+time: { prep: 15, rest: 10, cook: 30 }
+method: airFryer
+temp: 200
+course: side
+ninja: { minutes: [30, 35], plate: lower, peoplePerDrawer: 4, basis: chart }
+ingredients:
+  - { id: potatoes, item: potato, amount: 680, unit: g, name: { en: floury potatoes, de: mehligkochende Kartoffeln } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tbsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: salt, item: salt, amount: 1, unit: tsp, name: { en: coarse salt, de: grobes Salz } }
+  - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+steps:
+  - title: { en: Cut the wedges, de: Ecken schneiden }
+    text:
+      en: Scrub the potatoes and leave the skin on. Cut them lengthwise into wedges about 1.5 cm thick.
+      de: Kartoffeln abbürsten und die Schale dranlassen. Längs in etwa 1,5 cm dicke Ecken schneiden.
+    uses: [potatoes]
+  - title: { en: Rinse and soak, de: Abspülen und einweichen }
+    text:
+      en: Rinse the wedges in cold water until it stays clear. Then cover them with very hot tap water. This removes starch and makes them crisp.
+      de: Ecken in kaltem Wasser abspülen, bis es klar bleibt. Dann mit sehr heißem Leitungswasser bedecken. Das entfernt Stärke und macht sie knusprig.
+    timer: 10
+  - title: { en: Dry and season, de: Trocknen und würzen }
+    text:
+      en: Drain the wedges and dry them very well in a kitchen towel. Toss them with the oil, salt, and garlic powder.
+      de: Ecken abgießen und in einem Küchentuch sehr gut trocknen. Mit Öl, Salz und Knoblauchpulver mischen.
+    uses: [oil, salt, garlic]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the lower position and add the wedges. They may overlap a little.
+      de: Crisper-Platte in die untere Position einsetzen und die Ecken darauf verteilen. Sie dürfen sich etwas überlappen.
+    temp: 200
+    timer: 10
+  - title: { en: Toss once, de: Einmal wenden }
+    text:
+      en: Toss the wedges well with tongs and keep cooking.
+      de: Ecken mit einer Zange gut durchmischen und weitergaren.
+    temp: 200
+    timer: 10
+  - title: { en: Toss and crisp, de: Wenden und knusprig garen }
+    text:
+      en: Toss again and cook until golden brown. A full drawer needs up to 5 minutes more. Salt lightly and eat hot.
+      de: Noch einmal wenden und goldbraun garen. Eine volle Schublade braucht bis zu 5 Minuten länger. Leicht salzen und heiß essen.
+    temp: 200
+    timer: 10

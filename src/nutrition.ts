@@ -15,7 +15,7 @@ interface Ingredient {
   item: { id: string };
   amount?: number | undefined;
   unit?: Unit | undefined;
-  /** Weight of one unit when it differs from the food's own. */
+  /** Edible weight of one unit when it differs from the food's own. Below 1 for a gram of meat with bones. */
   grams?: number | undefined;
 }
 
@@ -35,7 +35,7 @@ const scale = (nutrition: Nutrition, factor: number): Nutrition => ({
 
 function gramsOf({ item, amount, unit, grams }: Ingredient, food: Food): number | undefined {
   if (amount === undefined || unit === undefined) return undefined;
-  const perUnit = unit === 'g' ? 1 : (grams ?? food.grams[unit]);
+  const perUnit = grams ?? (unit === 'g' ? 1 : food.grams[unit]);
   if (perUnit === undefined) throw new Error(`Add the weight of one "${unit}" to "grams" in src/ingredients/${item.id}.yaml`);
   return amount * perUnit;
 }

@@ -6,6 +6,16 @@ import { methods } from './i18n';
 import { fitsCalories } from './nutrition';
 import { colors } from './palette';
 
+const MAX_TITLE_WORD = 14;
+const titleText = z
+  .string()
+  .min(1)
+  .refine(
+    (title) => title.split(/[\s-]/u).every((word) => word.length <= MAX_TITLE_WORD),
+    `title words over ${MAX_TITLE_WORD} letters do not fit on a phone`,
+  );
+const title = z.strictObject({ en: titleText, de: titleText });
+
 /** Every text exists in both languages. A missing translation fails the build. */
 const text = z.strictObject({ en: z.string().min(1), de: z.string().min(1) });
 const celsius = z.number().int().min(40).max(300);
@@ -42,7 +52,7 @@ const recipes = defineCollection({
   schema: ({ image }) =>
     z
       .strictObject({
-        title: text,
+        title,
         summary: text,
         source: z.strictObject({ name: z.string(), url: z.url() }),
         image: image(),
@@ -74,7 +84,7 @@ const recipes = defineCollection({
               item: reference('ingredients'),
               amount: z.number().positive().optional(),
               unit: z.enum(units).optional(),
-              /** Weight of one unit when it differs from the ingredient file, for example a large onion. */
+              /** Edible weight of one unit when it differs from the ingredient file, for example a large onion or meat with bones. */
               grams: z.number().positive().optional(),
               name: text,
             })

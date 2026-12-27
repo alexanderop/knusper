@@ -1,0 +1,52 @@
+title: { en: Spiced cauliflower bites, de: Würzige Blumenkohl-Bites }
+summary:
+  en: Browned edges, paprika, and cumin. Snack them like wings.
+  de: Gebräunte Ränder, Paprika und Kreuzkümmel. Zum Snacken wie Wings.
+source: { name: Feel Good Foodie, url: "https://feelgoodfoodie.net/recipe/air-fryer-cauliflower/" }
+image: ./spiced-cauliflower.webp
+imagePrompt: Roasted cauliflower florets with browned crisp edges and orange paprika spice, two lemon wedges, in a shallow navy ceramic bowl
+color: lilac
+diet: vegan
+servings: 4
+time: { prep: 8, cook: 15 }
+method: airFryer
+temp: 200
+course: side
+ninja: { minutes: [15, 17], plate: lower, peoplePerDrawer: 4, basis: chart }
+ingredients:
+  - { id: cauliflower, item: cauliflower, amount: 1, unit: piece, name: { en: "small cauliflower (about 600 g)", de: "kleiner Blumenkohl (etwa 600 g)" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: paprika, item: paprika, amount: 0.5, unit: tsp, name: { en: paprika powder, de: Paprikapulver } }
+  - { id: cumin, item: cumin, amount: 0.5, unit: tsp, name: { en: ground cumin, de: gemahlener Kreuzkümmel } }
+  - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: salt, de: Salz } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
+  - { id: lemon, item: lemon, name: { en: lemon wedges, de: Zitronenspalten } }
+steps:
+  - title: { en: Cut into florets, de: In Röschen teilen }
+    text:
+      en: Cut the cauliflower into florets about 2 cm wide. Equal pieces brown evenly.
+      de: Blumenkohl in etwa 2 cm große Röschen teilen. Gleich große Stücke bräunen gleichmäßig.
+    uses: [cauliflower]
+  - title: { en: Season, de: Würzen }
+    text:
+      en: Toss the florets with the oil and spices until they are coated all over.
+      de: Röschen mit Öl und Gewürzen mischen, bis sie rundum überzogen sind.
+    uses: [oil, paprika, cumin, garlic, salt, pepper]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the lower position and spread the florets on it in one layer.
+      de: Crisper-Platte in die untere Position einsetzen und die Röschen in einer Lage darauf verteilen.
+    temp: 200
+    timer: 8
+  - title: { en: Shake and brown, de: Schütteln und bräunen }
+    text:
+      en: Shake the drawer well. Cook until the edges are brown and a fork goes in easily, up to 2 minutes more if needed.
+      de: Schublade kräftig schütteln. Garen, bis die Ränder braun sind und eine Gabel leicht hineingeht, bei Bedarf bis zu 2 Minuten länger.
+    temp: 200
+    timer: 7
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Squeeze lemon over the florets and eat them right away.
+      de: Zitrone über die Röschen pressen und sofort essen.
+    uses: [lemon]

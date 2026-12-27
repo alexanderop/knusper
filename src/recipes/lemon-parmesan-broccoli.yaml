@@ -1,0 +1,47 @@
+title: { en: Lemon parmesan broccoli, de: Zitronen-Parmesan-Brokkoli }
+summary:
+  en: The fastest side here. Crisp tips, fresh lemon, and a little cheese.
+  de: Die schnellste Beilage hier. Knusprige Spitzen, frische Zitrone und etwas Käse.
+source: { name: Well Plated, url: "https://www.wellplated.com/air-fryer-broccoli/" }
+image: ./lemon-parmesan-broccoli.webp
+imagePrompt: Roasted bright green broccoli florets with crisp browned tips, grated parmesan, chili flakes and lemon zest, in a shallow white bowl
+color: pink
+diet: vegetarian
+servings: 3
+time: { prep: 5, cook: 12 }
+method: airFryer
+temp: 200
+course: side
+ninja: { minutes: [12, 14], plate: lower, peoplePerDrawer: 2, basis: chart }
+ingredients:
+  - { id: broccoli, item: broccoli, amount: 450, unit: g, name: { en: broccoli florets, de: Brokkoliröschen } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tbsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: coarse salt, de: grobes Salz } }
+  - { id: garlic, item: garlic-powder, amount: 0.25, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
+  - { id: lemon, item: lemon, amount: 1, unit: tbsp, name: { en: "lemon juice, plus a little zest", de: "Zitronensaft und etwas Schale" } }
+  - { id: parmesan, item: parmesan, amount: 2, unit: tbsp, name: { en: "grated parmesan (or a vegetarian hard cheese)", de: "geriebener Parmesan (oder vegetarischer Hartkäse)" } }
+  - { id: chili, item: chili-flakes, amount: 1, unit: pinch, name: { en: chili flakes, de: Chiliflocken } }
+steps:
+  - title: { en: Season the broccoli, de: Brokkoli würzen }
+    text:
+      en: Cut the broccoli into florets of about 2.5 cm. Toss them with the oil, salt, garlic powder, and pepper.
+      de: Brokkoli in etwa 2,5 cm große Röschen teilen. Mit Öl, Salz, Knoblauchpulver und Pfeffer mischen.
+    uses: [broccoli, oil, salt, garlic, pepper]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the lower position and spread the florets on it.
+      de: Crisper-Platte in die untere Position einsetzen und die Röschen darauf verteilen.
+    temp: 200
+    timer: 6
+  - title: { en: Shake and crisp, de: Schütteln und knusprig garen }
+    text:
+      en: Shake the drawer and look early, because the tips burn fast. Thick stems need up to 2 minutes more.
+      de: Schublade schütteln und früh nachsehen, denn die Spitzen verbrennen schnell. Dicke Stiele brauchen bis zu 2 Minuten länger.
+    temp: 200
+    timer: 6
+  - title: { en: Finish, de: Abschmecken }
+    text:
+      en: Toss the hot broccoli with the lemon, parmesan, and chili flakes in a bowl.
+      de: Heißen Brokkoli in einer Schüssel mit Zitrone, Parmesan und Chiliflocken mischen.
+    uses: [lemon, parmesan, chili]

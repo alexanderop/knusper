@@ -22,6 +22,7 @@ A static Astro site for any kind of meal, not only air fryer recipes. Each recip
 - Keep `servings` and all amounts as in the source. The site converts them and starts at 2 people.
 - Never write calories into a recipe. They are calculated from the ingredients, so give every ingredient with calories an amount if the source has one.
 - Raw, cooked, dried, and canned foods are different ingredients, because their calories differ.
+- For meat with bones, set `grams` on the recipe ingredient to the edible share of a gram, such as `grams: 0.55` for wings.
 - In step texts, avoid totals that change with the number of people.
 - Use metric units and °C (400 °F = 200 °C, 380 °F = 195 °C, 375 °F = 190 °C, 360 °F = 180 °C).
 - One action per step. Give a step a `timer` (minutes) when the cook has to wait. Shaking or flipping starts a new step.
@@ -30,6 +31,7 @@ A static Astro site for any kind of meal, not only air fryer recipes. Each recip
 - `method` is the main way of cooking: `airFryer`, `oven`, `stove`, or `noCook`. `temp` is its main temperature; leave it out for `stove` and `noCook`.
 - `time.rest` is soaking, marinating, or chilling. Leave out `time.cook` when nothing is cooked.
 - Quote any text with a comma, colon, or `#` in it.
+- Words in a title have at most 14 letters, so they fit on a phone.
 - `color` is a name from `src/palette.ts`. Pick one that contrasts with the food.
 
 ## The air fryer: Ninja Double Stack XL (SL400)

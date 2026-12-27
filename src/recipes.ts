@@ -27,11 +27,18 @@ export const isFryerRecipe = (recipe: Recipe): recipe is FryerRecipe =>
 
 const allRecipes = await getCollection('recipes');
 
-/** Mains go with sides and the other way round. Snacks stay alone. */
-export function pairingsFor({ data: { course } }: FryerRecipe): FryerRecipe[] {
-  if (course === 'snack') return [];
-  const wanted = course === 'main' ? 'side' : 'main';
-  return allRecipes.filter(isFryerRecipe).filter((recipe) => recipe.data.course === wanted);
+const MAX_PAIRINGS = 4;
+
+/** Mains go with sides and the other way round, closest cooking times first. Snacks stay alone. */
+export function pairingsFor({ data }: FryerRecipe): FryerRecipe[] {
+  if (data.course === 'snack') return [];
+  const wanted = data.course === 'main' ? 'side' : 'main';
+  const difference = (partner: FryerRecipe) => Math.abs(partner.data.ninja.minutes[0] - data.ninja.minutes[0]);
+  return allRecipes
+    .filter(isFryerRecipe)
+    .filter((partner) => partner.data.course === wanted)
+    .toSorted((a, b) => difference(a) - difference(b))
+    .slice(0, MAX_PAIRINGS);
 }
 
 export async function recipePaths() {

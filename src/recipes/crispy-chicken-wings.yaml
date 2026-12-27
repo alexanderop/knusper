@@ -1,0 +1,47 @@
+title: { en: Crispy chicken wings, de: Knusprige Chicken Wings }
+summary:
+  en: Crackling skin with one spoon of oil for the whole batch.
+  de: Krosse Haut mit nur einem Löffel Öl für die ganze Portion.
+source: { name: Feel Good Foodie, url: "https://feelgoodfoodie.net/recipe/air-fryer-chicken-wings/" }
+image: ./crispy-chicken-wings.webp
+imagePrompt: A heap of crispy golden-brown roasted chicken wings and drumettes with paprika seasoning, on a white oval plate
+color: butter
+diet: meat
+servings: 4
+time: { prep: 10, cook: 25 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [25, 40], plate: lower, peoplePerDrawer: 4, basis: chart }
+ingredients:
+  - { id: wings, item: chicken-wings, amount: 680, unit: g, grams: 0.55, name: { en: "chicken wings, split at the joint", de: "Hähnchenflügel, am Gelenk geteilt" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: paprika, item: paprika, amount: 1, unit: tsp, name: { en: paprika powder, de: Paprikapulver } }
+  - { id: garlic, item: garlic-powder, amount: 0.25, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: onion, item: onion-powder, amount: 0.25, unit: tsp, name: { en: onion powder, de: Zwiebelpulver } }
+  - { id: salt, item: salt, amount: 0.75, unit: tsp, name: { en: salt, de: Salz } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
+steps:
+  - title: { en: Dry and season, de: Trocknen und würzen }
+    text:
+      en: Pat the wings very dry, because dry skin gets crisp. Toss them with the oil and all the spices.
+      de: Flügel sehr gut trocken tupfen, denn nur trockene Haut wird knusprig. Mit Öl und allen Gewürzen mischen.
+    uses: [wings, oil, paprika, garlic, onion, salt, pepper]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the lower position. Lay the wings on it skin side down, with a little space between them.
+      de: Crisper-Platte in die untere Position einsetzen. Flügel mit der Hautseite nach unten und etwas Abstand darauflegen.
+    temp: 200
+    timer: 10
+  - title: { en: Flip, de: Wenden }
+    text:
+      en: Turn the wings over. Careful, hot fat collects in the drawer.
+      de: Flügel wenden. Vorsicht, in der Schublade sammelt sich heißes Fett.
+    temp: 200
+    timer: 10
+  - title: { en: Shake and crisp, de: Schütteln und knusprig garen }
+    text:
+      en: Shake the drawer and cook until the skin is brown and crisp and the meat reaches at least 74 °C. A full drawer needs up to 15 minutes more.
+      de: Schublade schütteln und garen, bis die Haut braun und knusprig ist und das Fleisch mindestens 74 °C hat. Eine volle Schublade braucht bis zu 15 Minuten länger.
+    temp: 200
+    timer: 5

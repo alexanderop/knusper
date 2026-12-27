@@ -1,0 +1,4 @@
+name: { en: Chicken wings, de: Hähnchenflügel }
+draw: two raw chicken wings with skin
+search: categories:"en:chicken-wings"
+nutrition: { product: "00552073", kcal: 188, protein: 17.9, carbs: 0, fat: 12.5, fiber: 0 }

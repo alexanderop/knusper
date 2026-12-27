@@ -1,0 +1,41 @@
+title: { en: Smoky chicken thighs, de: Würzige Hähnchenkeulen }
+summary:
+  en: Juicier than breast and hard to overcook. Five spices do all the work.
+  de: Saftiger als Brust und verzeiht auch ein paar Minuten zu viel. Fünf Gewürze machen die ganze Arbeit.
+source: { name: Feel Good Foodie, url: "https://feelgoodfoodie.net/recipe/air-fryer-chicken-thighs/" }
+image: ./smoky-chicken-thighs.webp
+imagePrompt: Three roasted boneless skinless chicken thighs with a deep red-brown paprika crust and crisp edges, a few parsley leaves, on a white plate
+color: sky
+diet: meat
+servings: 4
+time: { prep: 10, cook: 16 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [16, 18], plate: upper, peoplePerDrawer: 3, basis: chart }
+ingredients:
+  - { id: chicken, item: chicken-thigh, amount: 900, unit: g, name: { en: "boneless, skinless chicken thighs", de: "Hähnchenoberkeulen ohne Haut und Knochen" } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: paprika, item: paprika, amount: 1.5, unit: tsp, name: { en: paprika powder, de: Paprikapulver } }
+  - { id: garlic, item: garlic-powder, amount: 1, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: cumin, item: cumin, amount: 0.5, unit: tsp, name: { en: ground cumin, de: gemahlener Kreuzkümmel } }
+  - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: salt, de: Salz } }
+  - { id: pepper, item: pepper, amount: 0.5, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
+steps:
+  - title: { en: Season the chicken, de: Hähnchen würzen }
+    text:
+      en: Pat the chicken dry. Mix the oil with all the spices and rub it in on both sides.
+      de: Hähnchen trocken tupfen. Öl mit allen Gewürzen verrühren und beide Seiten damit einreiben.
+    uses: [chicken, oil, paprika, garlic, cumin, salt, pepper]
+  - title: { en: First side, de: Erste Seite }
+    text:
+      en: Put the crisper plate in the upper position. Lay the thighs on it in one layer.
+      de: Crisper-Platte in die obere Position einsetzen. Hähnchen in einer Lage darauflegen.
+    temp: 200
+    timer: 8
+  - title: { en: Flip and finish, de: Wenden und fertig garen }
+    text:
+      en: Turn the thighs over. They are done when the thickest part reaches 74 °C inside. Big pieces need up to 2 minutes more.
+      de: Hähnchen wenden. Es ist fertig, wenn die dickste Stelle innen 74 °C erreicht. Große Stücke brauchen bis zu 2 Minuten länger.
+    temp: 200
+    timer: 8

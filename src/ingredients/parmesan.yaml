@@ -1,0 +1,5 @@
+name: { en: Parmesan, de: Parmesan }
+draw: wedge of hard yellow parmesan cheese with a small heap of grated cheese
+search: categories:"en:parmigiano-reggiano"
+grams: { tbsp: 5 }
+nutrition: { product: "00492539", kcal: 402, protein: 32.4, carbs: 0.5, fat: 29.7, fiber: 0.5 }
