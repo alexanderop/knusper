@@ -1,0 +1,5 @@
+name: { en: White mushrooms, de: Champignons }
+draw: two whole white button mushrooms and one sliced half
+search: fresh white mushrooms
+grams: { piece: 18 }
+nutrition: { product: "2000000126257", kcal: 15.4, protein: 2.2, carbs: 2.3, fat: 0.2, fiber: 0.7 }

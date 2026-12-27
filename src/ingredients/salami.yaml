@@ -1,0 +1,5 @@
+name: { en: Salami, de: Salami }
+draw: fan of five round thin salami slices, red with white fat specks
+search: salami
+grams: { piece: 5 }
+nutrition: { product: "2367289002711", kcal: 360, protein: 21, carbs: 1.5, fat: 30, fiber: 0.1 }

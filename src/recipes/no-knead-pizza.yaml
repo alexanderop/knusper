@@ -1,0 +1,76 @@
+title: { en: No-knead pizza, de: Pizza ohne Kneten }
+summary:
+  en: The dough is a batter that you just pour in. No kneading, no rolling, one pizza per person.
+  de: Der Teig ist flüssig und wird einfach hineingegossen. Kein Kneten, kein Ausrollen, eine Pizza pro Person.
+source: { name: Air Fryer Kitchen (YouTube), url: "https://www.youtube.com/watch?v=PPiLr9oC4n8" }
+image: ./no-knead-pizza.webp
+imagePrompt: A small rustic rectangular pizza with rounded corners, cut into four pieces, with browned bubbling mozzarella, salami slices, red onion slivers and mushroom slices, crisp golden edges, on a round wooden board
+color: lilac
+diet: meat
+# The video names no servings. One pizza fills one drawer and has 65 g of flour, which is a portion for one person.
+servings: 1
+time: { prep: 15, rest: 15, cook: 22 }
+method: airFryer
+temp: 170
+course: main
+ninja: { minutes: [22, 30], plate: upper, peoplePerDrawer: 1, basis: source }
+ingredients:
+  - { id: flour, item: flour, amount: 65, unit: g, name: { en: "wheat flour", de: "Weizenmehl" } }
+  - { id: water, item: water, amount: 60, unit: ml, name: { en: "warm water", de: "warmes Wasser" } }
+  - { id: yeast, item: yeast, amount: 1, unit: g, name: { en: "instant dry yeast", de: "Trockenhefe" } }
+  - { id: sugar, item: sugar, amount: 1, unit: g, name: { en: "sugar", de: "Zucker" } }
+  - { id: salt, item: salt, amount: 1, unit: pinch, grams: 0.3, name: { en: "salt for the dough", de: "Salz für den Teig" } }
+  - { id: oil, item: olive-oil, amount: 0.75, unit: tsp, name: { en: "olive oil for the dough", de: "Olivenöl für den Teig" } }
+  - { id: oil-paper, item: olive-oil, measure: little, name: { en: "olive oil for the paper and your fingers", de: "Olivenöl für Papier und Finger" } }
+  - { id: tomato, item: tomato-passata, amount: 35, unit: g, name: { en: "tomato passata", de: "passierte Tomaten" } }
+  - { id: garlic, item: garlic-powder, measure: toTaste, name: { en: "garlic powder", de: "Knoblauchpulver" } }
+  - { id: oregano, item: oregano, measure: toTaste, name: { en: "dried oregano", de: "getrockneter Oregano" } }
+  - { id: salt-sauce, item: salt, measure: toTaste, name: { en: "salt for the sauce", de: "Salz für die Sauce" } }
+  # The source gives no amount. 100 g is estimated from the video, which shows two full layers of cheese.
+  - { id: mozzarella, item: mozzarella, amount: 100, unit: g, name: { en: "firm mozzarella, grated (estimated)", de: "fester Mozzarella, gerieben (geschätzt)" } }
+  # Counted in the video.
+  - { id: salami, item: salami, amount: 9, unit: piece, name: { en: "thin slices of salami", de: "dünne Scheiben Salami" } }
+  - { id: onion, item: onion, measure: few, name: { en: "thin slices of red onion", de: "dünne Streifen rote Zwiebel" } }
+  - { id: mushrooms, item: mushroom, measure: handful, name: { en: "white mushrooms, sliced", de: "Champignons in Scheiben" } }
+steps:
+  - title: { en: Stir the batter, de: Teig anrühren }
+    text:
+      en: Stir the yeast and sugar into the warm water. Whisk in the flour, salt, and oil until you have a smooth, thick batter.
+      de: Hefe und Zucker im warmen Wasser verrühren. Mehl, Salz und Öl mit dem Schneebesen einrühren, bis der Teig glatt und dickflüssig ist.
+    uses: [water, yeast, sugar, flour, salt, oil]
+  - title: { en: Pour it in, de: Teig eingießen }
+    text:
+      en: Put the crisper plate in the upper position. Line it with baking paper that comes up a little at the sides, and oil the paper. Pour in the batter for one pizza per drawer and spread it flat with oiled fingers.
+      de: Crisper-Platte in die obere Position einsetzen. Mit Backpapier auslegen, das am Rand etwas hochsteht, und das Papier einölen. Pro Schublade den Teig für eine Pizza eingießen und mit geölten Fingern flach verteilen.
+    uses: [oil-paper]
+  - title: { en: Let it rise, de: Gehen lassen }
+    text:
+      en: Cover the drawer with a kitchen towel and let the dough rest for 15 to 25 minutes. Make the sauce meanwhile, it is the next step.
+      de: Schublade mit einem Küchentuch abdecken und den Teig 15 bis 25 Minuten ruhen lassen. In der Zeit die Sauce machen, das ist der nächste Schritt.
+    timer: 15
+  - title: { en: Add the sauce, de: Sauce darauf }
+    text:
+      en: Season the passata with garlic powder, oregano, and salt. Once the dough has rested, take the towel away and spread the sauce on it with a spoon.
+      de: Passierte Tomaten mit Knoblauchpulver, Oregano und Salz würzen. Wenn der Teig geruht hat, das Tuch wegnehmen und die Sauce mit einem Löffel darauf verstreichen.
+    uses: [tomato, garlic, oregano, salt-sauce]
+  - title: { en: Bake the base, de: Boden backen }
+    text:
+      en: Bake without toppings until the edge is firm and light brown. That can take up to 5 minutes more.
+      de: Ohne Belag backen, bis der Rand fest und hellbraun ist. Das kann bis zu 5 Minuten länger dauern.
+    temp: 170
+    timer: 15
+  - title: { en: Add the toppings, de: Belegen }
+    text:
+      en: Scatter half of the cheese on the base. Add the salami, onion, and mushrooms, then cover everything with the rest of the cheese.
+      de: Die Hälfte vom Käse auf dem Boden verteilen. Salami, Zwiebel und Champignons darauflegen, dann alles mit dem restlichen Käse bedecken.
+    uses: [mozzarella, salami, onion, mushrooms]
+  - title: { en: Melt the cheese, de: Käse schmelzen }
+    text:
+      en: Bake until the cheese is golden brown, up to 3 minutes more if needed.
+      de: Backen, bis der Käse goldbraun ist, bei Bedarf bis zu 3 Minuten länger.
+    temp: 180
+    timer: 7
+  - title: { en: Cut and serve, de: Schneiden und servieren }
+    text:
+      en: Lift the pizza out with the paper and cut it into four pieces.
+      de: Pizza am Papier herausheben und in vier Stücke schneiden.

@@ -1,0 +1,5 @@
+name: { en: Wheat flour, de: Weizenmehl }
+draw: small wooden bowl heaped with fine white wheat flour
+search: categories:"en:wheat-flours"
+grams: { tbsp: 8 }
+nutrition: { product: "0041042002058", kcal: 347, protein: 12.1, carbs: 75.3, fat: 1.4, fiber: 3.1 }
