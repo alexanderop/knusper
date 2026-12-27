@@ -1,0 +1,4 @@
+name: { en: Pecans, de: Pekannüsse }
+draw: three shelled pecan halves
+search: categories:"en:pecan-nuts"
+nutrition: { product: "5905617002650", kcal: 721, protein: 9.2, carbs: 4.3, fat: 72, fiber: 9.6 }

@@ -1,0 +1,5 @@
+name: { en: Apple, de: Apfel }
+draw: whole red apple next to a cut half
+search: categories:"en:apples"
+grams: { piece: 150 }
+nutrition: { product: "0041190071913", kcal: 52.6, protein: 0, carbs: 12.3, fat: 0, fiber: 1.8 }

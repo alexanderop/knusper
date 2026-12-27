@@ -1,0 +1,4 @@
+name: { en: Cooked ham, de: Kochschinken }
+draw: three folded slices of pink cooked ham
+search: cooked ham
+nutrition: { product: "0027568060703", kcal: 107.1, protein: 17.9, carbs: 3.6, fat: 4.5, fiber: 0 }

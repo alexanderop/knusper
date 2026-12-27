@@ -1,0 +1,53 @@
+title: { en: Egg-stuffed pepper, de: Paprika mit Ei }
+summary:
+  en: Breakfast in its own bowl. Egg, ham, and tomato bake right inside the pepper.
+  de: Frühstück in der eigenen Schale. Ei, Schinken und Tomate garen direkt in der Paprika.
+source: { name: Rosario Cooking (YouTube), url: "https://www.youtube.com/watch?v=ITqe4zf1zKg" }
+image: ./egg-stuffed-pepper.webp
+imagePrompt: Two roasted red bell pepper halves filled with baked egg, ham cubes and cherry tomato, topped with browned melted cheese and chopped parsley, on a white plate
+color: butter
+diet: meat
+servings: 2
+time: { prep: 10, cook: 20 }
+method: airFryer
+temp: 180
+course: main
+ninja: { minutes: [20, 20], plate: lower, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: pepper, item: bell-pepper, amount: 1, unit: piece, name: { en: "large red bell pepper", de: "große rote Paprika" } }
+  - { id: eggs, item: egg, amount: 2, unit: piece, name: { en: "eggs", de: "Eier" } }
+  - { id: salt, item: salt, amount: 1, unit: pinch, grams: 0.3, name: { en: "salt", de: "Salz" } }
+  - { id: black-pepper, item: pepper, amount: 1, unit: pinch, grams: 0.2, name: { en: "black pepper", de: "schwarzer Pfeffer" } }
+  - { id: ham, item: ham, amount: 100, unit: g, name: { en: "cooked ham, diced", de: "Kochschinken, gewürfelt" } }
+  - { id: tomatoes, item: cherry-tomato, amount: 6, unit: piece, name: { en: "cherry tomatoes, chopped", de: "Kirschtomaten, klein geschnitten" } }
+  - { id: cheese, item: provolone, amount: 100, unit: g, name: { en: "provolone or Gouda, grated", de: "Provolone oder Gouda, gerieben" } }
+  - { id: parsley, item: parsley, amount: 0.25, unit: bunch, name: { en: "fresh parsley, chopped", de: "frische Petersilie, gehackt" } }
+steps:
+  - title: { en: Halve the pepper, de: Paprika halbieren }
+    text:
+      en: Cut the pepper in half lengthwise and remove the seeds. Leave the stem on, so nothing runs out.
+      de: Paprika längs halbieren und die Kerne entfernen. Den Stiel dranlassen, damit nichts ausläuft.
+    uses: [pepper]
+  - title: { en: Fill the halves, de: Hälften füllen }
+    text:
+      en: Put the crisper plate in the lower position. Set the halves on it and crack one egg into each. Add salt and pepper, stir with a fork, then add the ham and tomatoes.
+      de: Crisper-Platte in die untere Position einsetzen. Hälften daraufsetzen und in jede ein Ei schlagen. Salzen, pfeffern, mit einer Gabel verrühren, dann Schinken und Tomaten zugeben.
+    uses: [eggs, salt, black-pepper, ham, tomatoes]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Slide the drawer in gently, so the egg stays in the pepper.
+      de: Schublade vorsichtig einschieben, damit das Ei in der Paprika bleibt.
+    temp: 180
+    timer: 15
+  - title: { en: Melt the cheese, de: Käse schmelzen }
+    text:
+      en: Cover the halves with the cheese and cook until it browns and the egg is firm.
+      de: Käse auf den Hälften verteilen und garen, bis er bräunt und das Ei fest ist.
+    uses: [cheese]
+    temp: 180
+    timer: 5
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Scatter the parsley on top and eat hot.
+      de: Mit Petersilie bestreuen und heiß essen.
+    uses: [parsley]

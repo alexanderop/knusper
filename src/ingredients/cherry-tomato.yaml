@@ -1,0 +1,5 @@
+name: { en: Cherry tomatoes, de: Kirschtomaten }
+draw: three red cherry tomatoes on a green vine
+search: categories:"en:cherry-tomatoes"
+grams: { piece: 15 }
+nutrition: { product: "06963361", kcal: 19.3, protein: 0.9, carbs: 2.5, fat: 0.3, fiber: 1.2 }

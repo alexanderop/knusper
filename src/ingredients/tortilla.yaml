@@ -1,0 +1,5 @@
+name: { en: Wheat tortillas, de: Weizentortillas }
+draw: small stack of soft wheat flour tortillas, one folded
+search: wheat tortilla wraps
+grams: { piece: 60 }
+nutrition: { product: "5902808780427", kcal: 296, protein: 7.9, carbs: 51, fat: 5.9, fiber: 0 }

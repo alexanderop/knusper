@@ -1,0 +1,62 @@
+title: { en: Whole sea bream, de: Ganze Dorade }
+summary:
+  en: Fish, potatoes, and vegetables from one drawer, with a green lemon sauce.
+  de: Fisch, Kartoffeln und Gemüse aus einer Schublade, dazu grüne Zitronensauce.
+source: { name: Rosario Cooking (YouTube), url: "https://www.youtube.com/watch?v=W3YUXLcqTFs" }
+image: ./whole-sea-bream.webp
+imagePrompt: One whole roasted sea bream with crisp golden skin and spoonfuls of green parsley sauce, surrounded by roasted potato pieces, red onion wedges, cherry tomatoes and olives, on a white oval plate
+color: sky
+diet: fish
+servings: 1
+time: { prep: 15, cook: 20 }
+method: airFryer
+temp: 190
+course: main
+ninja: { minutes: [20, 20], plate: lower, peoplePerDrawer: 1, basis: source }
+ingredients:
+  - { id: fish, item: sea-bream, amount: 1, unit: piece, name: { en: "whole sea bream or sea bass, gutted and scaled (about 400 g)", de: "ganze Dorade oder Wolfsbarsch, ausgenommen und geschuppt (etwa 400 g)" } }
+  - { id: lemon, item: lemon, name: { en: "lemon slices for the fish", de: "Zitronenscheiben für den Fisch" } }
+  - { id: parsley, item: parsley, amount: 0.25, unit: bunch, name: { en: "parsley for the fish", de: "Petersilie für den Fisch" } }
+  - { id: garlic, item: garlic, amount: 1, unit: clove, name: { en: "garlic for the fish, crushed", de: "Knoblauch für den Fisch, zerdrückt" } }
+  - { id: potato, item: potato, amount: 1, unit: piece, grams: 130, name: { en: "medium potato", de: "mittelgroße Kartoffel" } }
+  - { id: onion, item: onion, amount: 1, unit: piece, grams: 70, name: { en: "small red onion, in wedges", de: "kleine rote Zwiebel, in Spalten" } }
+  - { id: tomatoes, item: cherry-tomato, name: { en: "a handful of cherry tomatoes", de: "eine Handvoll Kirschtomaten" } }
+  - { id: olives, item: olives, name: { en: "a few black olives", de: "ein paar schwarze Oliven" } }
+  - { id: oil, item: olive-oil, name: { en: "olive oil for drizzling", de: "Olivenöl zum Beträufeln" } }
+  - { id: salt, item: salt, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
+  - { id: sauce-parsley, item: parsley, amount: 0.5, unit: bunch, name: { en: "parsley for the sauce", de: "Petersilie für die Sauce" } }
+  - { id: sauce-garlic, item: garlic, amount: 1, unit: clove, name: { en: "garlic for the sauce", de: "Knoblauch für die Sauce" } }
+  - { id: sauce-oil, item: olive-oil, amount: 2, unit: tbsp, name: { en: "olive oil for the sauce", de: "Olivenöl für die Sauce" } }
+  - { id: sauce-lemon, item: lemon, amount: 2, unit: tbsp, name: { en: "lemon juice for the sauce", de: "Zitronensaft für die Sauce" } }
+steps:
+  - title: { en: Prepare the fish, de: Fisch vorbereiten }
+    text:
+      en: Cut off the fins. If the fish is too long for the drawer, cut off the tail or head. Fill the belly with the lemon, parsley, and garlic.
+      de: Flossen abschneiden. Ist der Fisch zu lang für die Schublade, Schwanz oder Kopf abtrennen. Bauch mit Zitrone, Petersilie und Knoblauch füllen.
+    uses: [fish, lemon, parsley, garlic]
+  - title: { en: Load the drawer, de: Schublade füllen }
+    text:
+      en: Put the crisper plate in the lower position. Lay in the fish, one per drawer. Cut the potato into 2 cm pieces and spread it around the fish with the onion, tomatoes, and olives. Add oil, salt, and pepper.
+      de: Crisper-Platte in die untere Position einsetzen. Fisch hineinlegen, einen pro Schublade. Kartoffel in 2 cm große Stücke schneiden und mit Zwiebel, Tomaten und Oliven um den Fisch verteilen. Öl, Salz und Pfeffer dazugeben.
+    uses: [potato, onion, tomatoes, olives, oil, salt]
+  - title: { en: First side, de: Erste Seite }
+    text:
+      en: Cook the first half. Use the time to make the sauce in the next step.
+      de: Die erste Hälfte garen. In der Zeit kannst du im nächsten Schritt die Sauce machen.
+    temp: 190
+    timer: 10
+  - title: { en: Blend the sauce, de: Sauce mixen }
+    text:
+      en: Blend the parsley, garlic, olive oil, and lemon juice with a pinch of salt and pepper.
+      de: Petersilie, Knoblauch, Olivenöl und Zitronensaft mit je einer Prise Salz und Pfeffer mixen.
+    uses: [sauce-parsley, sauce-garlic, sauce-oil, sauce-lemon]
+  - title: { en: Turn and finish, de: Wenden und fertig garen }
+    text:
+      en: Turn the fish with two spatulas and stir the vegetables. It is done when the flesh is white and comes off the bone easily, at 63 °C.
+      de: Fisch mit zwei Pfannenwendern umdrehen und das Gemüse durchmischen. Er ist fertig, wenn das Fleisch weiß ist und sich leicht von der Gräte löst, bei 63 °C.
+    temp: 190
+    timer: 10
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Spoon the sauce over the fish. Watch out for small bones.
+      de: Sauce über den Fisch geben. Auf kleine Gräten achten.

@@ -1,0 +1,5 @@
+name: { en: Basil, de: Basilikum }
+draw: sprig of fresh green basil leaves
+search: categories:"en:basil"
+grams: { bunch: 20 }
+nutrition: { product: "6410405051806", kcal: 26, protein: 3.1, carbs: 1.1, fat: 0.7, fiber: 1.6 }

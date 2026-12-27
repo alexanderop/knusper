@@ -1,0 +1,53 @@
+title: { en: Eggplant with mozzarella, de: Überbackene Aubergine }
+summary:
+  en: Soft eggplant that tastes like pizza, without the dough.
+  de: Weiche Aubergine, die nach Pizza schmeckt, ganz ohne Teig.
+source: { name: Rosario Cooking (YouTube), url: "https://www.youtube.com/watch?v=hQNx6jDdqVM" }
+image: ./baked-eggplant.webp
+imagePrompt: Two roasted eggplant halves topped with chunky tomato sauce, browned melted mozzarella pieces, black olives and basil leaves, on a white plate
+color: mint
+diet: vegetarian
+servings: 2
+time: { prep: 10, cook: 32 }
+method: airFryer
+temp: 180
+course: main
+ninja: { minutes: [32, 32], plate: lower, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: eggplant, item: eggplant, amount: 1, unit: piece, name: { en: "eggplant", de: "Aubergine" } }
+  - { id: oil, item: olive-oil, name: { en: "olive oil for drizzling and frying", de: "Olivenöl zum Beträufeln und Braten" } }
+  - { id: salt, item: salt, name: { en: "salt", de: "Salz" } }
+  - { id: garlic, item: garlic, amount: 1, unit: clove, name: { en: "garlic, chopped", de: "Knoblauch, gehackt" } }
+  - { id: tomato, item: tomato-passata, amount: 400, unit: g, name: { en: "chopped tomatoes or passata", de: "stückige oder passierte Tomaten" } }
+  - { id: basil, item: basil, amount: 0.25, unit: bunch, name: { en: "fresh basil", de: "frisches Basilikum" } }
+  - { id: mozzarella, item: mozzarella, amount: 100, unit: g, name: { en: "mozzarella, in pieces", de: "Mozzarella, in Stücken" } }
+  - { id: olives, item: olives, name: { en: "a few black olives", de: "ein paar schwarze Oliven" } }
+  - { id: oregano, item: oregano, name: { en: "dried oregano", de: "getrockneter Oregano" } }
+steps:
+  - title: { en: Score the eggplant, de: Aubergine einschneiden }
+    text:
+      en: Halve the eggplant lengthwise. Cut a deep grid into the flesh without cutting the skin. Add oil and salt.
+      de: Aubergine längs halbieren. Das Fleisch tief gitterförmig einschneiden, die Schale aber ganz lassen. Mit Öl beträufeln und salzen.
+    uses: [eggplant, oil, salt]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the lower position. Lay the halves on it with the cut side up and cook until soft. Make the sauce meanwhile, it is the next step.
+      de: Crisper-Platte in die untere Position einsetzen. Hälften mit der Schnittseite nach oben darauflegen und weich garen. Inzwischen die Sauce kochen, das ist der nächste Schritt.
+    temp: 180
+    timer: 25
+  - title: { en: Cook the sauce, de: Sauce kochen }
+    text:
+      en: Fry the garlic in a little oil. Add the tomatoes and basil and simmer until thick.
+      de: Knoblauch in etwas Öl anbraten. Tomaten und Basilikum zugeben und dick einkochen.
+    uses: [garlic, tomato, basil]
+  - title: { en: Top the halves, de: Hälften belegen }
+    text:
+      en: Mash the soft flesh a little with a fork, inside the skin. Spoon the sauce on top, then add the mozzarella, olives, and oregano.
+      de: Das weiche Fleisch in der Schale mit einer Gabel etwas zerdrücken. Sauce daraufgeben, dann Mozzarella, Oliven und Oregano.
+    uses: [mozzarella, olives, oregano]
+  - title: { en: Melt the cheese, de: Käse schmelzen }
+    text:
+      en: Cook until the mozzarella melts and gets brown spots.
+      de: Garen, bis der Mozzarella schmilzt und braune Stellen bekommt.
+    temp: 180
+    timer: 7

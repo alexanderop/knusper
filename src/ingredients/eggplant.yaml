@@ -1,0 +1,5 @@
+name: { en: Eggplant, de: Aubergine }
+draw: whole glossy purple eggplant next to a cut half
+search: categories:"en:eggplants"
+grams: { piece: 300 }
+nutrition: { product: "8008500003288", kcal: 36, protein: 0.6, carbs: 1.2, fat: 2.2, fiber: 0 }

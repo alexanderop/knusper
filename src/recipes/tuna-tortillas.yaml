@@ -1,0 +1,49 @@
+title: { en: Tuna tortilla pockets, de: Thunfisch-Tortillas }
+summary:
+  en: Crisp folded tortillas with tuna and mozzarella, ready in 8 minutes.
+  de: Knusprig gefaltete Tortillas mit Thunfisch und Mozzarella, in 8 Minuten fertig.
+source: { name: Rosario Cooking (YouTube), url: "https://www.youtube.com/watch?v=x2ovuhSPT7o" }
+image: ./tuna-tortillas.webp
+imagePrompt: Four crisp golden folded tortilla triangles with sesame seeds, one cut open showing tuna, tomato, spring onion and melted mozzarella, on a white plate
+color: lime
+diet: fish
+servings: 2
+time: { prep: 15, cook: 8 }
+method: airFryer
+temp: 180
+course: main
+ninja: { minutes: [8, 8], plate: lower, peoplePerDrawer: 1, basis: source }
+ingredients:
+  - { id: tuna, item: tuna, amount: 150, unit: g, name: { en: "canned tuna, drained", de: "Thunfisch aus der Dose, abgetropft" } }
+  - { id: eggs, item: egg, amount: 2, unit: piece, name: { en: "eggs", de: "Eier" } }
+  - { id: salt, item: salt, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
+  - { id: spring-onions, item: spring-onion, amount: 2, unit: piece, name: { en: "small spring onions, chopped", de: "kleine Frühlingszwiebeln, gehackt" } }
+  - { id: tomatoes, item: cherry-tomato, amount: 6, unit: piece, name: { en: "cherry tomatoes, chopped", de: "Kirschtomaten, klein geschnitten" } }
+  - { id: olives, item: olives, name: { en: "a few black olives and capers, chopped", de: "ein paar schwarze Oliven und Kapern, gehackt" } }
+  - { id: mozzarella, item: mozzarella, amount: 100, unit: g, name: { en: "mozzarella, grated", de: "Mozzarella, gerieben" } }
+  - { id: tortillas, item: tortilla, amount: 4, unit: piece, name: { en: "wheat tortillas", de: "Weizentortillas" } }
+  - { id: sesame, item: sesame, name: { en: "sesame seeds for the top", de: "Sesam zum Bestreuen" } }
+steps:
+  - title: { en: Mix the filling, de: Füllung mischen }
+    text:
+      en: Set one egg yolk aside for later. Mix the rest of the eggs with the tuna, salt, and pepper. Stir in the vegetables, olives, and mozzarella.
+      de: Ein Eigelb für später beiseitestellen. Restliche Eier mit Thunfisch, Salz und Pfeffer verrühren. Gemüse, Oliven und Mozzarella untermischen.
+    uses: [tuna, eggs, salt, spring-onions, tomatoes, olives, mozzarella]
+  - title: { en: Fill and fold, de: Füllen und falten }
+    text:
+      en: Cut each tortilla once from the edge to the center. Spread the filling on three quarters. Start with the empty quarter and fold quarter over quarter into a triangle.
+      de: Jede Tortilla einmal vom Rand bis zur Mitte einschneiden. Füllung auf drei Vierteln verteilen. Beim leeren Viertel anfangen und Viertel auf Viertel zu einem Dreieck falten.
+    uses: [tortillas]
+  - title: { en: First side, de: Erste Seite }
+    text:
+      en: Put the crisper plate in the lower position. Lay the triangles on it side by side.
+      de: Crisper-Platte in die untere Position einsetzen. Dreiecke nebeneinander darauflegen.
+    temp: 180
+    timer: 4
+  - title: { en: Turn and glaze, de: Wenden und bestreichen }
+    text:
+      en: Turn the triangles. Brush them with the egg yolk, sprinkle with sesame, and cook until golden and the filling is firm.
+      de: Dreiecke wenden. Mit dem Eigelb bestreichen, mit Sesam bestreuen und goldbraun garen, bis die Füllung fest ist.
+    uses: [sesame]
+    temp: 180
+    timer: 4

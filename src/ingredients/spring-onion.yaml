@@ -1,0 +1,5 @@
+name: { en: Spring onions, de: Frühlingszwiebeln }
+draw: small bunch of green spring onions
+search: categories:"en:scallions"
+grams: { piece: 15 }
+nutrition: { product: "00683111", kcal: 30, protein: 2, carbs: 3, fat: 0.5, fiber: 2.6 }

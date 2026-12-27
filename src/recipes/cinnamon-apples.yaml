@@ -1,0 +1,50 @@
+title: { en: Cinnamon apples, de: Zimtäpfel mit Nüssen }
+summary:
+  en: Tastes like apple pie filling with one spoon of sugar for four people.
+  de: Schmeckt wie Apfelkuchen-Füllung, mit nur einem Löffel Zucker für vier.
+source: { name: Rosario Cooking (YouTube), url: "https://www.youtube.com/watch?v=g2C-Vcrlogg" }
+image: ./cinnamon-apples.webp
+imagePrompt: A bowl of soft golden roasted apple chunks with cinnamon, chopped almonds, pecans and raisins, in a cream ceramic bowl
+color: lilac
+diet: vegan
+servings: 4
+time: { prep: 10, cook: 20 }
+method: airFryer
+temp: 180
+course: snack
+ninja: { minutes: [20, 20], plate: lower, peoplePerDrawer: 4, basis: source }
+ingredients:
+  - { id: apples, item: apple, amount: 4, unit: piece, name: { en: "apples", de: "Äpfel" } }
+  - { id: almonds, item: almonds, amount: 50, unit: g, name: { en: "almonds, chopped", de: "Mandeln, gehackt" } }
+  - { id: pecans, item: pecans, amount: 50, unit: g, name: { en: "pecans, chopped", de: "Pekannüsse, gehackt" } }
+  - { id: raisins, item: raisins, amount: 50, unit: g, name: { en: "raisins", de: "Rosinen" } }
+  - { id: sugar, item: sugar, amount: 1, unit: tbsp, name: { en: "sugar", de: "Zucker" } }
+  - { id: cinnamon, item: cinnamon, amount: 1, unit: tsp, name: { en: "ground cinnamon", de: "gemahlener Zimt" } }
+  - { id: lemon, item: lemon, amount: 3, unit: tbsp, name: { en: "lemon juice", de: "Zitronensaft" } }
+steps:
+  - title: { en: Cut the apples, de: Äpfel schneiden }
+    text:
+      en: Peel and core the apples and cut them into 3 cm chunks.
+      de: Äpfel schälen, entkernen und in 3 cm große Stücke schneiden.
+    uses: [apples]
+  - title: { en: Mix, de: Mischen }
+    text:
+      en: Toss the apples with the nuts, raisins, sugar, cinnamon, and lemon juice.
+      de: Äpfel mit Nüssen, Rosinen, Zucker, Zimt und Zitronensaft mischen.
+    uses: [almonds, pecans, raisins, sugar, cinnamon, lemon]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the lower position. Cut baking paper to fit and lay it in together with the apples, which hold it down.
+      de: Crisper-Platte in die untere Position einsetzen. Backpapier passend zuschneiden und zusammen mit den Äpfeln hineinlegen, die es unten halten.
+    temp: 180
+    timer: 10
+  - title: { en: Stir and finish, de: Umrühren und fertig garen }
+    text:
+      en: Stir once and cook until the apples are soft and brown at the edges.
+      de: Einmal umrühren und garen, bis die Äpfel weich und am Rand braun sind.
+    temp: 180
+    timer: 10
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Eat them warm. A spoon of yogurt goes well with them.
+      de: Warm essen. Ein Löffel Joghurt passt gut dazu.

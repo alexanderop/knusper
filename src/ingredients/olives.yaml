@@ -1,0 +1,4 @@
+name: { en: Black olives, de: Schwarze Oliven }
+draw: small bowl of shiny black olives
+search: categories:"en:black-olives"
+nutrition: { product: "01831016", kcal: 235, protein: 1.5, carbs: 1, fat: 24.4, fiber: 2.5 }

@@ -1,0 +1,48 @@
+title: { en: Zucchini lasagne, de: Zucchini-Lasagne }
+summary:
+  en: Thin zucchini slices replace the pasta. Ham and cheese do the rest.
+  de: Dünne Zucchinischeiben ersetzen die Nudeln. Schinken und Käse machen den Rest.
+source: { name: Rosario Cooking (YouTube), url: "https://www.youtube.com/watch?v=6KzQP6SJRJ8" }
+image: ./zucchini-lasagne.webp
+imagePrompt: A square slice of layered zucchini lasagne with thin green zucchini, pink ham and stretchy cheese, browned on top, with a basil leaf, on a white plate
+color: tomato
+diet: meat
+servings: 2
+time: { prep: 15, rest: 10, cook: 20 }
+method: airFryer
+temp: 170
+course: main
+ninja: { minutes: [20, 20], plate: lower, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: zucchini, item: zucchini, amount: 400, unit: g, name: { en: "zucchini", de: "Zucchini" } }
+  - { id: salt, item: salt, name: { en: "salt", de: "Salz" } }
+  - { id: ham, item: ham, amount: 100, unit: g, name: { en: "cooked ham, thin slices", de: "Kochschinken in dünnen Scheiben" } }
+  - { id: mozzarella, item: mozzarella, amount: 200, unit: g, name: { en: "firm mozzarella, grated", de: "fester Mozzarella, gerieben" } }
+  - { id: parmesan, item: parmesan, amount: 30, unit: g, name: { en: "parmesan, grated", de: "Parmesan, gerieben" } }
+steps:
+  - title: { en: Slice and salt, de: Hobeln und salzen }
+    text:
+      en: Slice the zucchini lengthwise into thin strips, with a slicer or peeler. Salt them and let them rest, so the water comes out.
+      de: Zucchini mit Hobel oder Sparschäler längs in dünne Streifen schneiden. Salzen und ziehen lassen, damit das Wasser austritt.
+    uses: [zucchini, salt]
+    timer: 10
+  - title: { en: Dry well, de: Gut trocknen }
+    text:
+      en: Press the strips dry with a kitchen towel. Mix the two cheeses.
+      de: Streifen mit einem Küchentuch trocken drücken. Beide Käsesorten mischen.
+    uses: [mozzarella, parmesan]
+  - title: { en: Build the layers, de: Schichten }
+    text:
+      en: Cut baking paper to fit the crisper plate. Layer zucchini, ham, and cheese on it until you have 4 layers of zucchini. Finish with cheese.
+      de: Backpapier passend zur Crisper-Platte zuschneiden. Darauf Zucchini, Schinken und Käse schichten, bis es 4 Lagen Zucchini sind. Mit Käse abschließen.
+    uses: [ham]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the lower position with the paper and lasagne on it. Cook until the top is brown.
+      de: Crisper-Platte mit Papier und Lasagne in die untere Position einsetzen. Garen, bis die Oberfläche braun ist.
+    temp: 170
+    timer: 20
+  - title: { en: Rest and cut, de: Ruhen lassen und schneiden }
+    text:
+      en: Wait a few minutes before you cut it, then it holds together.
+      de: Vor dem Schneiden ein paar Minuten warten, dann hält sie zusammen.

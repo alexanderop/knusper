@@ -1,0 +1,5 @@
+name: { en: Sea bream, de: Dorade }
+draw: one whole raw silver gilthead sea bream
+search: filets de dorade
+grams: { piece: 200 }
+nutrition: { product: "3664335055271", kcal: 156, protein: 21, carbs: 0.5, fat: 7.7, fiber: 0 }

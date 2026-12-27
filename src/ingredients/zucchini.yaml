@@ -1,0 +1,5 @@
+name: { en: Zucchini, de: Zucchini }
+draw: whole green zucchini next to three cut slices
+search: categories:"en:zucchini"
+grams: { piece: 200 }
+nutrition: { product: "00850148", kcal: 20, protein: 1.8, carbs: 1.8, fat: 0.4, fiber: 0.9 }
