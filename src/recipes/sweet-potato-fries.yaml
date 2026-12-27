@@ -59,3 +59,7 @@ tips:
   freeze:
     en: Freeze the fries side by side first, then pack them. They keep up to 3 months. Reheat from frozen.
     de: Pommes erst nebeneinander anfrieren, dann verpacken. Hält bis zu 3 Monate. Gefroren aufwärmen.
+protein:
+  - { item: quark, amount: 150, unit: g, diet: vegetarian, text: { en: "Herb quark as a dip", de: "Kräuterquark als Dip" } }
+  - { item: edamame, amount: 100, unit: g, diet: vegan, text: { en: "Edamame on the side", de: "Edamame dazu" } }
+  - { item: black-beans, amount: 120, unit: g, diet: vegan, text: { en: "Black beans on top, as loaded fries", de: "Schwarze Bohnen darüber, als Loaded Fries" } }

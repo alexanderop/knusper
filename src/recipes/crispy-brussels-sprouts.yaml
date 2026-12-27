@@ -66,3 +66,7 @@ tips:
   freeze:
     en: Better not. The sprouts turn soft when they thaw.
     de: Lieber nicht. Der Rosenkohl wird beim Auftauen weich.
+protein:
+  - { item: smoked-tofu, amount: 100, unit: g, diet: vegan, text: { en: "Smoked tofu cubes, in from the second round", de: "Räuchertofu-Würfel, ab der zweiten Runde dabei" } }
+  - { item: lentils-canned, amount: 150, unit: g, diet: vegan, text: { en: "Warm lentils mixed in", de: "Warme Linsen untermischen" } }
+  - { item: egg, amount: 2, unit: piece, diet: vegetarian, text: { en: "Fried eggs on top", de: "Spiegeleier darauf" } }

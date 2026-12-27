@@ -1,0 +1,5 @@
+name: { en: Canned lentils, de: Linsen aus der Dose }
+draw: small bowl of cooked brown lentils
+pantry: dry
+search: canned lentils
+nutrition: { product: "4088700338308", kcal: 79.7, protein: 6, carbs: 10, fat: 0.3, fiber: 5.8 }

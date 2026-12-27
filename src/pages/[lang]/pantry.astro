@@ -1,0 +1,81 @@
+---
+import { getCollection } from 'astro:content';
+import LangSwitch from '../../components/LangSwitch.astro';
+import PantryItem from '../../components/PantryItem.astro';
+import Toasts from '../../components/Toasts.astro';
+import { langs, shelves, ui, type Lang } from '../../i18n';
+import Page from '../../layouts/Page.astro';
+import { averageToBuy, basicsOf } from '../../pantry';
+import { url } from '../../url';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+const ingredients = new Map((await getCollection('ingredients')).map(({ id, data }) => [id, data]));
+// Water comes out of the tap.
+const recipes = (await getCollection('recipes')).map(({ data }) =>
+  data.ingredients.map(({ item }) => item.id).filter((id) => id !== 'water'),
+);
+const lasting = new Set([...ingredients].flatMap(([id, { pantry }]) => (pantry ? [id] : [])));
+const basics = basicsOf(recipes, lasting);
+const toBuy = averageToBuy(recipes, new Set(basics.map(({ id }) => id)));
+---
+
+<Page lang={lang} path="pantry/" title={`${t.pantryTitle} – Knusper`} description={t.pantryIntro} color="sky">
+  <header class="basics-head">
+    <div class="bar">
+      <a class="back" href={url(`${lang}/`)}>
+        ← {t.back}
+      </a>
+      <LangSwitch lang={lang} path="pantry/" />
+    </div>
+    <h1>{t.pantryTitle}</h1>
+    <p>{t.pantryIntro}</p>
+    <p class="basics-rest">
+      <b>{toBuy}</b> {t.pantryRest}
+    </p>
+  </header>
+
+  <main id="pantry">
+    <ui-checkbox-group class="basics" aria-label={t.pantryTitle}>
+      <p>{t.pantryTick}</p>
+      {shelves.map((shelf) => (
+        <section>
+          <h2>{t[shelf]}</h2>
+          <ul>
+            {basics
+              .filter(({ id }) => ingredients.get(id)?.pantry === shelf)
+              .map(({ id, count }) => (
+                <PantryItem id={id} name={ingredients.get(id)?.name[lang] ?? id} count={count} lang={lang} />
+              ))}
+          </ul>
+        </section>
+      ))}
+    </ui-checkbox-group>
+
+    <div class="basics-bar">
+      <p role="status" data-at-home>
+        0 {t.of} {basics.length} {t.atHome}
+      </p>
+      <ui-button>
+        <button type="button">{t.copyMissing}</button>
+      </ui-button>
+      <ui-meter aria-label={t.atHome} value="0" max={basics.length}>
+        <ui-meter-track>
+          <ui-meter-indicator />
+        </ui-meter-track>
+      </ui-meter>
+    </div>
+    <Toasts />
+  </main>
+</Page>
+
+<script>
+  import { find } from '../../scripts/dom';
+  import { setupPantry } from '../../scripts/pantry';
+  setupPantry(find(document, '#pantry'));
+</script>

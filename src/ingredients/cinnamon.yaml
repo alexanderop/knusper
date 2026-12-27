@@ -1,5 +1,6 @@
 name: { en: Ground cinnamon, de: Gemahlener Zimt }
 draw: small bowl of brown cinnamon powder with two cinnamon sticks
+pantry: spices
 search: ground cinnamon
 grams: { tsp: 2.6 }
 nutrition: { product: "20382063", kcal: 255, protein: 3.9, carbs: 25.5, fat: 3.2, fiber: 54.3 }

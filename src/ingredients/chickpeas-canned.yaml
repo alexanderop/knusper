@@ -1,5 +1,6 @@
 name: { en: Canned chickpeas, de: Kichererbsen aus der Dose }
 draw: small bowl heaped with beige chickpeas
+pantry: dry
 search: categories:"en:canned-chickpeas"
 grams: { can: 240 }
 nutrition: { product: "26370156", kcal: 121, protein: 7.2, carbs: 15, fat: 2.4, fiber: 5.1 }

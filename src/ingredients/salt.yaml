@@ -1,4 +1,5 @@
 name: { en: Salt, de: Salz }
 draw: small wooden bowl of coarse white salt crystals
+pantry: spices
 grams: { tsp: 6, tbsp: 18 }
 nutrition: { kcal: 0, protein: 0, carbs: 0, fat: 0, fiber: 0 }

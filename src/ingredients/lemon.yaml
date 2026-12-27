@@ -1,5 +1,6 @@
 name: { en: Lemon, de: Zitrone }
 draw: whole yellow lemon next to a cut half
+pantry: fresh
 search: lemon juice
 per: 100 ml
 grams: { tsp: 5, tbsp: 15 }

@@ -1,5 +1,6 @@
 name: { en: Chili-lime seasoning, de: Chili-Limetten-Gewürz }
 draw: small bowl of orange-red chili powder with a lime wedge leaning on it
+pantry: spices
 search: chili powder seasoning
 grams: { tsp: 3 }
 nutrition: { product: "0017600022028", kcal: 370, protein: 10, carbs: 50, fat: 10, fiber: 0 }

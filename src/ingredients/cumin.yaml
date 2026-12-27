@@ -1,5 +1,6 @@
 name: { en: Ground cumin, de: Gemahlener Kreuzkümmel }
 draw: small bowl of brown ground cumin with cumin seeds beside it
+pantry: spices
 search: ground cumin
 grams: { tsp: 2.1 }
 nutrition: { product: "20410230", kcal: 428, protein: 17.8, carbs: 33.7, fat: 22.3, fiber: 10.5 }

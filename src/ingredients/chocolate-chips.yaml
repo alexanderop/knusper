@@ -1,4 +1,5 @@
 name: { en: Chocolate chips, de: Schokotropfen }
 draw: small bowl of dark chocolate chips
+pantry: dry
 search: categories:"en:chocolate-chips"
 nutrition: { product: "0816983020665", kcal: 533, protein: 6.7, carbs: 53.3, fat: 33.3, fiber: 6.7 }

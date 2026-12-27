@@ -1,5 +1,6 @@
 name: { en: Sesame seeds, de: Sesam }
 draw: small bowl of white sesame seeds
+pantry: dry
 search: sesame seeds
 grams: { tsp: 3 }
 nutrition: { product: "5000169073384", kcal: 618, protein: 26.5, carbs: 3.2, fat: 53.5, fiber: 9 }

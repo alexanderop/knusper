@@ -1,5 +1,6 @@
 name: { en: Garlic, de: Knoblauch }
 draw: whole garlic bulb with two loose cloves
+pantry: fresh
 search: categories:"en:garlic"
 grams: { clove: 4 }
 nutrition: { product: "3250392132712", kcal: 130, protein: 7, carbs: 25, fat: 0.5, fiber: 0 }

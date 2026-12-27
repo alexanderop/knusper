@@ -42,3 +42,6 @@ steps:
     text:
       en: They are soft while hot. Lift them off carefully once they have cooled a little.
       de: Heiß sind sie noch weich. Erst etwas abkühlen lassen, dann vorsichtig lösen.
+protein:
+  - { item: quark, amount: 150, unit: g, diet: vegetarian, text: { en: "Quark with berries next to them", de: "Quark mit Beeren dazu" } }
+  - { item: greek-yogurt, amount: 150, unit: g, diet: vegetarian, text: { en: "Crumbled over Greek yogurt", de: "Über griechischen Joghurt gebröselt" } }

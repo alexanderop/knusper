@@ -1,5 +1,6 @@
 name: { en: Black pepper, de: Schwarzer Pfeffer }
 draw: small heap of black peppercorns with a little ground black pepper
+pantry: spices
 search: ground black pepper
 grams: { tsp: 2.3 }
 nutrition: { product: "03011409", kcal: 304, protein: 10.9, carbs: 44.3, fat: 3.3, fiber: 26.5 }

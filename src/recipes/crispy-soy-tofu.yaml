@@ -63,3 +63,6 @@ tips:
   freeze:
     en: Freeze for up to 3 months. The texture can change a little.
     de: Bis zu 3 Monate einfrieren. Die Konsistenz kann sich etwas ändern.
+protein:
+  - { item: tofu, amount: 100, unit: g, diet: vegan, text: { en: "Simply more tofu", de: "Einfach mehr Tofu" } }
+  - { item: edamame, amount: 100, unit: g, diet: vegan, text: { en: "Edamame on the side", de: "Edamame dazu" } }

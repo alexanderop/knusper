@@ -1,5 +1,6 @@
 name: { en: Sriracha, de: Sriracha }
 draw: red chili sauce squeeze bottle with a green cap
+pantry: sauces
 search: sriracha
 grams: { tsp: 6.5 }
 nutrition: { product: "0062639375560", kcal: 100, protein: 0, carbs: 20, fat: 0, fiber: 6.7 }

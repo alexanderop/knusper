@@ -47,3 +47,6 @@ tips:
   swap:
     en: Avocado oil works instead of olive oil.
     de: Statt Olivenöl geht auch Avocadoöl.
+protein:
+  - { item: quark, amount: 150, unit: g, diet: vegetarian, text: { en: "Herb quark, with the chickpeas as a topping", de: "Kräuterquark, die Kichererbsen als Topping" } }
+  - { item: edamame, amount: 100, unit: g, diet: vegan, text: { en: "Edamame on the side", de: "Edamame dazu" } }

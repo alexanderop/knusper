@@ -1,4 +1,5 @@
 name: { en: Tomato passata, de: Passierte Tomaten }
 draw: glass jar of red tomato passata with a small tomato beside it
+pantry: sauces
 search: passata
 nutrition: { product: "0041000101304", kcal: 30, protein: 1.3, carbs: 5.4, fat: 0.5, fiber: 1.3 }

@@ -1,5 +1,6 @@
 name: { en: Paprika powder, de: Paprikapulver }
 draw: small bowl of deep red paprika powder with a small red pepper beside it
+pantry: spices
 search: categories:"en:paprika"
 grams: { tsp: 2.3 }
 nutrition: { product: "5000225038500", kcal: 282, protein: 14.1, carbs: 19.1, fat: 12.9, fiber: 34.9 }

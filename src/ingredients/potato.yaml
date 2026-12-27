@@ -1,4 +1,5 @@
 name: { en: Potato, de: Kartoffel }
 draw: two whole brown potatoes next to a cut half
+pantry: fresh
 search: categories:"en:potatoes"
 nutrition: { product: "0019260000460", kcal: 74, protein: 2, carbs: 17.6, fat: 0, fiber: 1.4 }

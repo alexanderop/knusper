@@ -52,3 +52,7 @@ tips:
   reheat:
     en: Warm it in the air fryer at 175 °C.
     de: Im Airfryer bei 175 °C aufwärmen.
+protein:
+  - { item: cottage-cheese, amount: 150, unit: g, diet: vegetarian, text: { en: "Cottage cheese under the broccoli", de: "Hüttenkäse unter den Brokkoli" } }
+  - { item: egg, amount: 2, unit: piece, diet: vegetarian, text: { en: "Boiled eggs, quartered", de: "Gekochte Eier, geviertelt" } }
+  - { item: chickpeas-canned, amount: 120, unit: g, diet: vegan, text: { en: "Canned chickpeas tossed in", de: "Kichererbsen aus der Dose untermischen" } }

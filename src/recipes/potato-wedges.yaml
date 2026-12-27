@@ -62,3 +62,7 @@ tips:
   freeze:
     en: Freeze the wedges side by side first, then pack them. They keep up to 3 months. Reheat from frozen.
     de: Ecken erst nebeneinander anfrieren, dann verpacken. Hält bis zu 3 Monate. Gefroren aufwärmen.
+protein:
+  - { item: quark, amount: 200, unit: g, diet: vegetarian, text: { en: "A big spoonful of herb quark, the classic", de: "Eine große Portion Kräuterquark, der Klassiker" } }
+  - { item: cottage-cheese, amount: 150, unit: g, diet: vegetarian, text: { en: "Cottage cheese with chives", de: "Hüttenkäse mit Schnittlauch" } }
+  - { item: smoked-tofu, amount: 100, unit: g, diet: vegan, text: { en: "Smoked tofu cubes for the last 10 minutes", de: "Räuchertofu-Würfel für die letzten 10 Minuten" } }

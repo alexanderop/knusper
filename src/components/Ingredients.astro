@@ -25,6 +25,9 @@ const { perPerson } = recipeNutrition(recipe);
     <strong>
       {Math.round(perPerson.kcal)} kcal {t.perPerson}
     </strong>
+    <strong>
+      {Math.round(perPerson.protein)} g {t.protein}
+    </strong>
     <span>
       <span data-per-person={perPerson.kcal}>{Math.round(perPerson.kcal * DEFAULT_PEOPLE)}</span> {t.caloriesTotal}
     </span>

@@ -52,3 +52,6 @@ tips:
   swap:
     en: Soft goat cheese works instead of feta, and thin onion slices instead of garlic. Dill, basil, or mint are good instead of parsley.
     de: Statt Feta geht weicher Ziegenkäse, statt Knoblauch dünne Zwiebelscheiben. Statt Petersilie passen Dill, Basilikum oder Minze.
+protein:
+  - { item: chickpeas-canned, amount: 120, unit: g, diet: vegan, text: { en: "Half a can more chickpeas", de: "Eine halbe Dose mehr Kichererbsen" } }
+  - { item: egg, amount: 1, unit: piece, diet: vegetarian, text: { en: "A boiled egg with it", de: "Ein gekochtes Ei dazu" } }

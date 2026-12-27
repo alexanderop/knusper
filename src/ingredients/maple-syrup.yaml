@@ -1,5 +1,6 @@
 name: { en: Maple syrup, de: Ahornsirup }
 draw: small glass jug of amber maple syrup
+pantry: sauces
 search: Ahornsirup
 grams: { tsp: 5, tbsp: 15 }
 per: 100 ml # the label gives values by volume, so `grams` holds ml

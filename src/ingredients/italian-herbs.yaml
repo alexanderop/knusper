@@ -1,5 +1,6 @@
 name: { en: Italian herbs, de: Italienische Kräuter }
 draw: small bowl of mixed dried green herbs with a rosemary sprig
+pantry: spices
 search: categories:"en:herbes-de-provence"
 grams: { tsp: 1 }
 nutrition: { product: "3596710433001", kcal: 360, protein: 7.5, carbs: 48, fat: 11.5, fiber: 18.3 }

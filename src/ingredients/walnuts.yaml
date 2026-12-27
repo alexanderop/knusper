@@ -1,4 +1,5 @@
 name: { en: Walnuts, de: Walnüsse }
 draw: whole walnut next to a shelled walnut half
+pantry: dry
 search: walnuts
 nutrition: { product: "0041268182855", kcal: 667, protein: 16.7, carbs: 13.3, fat: 66.7, fiber: 6.7 }

@@ -1,4 +1,5 @@
 name: { en: Cooked rice, de: Gekochter Reis }
 draw: small bowl of cooked white rice
+pantry: dry
 search: cooked white rice
 nutrition: { product: "8809750471205", kcal: 147.6, protein: 2.9, carbs: 33.3, fat: 0.2, fiber: 2.4 }

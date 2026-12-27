@@ -1,4 +1,5 @@
 name: { en: Rolled oats, de: Haferflocken }
 draw: small bowl heaped with rolled oats
+pantry: dry
 search: categories:"en:rolled-oats"
 nutrition: { product: "0011110028051", kcal: 375, protein: 12.5, carbs: 67.5, fat: 6.3, fiber: 10 }

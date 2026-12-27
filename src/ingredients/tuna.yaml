@@ -1,4 +1,5 @@
 name: { en: Canned tuna, de: Thunfisch aus der Dose }
 draw: open tin of canned tuna chunks
+pantry: dry
 search: categories:"en:canned-tunas"
 nutrition: { product: "0065302000226", kcal: 109.1, protein: 27.3, carbs: 0, fat: 0.5, fiber: 0 }

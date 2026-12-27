@@ -2,7 +2,7 @@ import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { units } from './amount';
-import { courses, diets, measures, methods, tipKinds } from './i18n';
+import { courses, diets, measures, methods, shelves, tipKinds } from './i18n';
 import { fitsCalories } from './nutrition';
 import { colors } from './palette';
 
@@ -28,6 +28,8 @@ const ingredients = defineCollection({
     name: text,
     /** What the picture shows. */
     draw: z.string(),
+    /** Where it is kept, for things that stay good for weeks. Shown on the pantry page once several recipes need it. */
+    pantry: z.enum(shelves).optional(),
     search: z.string().optional(),
     /** Weight in grams of one unit, for example one teaspoon. */
     grams: z.partialRecord(z.enum(units), z.number().positive()).default({}),
@@ -106,6 +108,19 @@ const recipes = defineCollection({
           .min(1),
         /** Only what the source says. */
         tips: z.partialRecord(z.enum(tipKinds), text).optional(),
+        /** Our own ideas for more protein. Amounts are for one person. */
+        protein: z
+          .array(
+            z.strictObject({
+              item: reference('ingredients'),
+              amount: z.number().positive(),
+              unit: z.enum(units),
+              diet: z.enum(diets),
+              text,
+            }),
+          )
+          .min(1)
+          .optional(),
       })
       .superRefine((recipe, context) => {
         const known = recipe.ingredients.map((item) => item.id);
@@ -113,6 +128,13 @@ const recipes = defineCollection({
         const report = (message: string) => {
           context.addIssue({ code: 'custom', message });
         };
+        const boosts = recipe.protein ?? [];
+        const meatless = recipe.diet === 'vegan' || recipe.diet === 'vegetarian';
+        if (meatless && boosts.some(({ diet }) => diet === 'meat' || diet === 'fish'))
+          report('protein ideas for a meatless recipe must be meatless');
+        if (recipe.diet === 'vegan' && boosts.length > 0 && boosts.every(({ diet }) => diet !== 'vegan')) {
+          report('a vegan recipe needs at least one vegan protein idea');
+        }
         const { ninja, temp, method } = recipe;
         if (method === 'airFryer' && (!ninja || temp === undefined)) report('air fryer recipes need "ninja" and "temp"');
         const fryerMinutes = recipe.steps.reduce((sum, step) => sum + (step.temp === undefined ? 0 : (step.timer ?? 0)), 0);

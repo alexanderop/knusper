@@ -1,5 +1,6 @@
 name: { en: Onion, de: Zwiebel }
 draw: whole brown onion next to a cut half
+pantry: fresh
 search: categories:"en:onions"
 grams: { piece: 110 }
 nutrition: { product: "3000008041101", kcal: 40.2, protein: 2.8, carbs: 6.7, fat: 0, fiber: 1.6 }

@@ -1,5 +1,6 @@
 name: { en: Sugar, de: Zucker }
 draw: small bowl of white sugar with a wooden spoon
+pantry: dry
 search: categories:"en:white-sugars"
 grams: { tsp: 4, tbsp: 12 }
 nutrition: { product: "20020781", kcal: 400, protein: 0, carbs: 100, fat: 0, fiber: 0 }

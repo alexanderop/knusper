@@ -22,9 +22,14 @@ const recipes = await getCollection('recipes');
 <Page lang={lang} path="" title={`Knusper – ${t.siteTitle}`} description={t.tagline}>
   <header class="masthead">
     <div class="bar">
-      <a class="bar-link" href={url(`${lang}/ingredients/`)}>
-        {t.allIngredients}
-      </a>
+      <nav class="bar-links" aria-label={t.morePages}>
+        <a class="bar-link" href={url(`${lang}/pantry/`)}>
+          {t.pantry}
+        </a>
+        <a class="bar-link" href={url(`${lang}/ingredients/`)}>
+          {t.ingredients}
+        </a>
+      </nav>
       <LangSwitch lang={lang} path="" />
     </div>
     <div class="masthead-title">

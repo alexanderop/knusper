@@ -50,3 +50,6 @@ steps:
       en: Cut the sweet potatoes open lengthwise and press the flesh down with a spoon. Fill in the beans and put yogurt on top.
       de: Süßkartoffeln längs aufschneiden und das Innere mit einem Löffel etwas flach drücken. Bohnen hineingeben und Joghurt daraufsetzen.
     uses: [yogurt]
+protein:
+  - { item: quark, amount: 150, unit: g, diet: vegetarian, text: { en: "Quark instead of yogurt", de: "Quark statt Joghurt" } }
+  - { item: smoked-tofu, amount: 75, unit: g, diet: vegan, text: { en: "Smoked tofu crumbled into the beans", de: "Räuchertofu in die Bohnen bröseln" } }

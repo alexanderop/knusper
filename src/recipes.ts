@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import type { ImageMetadata } from 'astro';
 import { langs } from './i18n';
-import { sumNutrition } from './nutrition';
+import { isLowInProtein, sumNutrition } from './nutrition';
 
 export type Recipe = CollectionEntry<'recipes'>;
 
@@ -22,6 +22,19 @@ export const ingredientsOf = ({ data }: Recipe, step: Recipe['data']['steps'][nu
 const foods = new Map((await getCollection('ingredients')).map((food) => [food.id, food.data]));
 
 export const recipeNutrition = ({ data }: Recipe) => sumNutrition(data.ingredients, data.servings, foods);
+
+/** The ideas for more protein, with what each one adds for one person. */
+export function proteinIdeas(recipe: Recipe) {
+  const { id, data } = recipe;
+  const ideas = (data.protein ?? []).map((idea) => {
+    const { item, amount, unit } = idea;
+    return { idea, adds: sumNutrition([{ id: item.id, item, amount, unit }], 1, foods).perPerson };
+  });
+  if (ideas.length === 0 && isLowInProtein(recipeNutrition(recipe).perPerson)) {
+    throw new Error(`src/recipes/${id}.yaml has little protein. Add ideas for more under "protein"`);
+  }
+  return ideas;
+}
 
 /** A recipe with everything that is needed to set the Ninja. */
 export type FryerRecipe = Recipe & { data: { temp: number; ninja: NonNullable<Recipe['data']['ninja']> } };

@@ -1,5 +1,6 @@
 name: { en: Dry yeast, de: Trockenhefe }
 draw: small white bowl with tiny beige dry yeast granules, a few granules in front
+pantry: dry
 search: categories:"en:baker-s-yeast"
 grams: { tsp: 3 }
 nutrition: { product: "4005394284872", kcal: 346, protein: 48.6, carbs: 13.4, fat: 2.2, fiber: 22 }

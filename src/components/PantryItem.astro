@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import { ui, type Lang } from '../i18n';
+import { ingredientArt } from '../recipes';
+
+interface Props {
+  id: string;
+  name: string;
+  /** In how many recipes it is used. */
+  count: number;
+  lang: Lang;
+}
+const { id, name, count, lang } = Astro.props;
+---
+
+<li>
+  <label>
+    <ui-checkbox value={id}>
+      <ui-checkbox-indicator>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 12.5l5.5 5.5L20 7"></path>
+        </svg>
+      </ui-checkbox-indicator>
+    </ui-checkbox>
+    <Image class="sticker" src={ingredientArt(id)} alt="" width={240} height={240} loading="lazy" />
+    <span class="basics-name" data-basic={id}>
+      {name}
+    </span>
+    <span class="basics-count">
+      {count} {ui[lang].recipes}
+    </span>
+  </label>
+</li>

@@ -48,3 +48,6 @@ steps:
     text:
       en: Eat them warm. A spoon of yogurt goes well with them.
       de: Warm essen. Ein Löffel Joghurt passt gut dazu.
+protein:
+  - { item: quark, amount: 150, unit: g, diet: vegetarian, text: { en: "Vanilla quark with the warm apples", de: "Vanillequark zu den warmen Äpfeln" } }
+  - { item: soy-yogurt, amount: 200, unit: g, diet: vegan, text: { en: "Soy yogurt with the warm apples", de: "Sojajoghurt zu den warmen Äpfeln" } }

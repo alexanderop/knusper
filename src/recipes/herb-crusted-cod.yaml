@@ -43,3 +43,6 @@ steps:
     text:
       en: Lift the fillets out with a spatula, so the crust stays on. Squeeze the rest of the lemon over them.
       de: Filets mit einem Pfannenwender herausheben, damit die Kruste hält. Den Rest der Zitrone darüber auspressen.
+protein:
+  - { item: lentils-canned, amount: 150, unit: g, diet: vegan, text: { en: "Warm lentils with lemon underneath", de: "Warme Linsen mit Zitrone darunter" } }
+  - { item: quark, amount: 100, unit: g, diet: vegetarian, text: { en: "Herb quark as a sauce", de: "Kräuterquark als Sauce" } }

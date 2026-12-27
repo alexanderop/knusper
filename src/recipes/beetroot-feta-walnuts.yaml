@@ -59,3 +59,6 @@ tips:
   swap:
     en: Pine nuts or pumpkin seeds work instead of walnuts.
     de: Statt Walnüssen passen Pinienkerne oder Kürbiskerne.
+protein:
+  - { item: lentils-canned, amount: 150, unit: g, diet: vegan, text: { en: "Lentils mixed in, as a warm salad", de: "Linsen untermischen, als warmer Salat" } }
+  - { item: egg, amount: 2, unit: piece, diet: vegetarian, text: { en: "Boiled eggs with it", de: "Gekochte Eier dazu" } }

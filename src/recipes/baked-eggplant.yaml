@@ -51,3 +51,6 @@ steps:
       de: Garen, bis der Mozzarella schmilzt und braune Stellen bekommt.
     temp: 180
     timer: 7
+protein:
+  - { item: lentils-canned, amount: 150, unit: g, diet: vegan, text: { en: "Lentils stirred into the tomato sauce", de: "Linsen in die Tomatensauce rühren" } }
+  - { item: cottage-cheese, amount: 100, unit: g, diet: vegetarian, text: { en: "Cottage cheese under the mozzarella", de: "Hüttenkäse unter den Mozzarella" } }

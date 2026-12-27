@@ -1,13 +1,12 @@
 ---
 import Calories from '../../../../components/Calories.astro';
+import Extras from '../../../../components/Extras.astro';
 import Ingredients from '../../../../components/Ingredients.astro';
 import { ui, type Lang } from '../../../../i18n';
-import Pairings from '../../../../components/Pairings.astro';
 import RecipeHead from '../../../../components/RecipeHead.astro';
 import Steps from '../../../../components/Steps.astro';
-import Tips from '../../../../components/Tips.astro';
 import Page from '../../../../layouts/Page.astro';
-import { isFryerRecipe, recipePaths, type Recipe } from '../../../../recipes';
+import { recipePaths, type Recipe } from '../../../../recipes';
 import { url } from '../../../../url';
 
 export const getStaticPaths = recipePaths;
@@ -38,9 +37,7 @@ const path = `recipes/${recipe.id}/`;
 
       <Steps recipe={recipe} lang={lang} />
 
-      {isFryerRecipe(recipe) && <Pairings recipe={recipe} lang={lang} />}
-
-      {data.tips && <Tips tips={data.tips} lang={lang} />}
+      <Extras recipe={recipe} lang={lang} />
 
       <Calories recipe={recipe} lang={lang} />
     </div>

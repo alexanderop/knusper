@@ -1,5 +1,6 @@
 name: { en: Rice vinegar, de: Reisessig }
 draw: slim glass bottle of clear pale yellow rice vinegar
+pantry: sauces
 search: rice vinegar
 grams: { tsp: 5, tbsp: 15 }
 per: 100 ml # the label gives values by volume, so `grams` holds ml

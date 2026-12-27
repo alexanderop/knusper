@@ -9,6 +9,7 @@ A static Astro site for any kind of meal, not only air fryer recipes. Each recip
 2. Create `src/recipes/<slug>.yaml`. Copy the structure of `src/recipes/beetroot-feta-walnuts.yaml`.
 3. Reuse the ingredients in `src/ingredients/`. For a new one:
    - Create `src/ingredients/<name>.yaml` with `name` (English and German), `draw` (what the picture shows), `search` (Open Food Facts search words, or a category such as `categories:"en:feta"`), and `grams` (weight of one `tsp`, `piece`, and so on).
+   - If it keeps for weeks at home, set `pantry`: `spices`, `sauces`, `dry`, or `fresh`. The page "Always at home" lists it by itself once two recipes use it.
    - Run `pnpm ingredient:image --missing` and `pnpm ingredient:nutrition --missing`.
    - Check the product it picked. It is often wrong (sauce instead of vegetable, sugar instead of beetroot). Choose another with `pnpm ingredient:nutrition <name> --product <barcode>`, or change `search`.
    - Labels for oil and syrup give values per 100 ml. For those, set `per: 100 ml` and write the volume in ml into `grams`.
@@ -24,6 +25,7 @@ A static Astro site for any kind of meal, not only air fryer recipes. Each recip
 - Never write calories into a recipe. They are calculated from the ingredients, so give every ingredient with calories an amount if the source has one.
 - If the source gives no amount, set `measure` instead of `amount` and `unit`: `toTaste`, `little`, `few`, `handful`, or `toServe`. Leave those words out of the `name`.
 - `tips` is optional: `storage`, `reheat`, `freeze`, and `swap`. Take them only from the source. Leave out what it does not say.
+- A recipe with less than 25 g of protein per person needs `protein`: ideas for more, with an `amount` for one person. The build fails without them and calculates what each idea adds. These are our own ideas, so they need no source, but they must fit the dish. Meatless recipes only get meatless ideas, and vegan recipes at least one vegan idea.
 - Raw, cooked, dried, and canned foods are different ingredients, because their calories differ.
 - For meat with bones, set `grams` on the recipe ingredient to the edible share of a gram, such as `grams: 0.55` for wings.
 - In step texts, avoid totals that change with the number of people.
@@ -60,6 +62,7 @@ All air fryer recipes are written for this model. Its official quick start guide
 - `src/arrange.ts`: orders the tiles of the start page, so that equal colors never touch
 - `src/scripts/filter.ts`: search and filters of the start page, kept in the address (`?q=`, `diet=`, `show=`)
 - `scripts/make-icons.ts`: draws the icons (`pnpm icon:image filters` or `details`). A new filter or kind of tip needs an icon.
+- `src/pantry.ts`: picks the things to always have at home by counting the recipes (page `pantry/`)
 - `src/schema.ts`: recipe data for search engines and recipe apps (JSON-LD)
 - `src/scripts/cook.ts`: cooking mode (steps, timers, alarm, screen stays on)
 - `src/url.ts`: every internal link must use `url()`, because the site lives under `/knusper/`
@@ -69,7 +72,7 @@ All air fryer recipes are written for this model. Its official quick start guide
 
 ## Interactive controls: UI SDK
 
-Controls with keyboard, focus, or screen reader behavior use the web components from `@ui-sdk/web` (still in beta). Current uses: number input (people), input (search), segmented control (diet), toggle group (time and course), button (share, copy, reset, surprise), collapsible (calories per ingredient), stepper (cooking), toast (link or ingredients copied).
+Controls with keyboard, focus, or screen reader behavior use the web components from `@ui-sdk/web` (still in beta). Current uses: number input (people), input (search), segmented control (diet), toggle group (time and course), button (share, copy, reset, surprise), collapsible (calories per ingredient), checkbox group and meter (pantry), stepper (cooking), toast (link or ingredients copied).
 
 - Before you add or change one, read `node_modules/@ui-sdk/web/docs/llms.txt` and the page of that component in `docs/components/`.
 - The components have no styles. Style them by their `ui-*` tags and `data-*` state attributes in `src/styles/global.css`.

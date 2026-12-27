@@ -1,4 +1,5 @@
 name: { en: Almonds, de: Mandeln }
 draw: small heap of whole brown almonds
+pantry: dry
 search: categories:"en:almonds"
 nutrition: { product: "0011150992763", kcal: 600, protein: 20, carbs: 17.1, fat: 54.3, fiber: 11.4 }

@@ -77,3 +77,7 @@ tips:
   swap:
     en: Other dried beans work too, such as black or kidney beans.
     de: Andere getrocknete Bohnen gehen auch, zum Beispiel schwarze Bohnen oder Kidneybohnen.
+protein:
+  - { item: edamame, amount: 100, unit: g, diet: vegan, text: { en: "Edamame on the side", de: "Edamame dazu" } }
+  - { item: chickpeas-canned, amount: 120, unit: g, diet: vegan, text: { en: "A chickpea salad with lemon", de: "Ein Kichererbsensalat mit Zitrone" } }
+  - { item: greek-yogurt, amount: 150, unit: g, diet: vegetarian, text: { en: "Yogurt sauce instead of tahini", de: "Joghurtsauce statt Tahini" } }

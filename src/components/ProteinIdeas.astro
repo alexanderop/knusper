@@ -1,0 +1,44 @@
+---
+import { Image } from 'astro:assets';
+import { DEFAULT_PEOPLE, formatAmount } from '../amount';
+import { ui, type Lang } from '../i18n';
+import { ingredientArt, proteinIdeas, recipeNutrition, type Recipe } from '../recipes';
+
+interface Props {
+  recipe: Recipe;
+  lang: Lang;
+}
+const { recipe, lang } = Astro.props;
+const t = ui[lang];
+const ideas = proteinIdeas(recipe);
+const { protein } = recipeNutrition(recipe).perPerson;
+---
+
+{ideas.length > 0 && (
+  <section class="protein">
+    <h2>{t.moreProtein}</h2>
+    <p>
+      {Math.round(protein)} {t.proteinIntro}
+    </p>
+    <ul>
+      {ideas.map(({ idea: { item, amount, unit, diet, text }, adds }) => (
+        <li>
+          <Image class="sticker" src={ingredientArt(item.id)} alt="" width={144} height={144} loading="lazy" />
+          <div>
+            <h3>{text[lang]}</h3>
+            <p>
+              <span data-amount={amount} data-unit={unit}>
+                {formatAmount(amount * DEFAULT_PEOPLE, unit, lang)}
+              </span>
+              <span>{t[diet]}</span>
+              <span>
+                {Math.round(adds.kcal)} kcal {t.perPersonShort}
+              </span>
+            </p>
+          </div>
+          <strong>+{Math.round(adds.protein)} g</strong>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

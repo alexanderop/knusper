@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { fitsCalories, sumNutrition, type Food } from './nutrition';
+import { fitsCalories, isLowInProtein, sumNutrition, type Food } from './nutrition';
 
 const food = (kcal: number, grams: Food['grams'] = {}): Food => ({ grams, nutrition: { kcal, protein: 10, carbs: 0, fat: 0, fiber: 0 } });
 
@@ -59,4 +59,10 @@ describe('fitsCalories', () => {
     expect(fitsCalories({ kcal: 276, protein: 15.4, carbs: 1.8, fat: 23, fiber: 0 })).toBe(true);
     expect(fitsCalories({ kcal: 1, protein: 17.8, carbs: 33.8, fat: 22.3, fiber: 0 })).toBe(false);
   });
+});
+
+it('calls everything below 25 g low in protein, rounded like on the page', () => {
+  const meal = { kcal: 300, carbs: 0, fat: 0, fiber: 0 };
+  expect(isLowInProtein({ ...meal, protein: 24.4 })).toBe(true);
+  expect(isLowInProtein({ ...meal, protein: 24.6 })).toBe(false);
 });

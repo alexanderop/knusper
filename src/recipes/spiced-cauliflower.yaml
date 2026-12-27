@@ -63,3 +63,7 @@ tips:
   swap:
     en: Frozen cauliflower works without thawing, but takes a bit longer.
     de: Tiefgekühlter Blumenkohl geht ohne Auftauen, braucht aber etwas länger.
+protein:
+  - { item: tofu, amount: 100, unit: g, diet: vegan, text: { en: "Tofu cubes in the same drawer", de: "Tofuwürfel in derselben Schublade" } }
+  - { item: lentils-canned, amount: 150, unit: g, diet: vegan, text: { en: "A lentil salad underneath", de: "Ein Linsensalat darunter" } }
+  - { item: greek-yogurt, amount: 150, unit: g, diet: vegetarian, text: { en: "Greek yogurt with garlic as a dip", de: "Griechischer Joghurt mit Knoblauch als Dip" } }

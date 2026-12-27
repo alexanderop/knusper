@@ -1,5 +1,6 @@
 name: { en: Oregano, de: Oregano }
 draw: sprig of fresh oregano with small round leaves
+pantry: spices
 search: dried oregano
 grams: { tsp: 1 }
 nutrition: { product: "5020379052504", kcal: 265, protein: 9, carbs: 26, fat: 4.3, fiber: 43 }

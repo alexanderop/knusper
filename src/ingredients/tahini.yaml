@@ -1,5 +1,6 @@
 name: { en: Tahini, de: Tahini }
 draw: small bowl of creamy beige tahini sauce
+pantry: sauces
 search: tahini
 grams: { tbsp: 15 }
 nutrition: { product: "0692551000013", kcal: 666.7, protein: 26.7, carbs: 13.3, fat: 53.3, fiber: 3.3 }

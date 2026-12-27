@@ -1,0 +1,4 @@
+name: { en: Cottage cheese, de: Hüttenkäse }
+draw: small bowl of lumpy white cottage cheese
+search: cottage cheese
+nutrition: { product: "00062190", kcal: 97.3, protein: 10.6, carbs: 4.4, fat: 4.4, fiber: 0 }

@@ -12,6 +12,9 @@ export type Course = (typeof courses)[number];
 /** Rough amounts, for ingredients that a recipe gives no number for. */
 export const measures = ['toTaste', 'little', 'few', 'handful', 'toServe'] as const;
 
+/** Groups on the pantry page. */
+export const shelves = ['spices', 'sauces', 'dry', 'fresh'] as const;
+
 export const tipKinds = ['storage', 'reheat', 'freeze', 'swap'] as const;
 
 export const langNames: Record<Lang, string> = { en: 'English', de: 'Deutsch' };
@@ -46,6 +49,20 @@ const en = {
   copyFailed: 'Your browser does not allow copying.',
   allIngredients: 'All ingredients',
   ingredientsIntro: 'Everything the recipes use, with calories.',
+  morePages: 'More pages',
+  pantry: 'Pantry',
+  pantryTitle: 'Always at home',
+  pantryIntro: 'These things come up again and again in the recipes, and they keep for weeks. Stock up once.',
+  pantryRest: 'more things to buy for a recipe, on average.',
+  pantryTick: 'Tap what you already have. Your list stays on this device.',
+  spices: 'Spices',
+  sauces: 'Oil, sauces, and jars',
+  dry: 'Baking and cans',
+  fresh: 'Fresh, but long-lasting',
+  atHome: 'at home',
+  pantryComplete: 'You have everything!',
+  copyMissing: 'Copy what is missing',
+  missingCopied: 'Shopping list copied',
   protein: 'Protein',
   carbs: 'Carbs',
   fat: 'Fat',
@@ -67,6 +84,8 @@ const en = {
   few: 'a few',
   handful: 'a handful of',
   toServe: 'to serve',
+  moreProtein: 'More protein',
+  proteinIntro: 'g per person so far. Each of our ideas adds this much for one person:',
   tips: 'Good to know',
   storage: 'Store',
   reheat: 'Reheat',
@@ -146,6 +165,20 @@ const de: typeof en = {
   copyFailed: 'Dein Browser erlaubt das Kopieren nicht.',
   allIngredients: 'Alle Zutaten',
   ingredientsIntro: 'Alles, was in den Rezepten steckt, mit Kalorien.',
+  morePages: 'Weitere Seiten',
+  pantry: 'Vorrat',
+  pantryTitle: 'Immer im Haus',
+  pantryIntro: 'Diese Dinge kommen in den Rezepten immer wieder vor und halten wochenlang. Einmal kaufen, lange Ruhe.',
+  pantryRest: 'Dinge musst du dann im Schnitt noch für ein Rezept kaufen.',
+  pantryTick: 'Tippe an, was du schon hast. Die Liste bleibt auf diesem Gerät.',
+  spices: 'Gewürze',
+  sauces: 'Öl, Saucen und Gläser',
+  dry: 'Backen und Dosen',
+  fresh: 'Frisch, aber lange haltbar',
+  atHome: 'im Haus',
+  pantryComplete: 'Du hast alles da!',
+  copyMissing: 'Fehlendes kopieren',
+  missingCopied: 'Einkaufsliste kopiert',
   protein: 'Eiweiß',
   carbs: 'Kohlenhydrate',
   fat: 'Fett',
@@ -167,6 +200,8 @@ const de: typeof en = {
   few: 'ein paar',
   handful: 'eine Handvoll',
   toServe: 'zum Servieren',
+  moreProtein: 'Mehr Eiweiß',
+  proteinIntro: 'g sind es bisher pro Person. So viel kommt mit unseren Ideen pro Person dazu:',
   tips: 'Gut zu wissen',
   storage: 'Aufbewahren',
   reheat: 'Aufwärmen',

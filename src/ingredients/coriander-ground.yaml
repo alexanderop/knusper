@@ -1,5 +1,6 @@
 name: { en: Ground coriander, de: Gemahlene Koriandersamen }
 draw: small bowl of light brown ground coriander with round coriander seeds beside it
+pantry: spices
 search: ground coriander
 grams: { tsp: 1.8 }
 nutrition: { product: "4056489823063", kcal: 346, protein: 12.4, carbs: 13.1, fat: 17.8, fiber: 41.9 }

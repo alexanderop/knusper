@@ -3,6 +3,11 @@ import type { Unit } from './amount';
 export const nutrients = ['kcal', 'protein', 'carbs', 'fat', 'fiber'] as const;
 export type Nutrition = Record<(typeof nutrients)[number], number>;
 
+/** Below this, a recipe has to say how to get more protein. In grams per person. */
+const ENOUGH_PROTEIN = 25;
+
+export const isLowInProtein = ({ protein }: Nutrition): boolean => Math.round(protein) < ENOUGH_PROTEIN;
+
 export interface Food {
   /** Weight in grams of one unit. */
   grams: Partial<Record<Unit, number>>;
