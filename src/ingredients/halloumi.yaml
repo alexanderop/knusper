@@ -1,0 +1,4 @@
+name: { en: Halloumi, de: Halloumi }
+draw: white rectangular block of halloumi cheese with two slices cut off
+search: halloumi
+nutrition: { product: "9100000720326", kcal: 316, protein: 23, carbs: 2, fat: 24, fiber: 0 }

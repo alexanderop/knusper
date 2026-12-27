@@ -1,0 +1,67 @@
+title: { en: Peanut tofu, de: Erdnuss-Tofu }
+summary:
+  en: Crisp curry tofu in a creamy peanut sauce. Goes with rice or noodles.
+  de: Knuspriger Curry-Tofu in cremiger Erdnusssauce. Passt zu Reis oder Nudeln.
+source: { name: Skinnytaste, url: "https://www.skinnytaste.com/air-fryer-peanut-curry-tofu/" }
+image: ./peanut-tofu.webp
+imagePrompt: Golden crispy tofu cubes coated in glossy creamy light brown peanut sauce, sprinkled with chopped peanuts, in a deep white bowl
+color: lime
+diet: vegan
+servings: 2
+time: { prep: 10, rest: 10, cook: 12 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [12, 15], plate: upper, peoplePerDrawer: 2, basis: chart }
+# The source serves it with cauliflower rice, which is left out here.
+ingredients:
+  - { id: tofu, item: tofu, amount: 400, unit: g, name: { en: "extra-firm tofu", de: "fester Tofu" } }
+  - { id: soy, item: soy-sauce, amount: 2, unit: tbsp, name: { en: "soy sauce for the tofu", de: "Sojasauce für den Tofu" } }
+  - { id: garlic, item: garlic, amount: 1, unit: clove, name: { en: "garlic, grated", de: "Knoblauch, gerieben" } }
+  - { id: curry, item: curry-powder, amount: 1, unit: tsp, name: { en: "curry powder", de: "Currypulver" } }
+  - { id: oil, item: olive-oil, measure: little, name: { en: "oil spray", de: "Öl-Spray" } }
+  - { id: peanut-butter, item: peanut-butter, amount: 2, unit: tbsp, name: { en: "smooth peanut butter", de: "feines Erdnussmus" } }
+  - { id: soy-sauce, item: soy-sauce, amount: 1, unit: tsp, name: { en: "soy sauce for the peanut sauce", de: "Sojasauce für die Erdnusssauce" } }
+  - { id: sriracha, item: sriracha, amount: 1, unit: tsp, name: { en: "sriracha", de: "Sriracha" } }
+  - { id: ginger, item: ginger, amount: 1, unit: tsp, name: { en: "fresh ginger, grated", de: "frischer Ingwer, gerieben" } }
+  - { id: water, item: water, measure: little, name: { en: "warm water", de: "warmes Wasser" } }
+  - { id: peanuts, item: peanuts, amount: 2, unit: tbsp, name: { en: "peanuts, chopped", de: "Erdnüsse, gehackt" } }
+steps:
+  - title: { en: Dry and cut the tofu, de: Tofu trocknen und schneiden }
+    text:
+      en: Press the tofu dry between two kitchen towels. Cut it into 2 cm cubes.
+      de: Tofu zwischen zwei Küchentüchern trocken drücken. In 2 cm große Würfel schneiden.
+    uses: [tofu]
+  - title: { en: Marinate, de: Marinieren }
+    text:
+      en: Turn the cubes in the curry powder. Mix the soy sauce with the garlic, pour it over them, and let them sit.
+      de: Würfel im Currypulver wenden. Sojasauce mit dem Knoblauch mischen, darübergeben und ziehen lassen.
+    uses: [curry, soy, garlic]
+    timer: 10
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the upper position and spray it with oil. Spread the cubes on it without touching. Make the sauce meanwhile, it is step 5.
+      de: Crisper-Platte in die obere Position einsetzen und mit Öl einsprühen. Würfel mit etwas Abstand darauf verteilen. In der Zeit die Sauce rühren, das ist Schritt 5.
+    uses: [oil]
+    temp: 200
+    timer: 6
+  - title: { en: Shake and crisp, de: Schütteln und knusprig garen }
+    text:
+      en: Shake the drawer and cook until golden, up to 3 minutes more if needed.
+      de: Schublade schütteln und goldbraun garen, bei Bedarf bis zu 3 Minuten länger.
+    temp: 200
+    timer: 6
+  - title: { en: Stir the sauce, de: Sauce rühren }
+    text:
+      en: Stir the peanut butter, soy sauce, sriracha, and ginger together. Add warm water spoon by spoon until the sauce flows.
+      de: Erdnussmus, Sojasauce, Sriracha und Ingwer verrühren. Löffelweise warmes Wasser zugeben, bis die Sauce fließt.
+    uses: [peanut-butter, soy-sauce, sriracha, ginger, water]
+  - title: { en: Toss and serve, de: Mischen und servieren }
+    text:
+      en: Toss the hot tofu in the sauce and scatter the peanuts on top.
+      de: Heißen Tofu in der Sauce wenden und mit den Erdnüssen bestreuen.
+    uses: [peanuts]
+tips:
+  storage:
+    en: Keeps up to 4 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 4 Tage im Kühlschrank.

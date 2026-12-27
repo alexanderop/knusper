@@ -1,0 +1,5 @@
+name: { en: Fresh ginger, de: Frischer Ingwer }
+draw: one knobbly piece of fresh ginger root with two thin slices
+search: fresh ginger root
+grams: { tsp: 2 }
+nutrition: { product: "96215104", kcal: 47, protein: 0.8, carbs: 10, fat: 0.5, fiber: 0 }

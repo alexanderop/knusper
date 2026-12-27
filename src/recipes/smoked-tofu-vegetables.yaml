@@ -1,0 +1,55 @@
+title: { en: Smoked tofu with vegetables, de: Räuchertofu mit Gemüse }
+summary:
+  en: Smoked tofu brings its own flavor, so cutting is all the work there is.
+  de: Räuchertofu bringt den Geschmack schon mit, also musst du nur schneiden.
+source: { name: Utopia, url: "https://utopia.de/ratgeber/3-raeuchertofu-rezepte-so-bereitest-du-ihn-zu_180153/" }
+image: ./smoked-tofu-vegetables.webp
+imagePrompt: Browned smoked tofu cubes with roasted zucchini slices, red and yellow bell pepper pieces and golden onion wedges, in a wide white bowl
+color: butter
+diet: vegan
+# The source says 4 servings next to potatoes or rice. As a main dish it feeds 2.
+servings: 2
+time: { prep: 10, cook: 15 }
+method: airFryer
+temp: 200
+course: main
+# The source fries everything in a pan with 3 tbsp of oil. Oil, temperature, and time here come from Ninja's chart (zucchini and tofu).
+ninja: { minutes: [15, 17], plate: lower, peoplePerDrawer: 1, basis: chart }
+ingredients:
+  - { id: tofu, item: smoked-tofu, amount: 200, unit: g, name: { en: "smoked tofu", de: "Räuchertofu" } }
+  - { id: zucchini, item: zucchini, amount: 250, unit: g, name: { en: "zucchini", de: "Zucchini" } }
+  - { id: bell-pepper, item: bell-pepper, amount: 250, unit: g, name: { en: "bell pepper", de: "Paprika" } }
+  - { id: onion, item: onion, amount: 2, unit: piece, name: { en: "onions", de: "Zwiebeln" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: soy, item: soy-sauce, measure: little, name: { en: "soy sauce", de: "Sojasauce" } }
+  - { id: herb-salt, item: italian-herbs, measure: toTaste, name: { en: "herb salt", de: "Kräutersalz" } }
+steps:
+  - title: { en: Cut everything, de: Alles schneiden }
+    text:
+      en: Cut the tofu into 2 cm cubes. Cut the zucchini and bell pepper into pieces of about 2.5 cm and the onions into wedges.
+      de: Tofu in 2 cm große Würfel schneiden. Zucchini und Paprika in etwa 2,5 cm große Stücke und die Zwiebeln in Spalten schneiden.
+    uses: [tofu, zucchini, bell-pepper, onion]
+  - title: { en: Season, de: Würzen }
+    text:
+      en: Toss the vegetables with the oil and herb salt. Mix the tofu with a little soy sauce in a separate bowl.
+      de: Gemüse mit Öl und Kräutersalz mischen. Tofu in einer zweiten Schüssel mit etwas Sojasauce mischen.
+    uses: [oil, herb-salt, soy]
+  - title: { en: Start the vegetables, de: Gemüse vorgaren }
+    text:
+      en: Put the crisper plate in the lower position. Spread the vegetables on it and give them a head start.
+      de: Crisper-Platte in die untere Position einsetzen. Gemüse darauf verteilen und schon einmal vorgaren.
+    temp: 200
+    timer: 5
+  - title: { en: Add the tofu, de: Tofu dazu }
+    text:
+      en: Shake the drawer and spread the tofu on top. Cook until everything is brown at the edges, up to 2 minutes more. Shake once along the way.
+      de: Schublade schütteln und den Tofu darauf verteilen. Garen, bis alles an den Rändern braun ist, bis zu 2 Minuten länger. Zwischendurch einmal schütteln.
+    temp: 200
+    timer: 10
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Taste, add more soy sauce if you like, and serve with rice or potatoes.
+      de: Probieren, nach Belieben noch etwas Sojasauce darübergeben und mit Reis oder Kartoffeln servieren.
+protein:
+  - { item: smoked-tofu, amount: 50, unit: g, diet: vegan, text: { en: "Simply more smoked tofu", de: "Einfach mehr Räuchertofu" } }
+  - { item: edamame, amount: 100, unit: g, diet: vegan, text: { en: "Edamame on the side", de: "Edamame dazu" } }

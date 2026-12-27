@@ -1,0 +1,6 @@
+name: { en: Dried mint, de: Getrocknete Minze }
+draw: small white bowl of crushed dried green mint leaves
+pantry: spices
+search: categories:"en:dried-mint"
+grams: { tsp: 0.6 }
+nutrition: { product: "3760121217417", kcal: 271, protein: 16.5, carbs: 33.3, fat: 1.6, fiber: 28.6 }

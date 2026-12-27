@@ -1,0 +1,6 @@
+name: { en: Peanuts, de: Erdnüsse }
+draw: small pile of roasted shelled peanuts, a few still in the shell
+pantry: dry
+search: roasted peanuts unsalted
+grams: { tbsp: 9 }
+nutrition: { product: "0814719015305", kcal: 582, protein: 25, carbs: 21.4, fat: 50, fiber: 10.7 }

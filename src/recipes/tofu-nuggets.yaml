@@ -1,0 +1,69 @@
+title: { en: Tofu nuggets, de: Tofu-Nuggets }
+summary:
+  en: Crunchy panko outside, tender inside. For everyone who thinks they don't like tofu.
+  de: Außen knuspriges Panko, innen zart. Für alle, die glauben, dass sie Tofu nicht mögen.
+source: { name: The Vegan Larder, url: "https://theveganlarder.com/crunchy-air-fryer-tofu-nuggets/" }
+image: ./tofu-nuggets.webp
+imagePrompt: A pile of rustic golden brown panko-crusted tofu nuggets, one bitten open showing white tofu inside, with a small bowl of creamy pink dip, on a white plate
+color: tomato
+diet: vegan
+servings: 2
+time: { prep: 15, cook: 10 }
+method: airFryer
+temp: 180
+course: main
+ninja: { minutes: [10, 15], plate: upper, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: tofu, item: tofu, amount: 300, unit: g, name: { en: "extra-firm tofu", de: "fester Tofu" } }
+  - { id: starch, item: corn-starch, amount: 3, unit: tbsp, name: { en: "potato or corn starch", de: "Kartoffel- oder Speisestärke" } }
+  - { id: water, item: water, amount: 30, unit: ml, name: { en: "water", de: "Wasser" } }
+  - { id: paprika, item: paprika, amount: 1, unit: tsp, name: { en: "smoked paprika", de: "geräuchertes Paprikapulver" } }
+  - { id: oregano, item: oregano, amount: 1, unit: tsp, name: { en: "dried oregano", de: "getrockneter Oregano" } }
+  - { id: chili, item: chili-flakes, amount: 1, unit: tsp, name: { en: "chili flakes", de: "Chiliflocken" } }
+  - { id: pepper, item: pepper, amount: 1, unit: tsp, name: { en: "pepper, white if you have it", de: "Pfeffer, am besten weißer" } }
+  - { id: panko, item: panko, amount: 80, unit: g, name: { en: "panko breadcrumbs", de: "Panko-Paniermehl" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tsp, name: { en: "neutral oil", de: "neutrales Öl" } }
+  - { id: salt, item: salt, amount: 1, unit: tsp, grams: 4, name: { en: "flaky salt", de: "Salzflocken" } }
+steps:
+  - title: { en: Tear the tofu, de: Tofu zerteilen }
+    text:
+      en: Pat the tofu dry. Tear it into pieces of about 3 cm. Rough edges get crispier than cut ones.
+      de: Tofu trocken tupfen. In etwa 3 cm große Stücke reißen. Raue Kanten werden knuspriger als geschnittene.
+    uses: [tofu]
+  - title: { en: Stir the batter, de: Panade anrühren }
+    text:
+      en: Whisk the starch, water, paprika, oregano, chili flakes, and pepper together. Turn the tofu in it until every piece is covered.
+      de: Stärke, Wasser, Paprika, Oregano, Chiliflocken und Pfeffer verrühren. Tofu darin wenden, bis jedes Stück bedeckt ist.
+    uses: [starch, water, paprika, oregano, chili, pepper]
+  - title: { en: Coat with panko, de: In Panko wälzen }
+    text:
+      en: Rub the oil into the panko with your fingers, so it browns evenly. Press the tofu into it on all sides.
+      de: Öl mit den Fingern ins Panko reiben, damit es gleichmäßig bräunt. Tofu von allen Seiten hineindrücken.
+    uses: [panko, oil]
+  - title: { en: First side, de: Erste Seite }
+    text:
+      en: Put the crisper plate in the upper position. Lay the nuggets on it without touching.
+      de: Crisper-Platte in die obere Position einsetzen. Nuggets so darauflegen, dass sie sich nicht berühren.
+    temp: 180
+    timer: 5
+  - title: { en: Turn and crisp, de: Wenden und knusprig garen }
+    text:
+      en: Turn the nuggets carefully. Cook until golden and crisp, up to 5 minutes more if needed.
+      de: Nuggets vorsichtig wenden. Garen, bis sie goldbraun und knusprig sind, bei Bedarf bis zu 5 Minuten länger.
+    temp: 180
+    timer: 5
+  - title: { en: Salt and serve, de: Salzen und servieren }
+    text:
+      en: Sprinkle with the salt and serve hot with your favorite dip.
+      de: Mit dem Salz bestreuen und heiß mit deinem liebsten Dip servieren.
+    uses: [salt]
+tips:
+  storage:
+    en: Keeps 4 to 5 days in the fridge, in an airtight container. The crust gets softer.
+    de: Hält luftdicht verpackt 4 bis 5 Tage im Kühlschrank. Die Kruste wird weicher.
+  freeze:
+    en: Freeze the nuggets and cook them straight from frozen.
+    de: Nuggets einfrieren und direkt gefroren garen.
+  swap:
+    en: Tempeh works instead of tofu.
+    de: Statt Tofu geht auch Tempeh.

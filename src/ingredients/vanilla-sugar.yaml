@@ -1,0 +1,6 @@
+name: { en: Vanilla sugar, de: Vanillezucker }
+draw: small white bowl of white sugar with tiny black specks and one vanilla pod
+pantry: dry
+search: Vanillezucker
+grams: { tsp: 4 }
+nutrition: { product: "4005394143049", kcal: 393, protein: 0.5, carbs: 97, fat: 0.5, fiber: 1.6 }

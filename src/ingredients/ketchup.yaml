@@ -1,0 +1,6 @@
+name: { en: Ketchup, de: Ketchup }
+draw: small white bowl of glossy red tomato ketchup
+pantry: sauces
+search: tomato ketchup
+grams: { tbsp: 17 }
+nutrition: { product: "0013000307550", kcal: 118, protein: 0, carbs: 29.4, fat: 0, fiber: 0 }

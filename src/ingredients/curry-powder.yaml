@@ -1,0 +1,6 @@
+name: { en: Curry powder, de: Currypulver }
+draw: small white bowl of bright yellow curry powder
+pantry: spices
+search: categories:"en:curry-powders"
+grams: { tsp: 2 }
+nutrition: { product: "3166296207732", kcal: 338, protein: 9.3, carbs: 49, fat: 9, fiber: 0 }

@@ -1,0 +1,60 @@
+title: { en: Garlic shrimp, de: Knoblauch-Garnelen }
+summary:
+  en: Ten minutes from the fridge to the plate, with garlic, paprika, and lemon.
+  de: Zehn Minuten vom Kühlschrank auf den Teller, mit Knoblauch, Paprika und Zitrone.
+source: { name: Preppy Kitchen, url: "https://preppykitchen.com/air-fryer-shrimp/" }
+image: ./garlic-shrimp.webp
+imagePrompt: A pile of glossy pink-orange roasted jumbo shrimp with tails, dusted with paprika and chopped parsley, with two lemon wedges, on a white plate
+color: lilac
+diet: fish
+servings: 4
+time: { prep: 5, cook: 5 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [5, 6], plate: upper, peoplePerDrawer: 2, basis: chart }
+ingredients:
+  - { id: shrimp, item: shrimp, amount: 450, unit: g, name: { en: "raw jumbo shrimp, peeled and deveined", de: "rohe Riesengarnelen, geschält und entdarmt" } }
+  - { id: oil, item: olive-oil, amount: 4, unit: tsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: "garlic powder", de: "Knoblauchpulver" } }
+  - { id: paprika, item: paprika, amount: 0.25, unit: tsp, name: { en: "paprika powder", de: "Paprikapulver" } }
+  - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: "salt", de: "Salz" } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: "black pepper", de: "schwarzer Pfeffer" } }
+  - { id: lemon, item: lemon, amount: 2, unit: tsp, name: { en: "lemon juice", de: "Zitronensaft" } }
+  - { id: parsley, item: parsley, measure: toServe, name: { en: "fresh parsley, chopped", de: "frische Petersilie, gehackt" } }
+steps:
+  - title: { en: Dry and season, de: Trocknen und würzen }
+    text:
+      en: Pat the shrimp dry. Toss them with the oil, garlic powder, paprika, salt, and pepper.
+      de: Garnelen trocken tupfen. Mit Öl, Knoblauchpulver, Paprika, Salz und Pfeffer mischen.
+    uses: [shrimp, oil, garlic, paprika, salt, pepper]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the upper position. Spread the shrimp on it in one layer.
+      de: Crisper-Platte in die obere Position einsetzen. Garnelen in einer Lage darauf verteilen.
+    temp: 200
+    timer: 3
+  - title: { en: Shake and finish, de: Schütteln und fertig garen }
+    text:
+      en: Shake the drawer. The shrimp are done when they are pink all over and no longer glassy, up to 1 minute more. Longer makes them rubbery.
+      de: Schublade schütteln. Die Garnelen sind fertig, wenn sie rundum rosa und nicht mehr glasig sind, höchstens 1 Minute länger. Sonst werden sie zäh.
+    temp: 200
+    timer: 2
+  - title: { en: Add lemon and serve, de: Mit Zitrone servieren }
+    text:
+      en: Toss the hot shrimp with the lemon juice and scatter the parsley on top.
+      de: Heiße Garnelen mit dem Zitronensaft mischen und mit Petersilie bestreuen.
+    uses: [lemon, parsley]
+tips:
+  storage:
+    en: Keeps up to 3 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 3 Tage im Kühlschrank.
+  reheat:
+    en: Air fry at 175 °C for just a few minutes.
+    de: Im Airfryer bei 175 °C nur wenige Minuten aufwärmen.
+  freeze:
+    en: Freeze the cooked shrimp for up to 3 months. Thaw in the fridge overnight.
+    de: Gegarte Garnelen bis zu 3 Monate einfrieren. Über Nacht im Kühlschrank auftauen.
+protein:
+  - { item: shrimp, amount: 75, unit: g, diet: fish, text: { en: "Simply more shrimp", de: "Einfach mehr Garnelen" } }
+  - { item: lentils-canned, amount: 150, unit: g, diet: vegan, text: { en: "A lentil salad underneath", de: "Ein Linsensalat darunter" } }

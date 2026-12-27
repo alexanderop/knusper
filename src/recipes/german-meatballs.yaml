@@ -1,0 +1,53 @@
+title: { en: German meatballs, de: Frikadellen }
+summary:
+  en: Juicy inside, browned outside, and no fat splashing around the kitchen.
+  de: Innen saftig, außen gebräunt, und in der Küche spritzt kein Fett.
+source: { name: Bake to the roots, url: "https://baketotheroots.de/einfache-airfryer-buletten-frikadellen/" }
+image: ./german-meatballs.webp
+imagePrompt: Six rustic browned German Frikadellen meat patties, slightly flattened, one cut open showing a juicy inside with bits of red onion, with a small bowl of yellow mustard, on a white plate
+color: lime
+diet: meat
+servings: 4
+time: { prep: 10, rest: 10, cook: 12 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [12, 12], plate: upper, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: mince, item: mixed-mince, amount: 500, unit: g, name: { en: "mixed ground beef and pork", de: "gemischtes Hackfleisch" } }
+  - { id: onion, item: onion, amount: 1, unit: piece, name: { en: "red onion, finely diced", de: "rote Zwiebel, fein gewürfelt" } }
+  - { id: egg, item: egg, amount: 1, unit: piece, name: { en: "egg", de: "Ei" } }
+  - { id: crumbs, item: panko, amount: 2, unit: tbsp, grams: 8, name: { en: "breadcrumbs", de: "Semmelbrösel" } }
+  - { id: oregano, item: oregano, amount: 1, unit: tsp, name: { en: "dried oregano", de: "getrockneter Oregano" } }
+  - { id: garlic, item: garlic-powder, amount: 1, unit: tsp, name: { en: "garlic powder", de: "Knoblauchpulver" } }
+  - { id: cayenne, item: cayenne, amount: 0.5, unit: tsp, name: { en: "cayenne pepper", de: "Cayennepfeffer" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
+  - { id: oil, item: olive-oil, measure: little, name: { en: "oil spray", de: "Öl-Spray" } }
+steps:
+  - title: { en: Mix the meat, de: Hack mischen }
+    text:
+      en: Knead the ground meat with the onion, egg, breadcrumbs, and all the spices until everything sticks together.
+      de: Hackfleisch mit Zwiebel, Ei, Semmelbröseln und allen Gewürzen verkneten, bis alles gut zusammenhält.
+    uses: [mince, onion, egg, crumbs, oregano, garlic, cayenne, salt]
+  - title: { en: Let it rest, de: Ruhen lassen }
+    text:
+      en: Cover the bowl and let the mix rest, so the breadcrumbs soak up the juice.
+      de: Schüssel abdecken und die Masse ruhen lassen, damit die Brösel den Saft aufnehmen.
+    timer: 10
+  - title: { en: Shape them, de: Formen }
+    text:
+      en: Shape the mix into balls with wet hands, 3 per person, and press them a little flat.
+      de: Mit nassen Händen Kugeln formen, 3 pro Person, und etwas flach drücken.
+  - title: { en: First side, de: Erste Seite }
+    text:
+      en: Put the crisper plate in the upper position and spray it with a little oil. Lay the meatballs on it without touching.
+      de: Crisper-Platte in die obere Position einsetzen und mit etwas Öl einsprühen. Frikadellen so darauflegen, dass sie sich nicht berühren.
+    uses: [oil]
+    temp: 200
+    timer: 6
+  - title: { en: Turn and finish, de: Wenden und fertig garen }
+    text:
+      en: Turn them over and finish cooking. They are done at 72 °C in the middle. Big ones take a little longer.
+      de: Wenden und fertig garen. Sie sind fertig, wenn sie in der Mitte 72 °C haben. Große brauchen etwas länger.
+    temp: 200
+    timer: 6

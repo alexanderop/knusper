@@ -1,0 +1,73 @@
+title: { en: Classic French fries, de: Klassische Pommes }
+summary:
+  en: Real potatoes, very little oil, golden edges. A hot bath makes them crisp.
+  de: Echte Kartoffeln, ganz wenig Öl, goldene Ränder. Ein heißes Bad macht sie knusprig.
+source: { name: Well Plated, url: "https://www.wellplated.com/air-fryer-french-fries/" }
+image: ./classic-french-fries.webp
+imagePrompt: A generous pile of golden crispy homemade French fries with some skin on, sprinkled with coarse salt, in a round white bowl
+color: sky
+diet: vegan
+servings: 2
+time: { prep: 15, rest: 10, cook: 23 }
+method: airFryer
+temp: 200
+course: side
+ninja: { minutes: [23, 25], plate: lower, peoplePerDrawer: 2, basis: chart }
+ingredients:
+  - { id: potatoes, item: potato, amount: 450, unit: g, name: { en: "starchy potatoes", de: "mehligkochende Kartoffeln" } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: "coarse salt", de: "grobes Salz" } }
+  - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: "garlic powder", de: "Knoblauchpulver" } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: "black pepper", de: "schwarzer Pfeffer" } }
+steps:
+  - title: { en: Cut the fries, de: Pommes schneiden }
+    text:
+      en: Scrub the potatoes and leave the skin on. Cut them into sticks about 1 cm thick. Equal sticks cook evenly.
+      de: Kartoffeln abbürsten und die Schale dranlassen. In etwa 1 cm dicke Stifte schneiden. Gleich dicke Stifte garen gleichmäßig.
+    uses: [potatoes]
+  - title: { en: Soak in hot water, de: Heiß einweichen }
+    text:
+      en: Cover the sticks with very hot tap water. This removes starch, so do not skip it.
+      de: Stifte mit sehr heißem Leitungswasser bedecken. Das löst die Stärke, also nicht auslassen.
+    timer: 10
+  - title: { en: Dry and season, de: Trocknen und würzen }
+    text:
+      en: Drain the sticks and dry them very well in a kitchen towel. Toss them with the oil, salt, garlic powder, and pepper.
+      de: Stifte abgießen und in einem Küchentuch sehr gut trocknen. Mit Öl, Salz, Knoblauchpulver und Pfeffer mischen.
+    uses: [oil, salt, garlic, pepper]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the lower position. Spread the fries out, two layers at most, so air gets in between.
+      de: Crisper-Platte in die untere Position einsetzen. Pommes in höchstens zwei Lagen verteilen, damit Luft dazwischen kommt.
+    temp: 200
+    timer: 8
+  - title: { en: Toss once, de: Einmal wenden }
+    text:
+      en: Toss the fries well with tongs and keep cooking.
+      de: Pommes mit einer Zange gut durchmischen und weitergaren.
+    temp: 200
+    timer: 8
+  - title: { en: Toss and crisp, de: Wenden und knusprig garen }
+    text:
+      en: Toss again and cook until golden brown, up to 2 minutes more if needed. Watch them near the end.
+      de: Noch einmal durchmischen und goldbraun garen, bei Bedarf bis zu 2 Minuten länger. Gegen Ende öfter nachsehen.
+    temp: 200
+    timer: 7
+  - title: { en: Salt and serve, de: Salzen und servieren }
+    text:
+      en: Add a pinch of salt right away and eat hot.
+      de: Sofort mit einer Prise Salz bestreuen und heiß essen.
+tips:
+  storage:
+    en: Keeps up to 3 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 3 Tage im Kühlschrank.
+  reheat:
+    en: Air fry at 190 °C in one layer until crisp.
+    de: Im Airfryer bei 190 °C in einer Lage knusprig aufwärmen.
+  freeze:
+    en: Freeze the fries side by side first, then pack them. They keep up to 3 months. Reheat from frozen.
+    de: Pommes erst nebeneinander anfrieren, dann verpacken. Hält bis zu 3 Monate. Gefroren aufwärmen.
+protein:
+  - { item: quark, amount: 150, unit: g, diet: vegetarian, text: { en: "Herb quark as a dip", de: "Kräuterquark als Dip" } }
+  - { item: edamame, amount: 100, unit: g, diet: vegan, text: { en: "Edamame on the side", de: "Edamame dazu" } }
+  - { item: egg, amount: 2, unit: piece, diet: vegetarian, text: { en: "Fried eggs with the fries", de: "Spiegeleier zu den Pommes" } }

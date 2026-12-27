@@ -1,0 +1,70 @@
+title: { en: Tofu gyros, de: Tofu-Gyros }
+summary:
+  en: Torn tofu in a yogurt and oregano marinade. Fill it into flatbread with tzatziki.
+  de: Gezupfter Tofu in einer Marinade aus Joghurt und Oregano. Mit Zaziki ins Fladenbrot.
+source: { name: The Plant Based School, url: "https://theplantbasedschool.com/marinated-tofu/" }
+image: ./tofu-gyros.webp
+imagePrompt: Warm folded flatbread filled with browned torn tofu pieces seasoned with paprika and oregano, with sliced tomato, red onion rings, and white tzatziki, on a white plate
+color: orange
+diet: vegetarian
+servings: 4
+time: { prep: 10, cook: 12 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [12, 15], plate: upper, peoplePerDrawer: 2, basis: chart }
+ingredients:
+  - { id: tofu, item: tofu, amount: 400, unit: g, name: { en: "firm tofu", de: "fester Tofu" } }
+  - { id: yogurt, item: greek-yogurt, amount: 120, unit: g, name: { en: "Greek yogurt", de: "griechischer Joghurt" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: soy, item: soy-sauce, amount: 1.5, unit: tbsp, name: { en: "soy sauce", de: "Sojasauce" } }
+  - { id: garlic, item: garlic, amount: 2, unit: clove, name: { en: "garlic, grated", de: "Knoblauch, gerieben" } }
+  - { id: oregano, item: oregano, amount: 1, unit: tsp, name: { en: "dried oregano", de: "getrockneter Oregano" } }
+  - { id: paprika, item: paprika, amount: 1, unit: tsp, name: { en: "smoked paprika", de: "geräuchertes Paprikapulver" } }
+  - { id: onion-powder, item: onion-powder, amount: 1, unit: tsp, name: { en: "onion powder", de: "Zwiebelpulver" } }
+  - { id: salt, item: salt, amount: 1, unit: tsp, name: { en: "salt", de: "Salz" } }
+  - { id: pepper, item: pepper, measure: toTaste, name: { en: "black pepper", de: "schwarzer Pfeffer" } }
+  - { id: tzatziki, item: greek-yogurt, measure: toServe, name: { en: "tzatziki", de: "Zaziki" } }
+  - { id: bread, item: tortilla, measure: toServe, name: { en: "flatbread, tomato, and onion", de: "Fladenbrot, Tomate und Zwiebel" } }
+steps:
+  - title: { en: Mix the marinade, de: Marinade rühren }
+    text:
+      en: Stir the yogurt, oil, soy sauce, garlic, oregano, paprika, onion powder, salt, and pepper together until smooth.
+      de: Joghurt, Öl, Sojasauce, Knoblauch, Oregano, Paprika, Zwiebelpulver, Salz und Pfeffer glatt rühren.
+    uses: [yogurt, oil, soy, garlic, oregano, paprika, onion-powder, salt, pepper]
+  - title: { en: Tear and coat the tofu, de: Tofu zupfen und wenden }
+    text:
+      en: Pat the tofu dry and tear it into bite-size pieces. Fold it into the marinade until everything is covered.
+      de: Tofu trocken tupfen und in mundgerechte Stücke reißen. Unter die Marinade heben, bis alles bedeckt ist.
+    uses: [tofu]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the upper position. Spread the tofu on it with a little space, so it roasts and does not steam.
+      de: Crisper-Platte in die obere Position einsetzen. Tofu mit etwas Abstand darauf verteilen, damit er röstet und nicht dämpft.
+    temp: 200
+    timer: 6
+  - title: { en: Shake and brown, de: Schütteln und bräunen }
+    text:
+      en: Shake the drawer and cook until the edges are golden brown, up to 3 minutes more if needed.
+      de: Schublade schütteln und garen, bis die Ränder goldbraun sind, bei Bedarf bis zu 3 Minuten länger.
+    temp: 200
+    timer: 6
+  - title: { en: Fill the bread, de: Brot füllen }
+    text:
+      en: Warm the flatbread. Fill it with the tofu, tomato, onion, and a big spoonful of tzatziki.
+      de: Fladenbrot aufwärmen. Mit Tofu, Tomate, Zwiebel und einem großen Löffel Zaziki füllen.
+    uses: [tzatziki, bread]
+tips:
+  storage:
+    en: Keeps up to 4 days in the fridge, in an airtight container. Also good cold in a salad.
+    de: Hält luftdicht verpackt bis zu 4 Tage im Kühlschrank. Schmeckt auch kalt im Salat.
+  freeze:
+    en: Freeze the cooked tofu for up to 3 months. Thaw in the fridge overnight.
+    de: Gegarten Tofu bis zu 3 Monate einfrieren. Über Nacht im Kühlschrank auftauen.
+  swap:
+    en: Plant-based yogurt makes it vegan. Tempeh or halloumi work instead of tofu.
+    de: Mit pflanzlichem Joghurt wird es vegan. Statt Tofu gehen Tempeh oder Halloumi.
+protein:
+  - { item: tofu, amount: 100, unit: g, diet: vegan, text: { en: "Simply more tofu", de: "Einfach mehr Tofu" } }
+  - { item: quark, amount: 100, unit: g, diet: vegetarian, text: { en: "Tzatziki made with quark", de: "Zaziki aus Quark" } }
+  - { item: feta, amount: 50, unit: g, diet: vegetarian, text: { en: "Feta crumbled into the bread", de: "Feta ins Brot bröseln" } }

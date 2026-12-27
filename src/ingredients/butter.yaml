@@ -1,0 +1,6 @@
+name: { en: Butter, de: Butter }
+draw: yellow block of butter with two slices cut off
+pantry: fresh
+search: categories:"en:unsalted-butters"
+grams: { tsp: 5, tbsp: 14 }
+nutrition: { product: "0766881212597", kcal: 743, protein: 0.7, carbs: 0.6, fat: 82, fiber: 0 }

@@ -1,0 +1,51 @@
+title: { en: Honey halloumi, de: Honig-Halloumi }
+summary:
+  en: Golden, squeaky cheese with a sweet and spicy glaze. Great on a big salad.
+  de: Goldener Grillkäse mit süß-würziger Glasur. Passt perfekt auf einen großen Salat.
+source: { name: Krumpli, url: "https://www.krumpli.co.uk/air-fryer-halloumi/" }
+image: ./honey-halloumi.webp
+imagePrompt: Six thick slices of golden brown roasted halloumi with a glossy honey glaze, sprinkled with paprika and dried mint, on a bed of green salad leaves, on a white plate
+color: mint
+diet: vegetarian
+servings: 2
+time: { prep: 5, rest: 5, cook: 6 }
+method: airFryer
+temp: 200
+course: main
+# Ninja's chart gives 12 to 15 minutes, but for plain halloumi. The honey glaze would burn, so the time comes from the source.
+ninja: { minutes: [6, 8], plate: upper, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: halloumi, item: halloumi, amount: 225, unit: g, name: { en: "halloumi", de: "Halloumi" } }
+  - { id: honey, item: honey, amount: 2, unit: tbsp, name: { en: "honey, spicy if you like", de: "Honig, gern ein scharfer" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: paprika, item: paprika, amount: 1, unit: tsp, name: { en: "sweet paprika powder", de: "edelsüßes Paprikapulver" } }
+  - { id: mint, item: mint-dried, amount: 1, unit: tsp, name: { en: "dried mint", de: "getrocknete Minze" } }
+  - { id: lemon, item: lemon, amount: 1, unit: tsp, name: { en: "lemon juice", de: "Zitronensaft" } }
+steps:
+  - title: { en: Mix the glaze, de: Glasur mischen }
+    text:
+      en: Stir the honey, oil, paprika, mint, and lemon juice together in a flat bowl.
+      de: Honig, Öl, Paprika, Minze und Zitronensaft in einer flachen Schüssel verrühren.
+    uses: [honey, oil, paprika, mint, lemon]
+  - title: { en: Coat the cheese, de: Käse einlegen }
+    text:
+      en: Cut the halloumi into slices about 1 cm thick. Turn them in the glaze and let them sit.
+      de: Halloumi in etwa 1 cm dicke Scheiben schneiden. In der Glasur wenden und ziehen lassen.
+    uses: [halloumi]
+    timer: 5
+  - title: { en: First side, de: Erste Seite }
+    text:
+      en: Put the crisper plate in the upper position. Lay the slices on it with space between them and keep the rest of the glaze.
+      de: Crisper-Platte in die obere Position einsetzen. Scheiben mit etwas Abstand darauflegen und die übrige Glasur aufheben.
+    temp: 200
+    timer: 3
+  - title: { en: Turn and brown, de: Wenden und bräunen }
+    text:
+      en: Turn the slices and cook until golden, up to 2 minutes more. Check often, because honey burns fast.
+      de: Scheiben wenden und goldbraun garen, bis zu 2 Minuten länger. Oft nachsehen, denn Honig verbrennt schnell.
+    temp: 200
+    timer: 3
+  - title: { en: Glaze and serve, de: Glasieren und servieren }
+    text:
+      en: Pour the rest of the glaze over the cheese and eat right away. It gets firm when it cools.
+      de: Übrige Glasur über den Käse geben und sofort essen. Kalt wird er fest.

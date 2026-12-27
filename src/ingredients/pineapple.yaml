@@ -1,0 +1,4 @@
+name: { en: Pineapple, de: Ananas }
+draw: half a ripe pineapple with leaves and a few yellow chunks in front
+search: pineapple chunks in juice
+nutrition: { product: "0007078413100", kcal: 57, protein: 0, carbs: 13.6, fat: 0, fiber: 0 }

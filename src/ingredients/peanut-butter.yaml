@@ -1,0 +1,6 @@
+name: { en: Peanut butter, de: Erdnussmus }
+draw: small open glass jar of smooth creamy peanut butter with a swirl on top
+pantry: sauces
+search: smooth peanut butter
+grams: { tbsp: 16 }
+nutrition: { product: "6410405337504", kcal: 608, protein: 30, carbs: 12, fat: 47, fiber: 8.2 }

@@ -1,0 +1,6 @@
+name: { en: Honey, de: Honig }
+draw: small glass jar of golden honey with a wooden honey dipper
+pantry: sauces
+search: Blütenhonig
+grams: { tsp: 7, tbsp: 20 }
+nutrition: { product: "4058172933172", kcal: 302, protein: 0.4, carbs: 75, fat: 0.5, fiber: 0 }

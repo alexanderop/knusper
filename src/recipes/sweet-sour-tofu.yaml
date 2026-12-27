@@ -1,0 +1,78 @@
+title: { en: Sweet and sour tofu, de: Süß-saurer Tofu }
+summary:
+  en: Like from the takeaway, with crisp tofu, bell pepper, and pineapple.
+  de: Fast wie vom Imbiss, mit knusprigem Tofu, Paprika und Ananas.
+source: { name: Christie at Home, url: "https://christieathome.com/blog/air-fryer-sweet-and-sour-tofu/" }
+image: ./sweet-sour-tofu.webp
+imagePrompt: Crispy golden tofu cubes in a glossy bright red sweet and sour sauce with red bell pepper pieces, onion and yellow pineapple chunks, topped with sliced spring onion, in a shallow white bowl
+color: sky
+diet: vegan
+servings: 4
+time: { prep: 15, cook: 12 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [12, 15], plate: upper, peoplePerDrawer: 2, basis: chart }
+ingredients:
+  - { id: tofu, item: tofu, amount: 450, unit: g, name: { en: "extra-firm tofu", de: "fester Tofu" } }
+  - { id: starch, item: corn-starch, amount: 40, unit: g, name: { en: "corn starch for the tofu", de: "Speisestärke für den Tofu" } }
+  - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: "salt", de: "Salz" } }
+  - { id: spray, item: olive-oil, measure: little, name: { en: "oil spray", de: "Öl-Spray" } }
+  - { id: ketchup, item: ketchup, amount: 80, unit: g, name: { en: "ketchup", de: "Ketchup" } }
+  - { id: sugar, item: sugar, amount: 100, unit: g, name: { en: "brown sugar", de: "brauner Zucker" } }
+  - { id: vinegar, item: rice-vinegar, amount: 4, unit: tbsp, name: { en: "rice vinegar", de: "Reisessig" } }
+  - { id: soy, item: soy-sauce, amount: 1, unit: tbsp, name: { en: "soy sauce", de: "Sojasauce" } }
+  - { id: starch-sauce, item: corn-starch, amount: 1, unit: tbsp, name: { en: "corn starch for the sauce", de: "Speisestärke für die Sauce" } }
+  - { id: water, item: water, amount: 30, unit: ml, name: { en: "cold water", de: "kaltes Wasser" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tsp, name: { en: "oil for the pan", de: "Öl für die Pfanne" } }
+  - { id: bell-pepper, item: bell-pepper, amount: 1, unit: piece, name: { en: "red bell pepper, diced", de: "rote Paprika, gewürfelt" } }
+  - { id: onion, item: onion, amount: 1, unit: piece, name: { en: "onion, diced", de: "Zwiebel, gewürfelt" } }
+  - { id: pineapple, item: pineapple, amount: 165, unit: g, name: { en: "pineapple chunks, fresh or canned", de: "Ananasstücke, frisch oder aus der Dose" } }
+  - { id: spring-onion, item: spring-onion, amount: 1, unit: piece, name: { en: "spring onion, sliced", de: "Frühlingszwiebel in Ringen" } }
+steps:
+  - title: { en: Mix the sauce, de: Sauce mischen }
+    text:
+      en: Stir the ketchup, sugar, vinegar, soy sauce, starch, and cold water together until there are no lumps.
+      de: Ketchup, Zucker, Essig, Sojasauce, Stärke und kaltes Wasser verrühren, bis keine Klümpchen mehr da sind.
+    uses: [ketchup, sugar, vinegar, soy, starch-sauce, water]
+  - title: { en: Coat the tofu, de: Tofu bestäuben }
+    text:
+      en: Cut the tofu into 2 cm cubes and pat them very dry. Toss them in the starch and salt until they are white all over.
+      de: Tofu in 2 cm große Würfel schneiden und sehr gut trocken tupfen. In Stärke und Salz wenden, bis er rundum weiß ist.
+    uses: [tofu, starch, salt]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the upper position. Spread the tofu on it with space between the cubes and spray it with oil.
+      de: Crisper-Platte in die obere Position einsetzen. Tofu mit etwas Abstand darauf verteilen und mit Öl einsprühen.
+    uses: [spray]
+    temp: 200
+    timer: 8
+  - title: { en: Turn and crisp, de: Wenden und knusprig garen }
+    text:
+      en: Turn the tofu and cook until golden, up to 3 minutes more. Cook the vegetables meanwhile, they are the next step.
+      de: Tofu wenden und goldbraun garen, bis zu 3 Minuten länger. In der Zeit das Gemüse braten, das ist der nächste Schritt.
+    temp: 200
+    timer: 4
+  - title: { en: Fry the vegetables, de: Gemüse braten }
+    text:
+      en: Heat the oil in a large pan. Fry the onion and bell pepper until soft. Add the pineapple and sauce and let it bubble until thick.
+      de: Öl in einer großen Pfanne erhitzen. Zwiebel und Paprika weich braten. Ananas und Sauce zugeben und einkochen, bis sie dick wird.
+    uses: [oil, onion, bell-pepper, pineapple]
+  - title: { en: Toss and serve, de: Mischen und servieren }
+    text:
+      en: Fold the crisp tofu into the sauce and take the pan off the heat. Scatter the spring onion on top and eat right away.
+      de: Knusprigen Tofu unter die Sauce heben und die Pfanne vom Herd nehmen. Mit Frühlingszwiebel bestreuen und gleich essen.
+    uses: [spring-onion]
+tips:
+  storage:
+    en: Keeps up to 4 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 4 Tage im Kühlschrank.
+  reheat:
+    en: Warm it in a pan on medium heat.
+    de: In der Pfanne bei mittlerer Hitze aufwärmen.
+  freeze:
+    en: Better not. Freezing changes the texture of the tofu.
+    de: Lieber nicht. Einfrieren verändert die Konsistenz vom Tofu.
+protein:
+  - { item: tofu, amount: 100, unit: g, diet: vegan, text: { en: "Simply more tofu", de: "Einfach mehr Tofu" } }
+  - { item: edamame, amount: 100, unit: g, diet: vegan, text: { en: "Edamame in the sauce for the last minutes", de: "Edamame für die letzten Minuten in die Sauce" } }

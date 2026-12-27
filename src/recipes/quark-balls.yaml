@@ -1,0 +1,57 @@
+title: { en: Quark doughnut balls, de: Quarkbällchen }
+summary:
+  en: Fluffy little doughnuts from the funfair, baked instead of deep-fried.
+  de: Fluffige Bällchen wie vom Jahrmarkt, gebacken statt frittiert.
+source: { name: Lecker, url: "https://www.lecker.de/saftige-quarkbaellchen-aus-dem-airfryer-14582.html" }
+image: ./quark-balls.webp
+imagePrompt: A pile of seven golden brown round quark doughnut balls coated in sparkling white sugar, one broken open showing a fluffy pale yellow crumb, on a white plate
+color: pink
+diet: vegetarian
+servings: 4
+time: { prep: 15, rest: 15, cook: 10 }
+method: airFryer
+temp: 180
+course: snack
+ninja: { minutes: [10, 12], plate: lower, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: flour, item: flour, amount: 250, unit: g, name: { en: "wheat flour", de: "Weizenmehl" } }
+  - { id: quark, item: quark, amount: 250, unit: g, name: { en: "low-fat quark", de: "Magerquark" } }
+  - { id: sugar, item: sugar, amount: 80, unit: g, name: { en: "sugar", de: "Zucker" } }
+  - { id: eggs, item: egg, amount: 2, unit: piece, name: { en: "eggs", de: "Eier" } }
+  - { id: butter, item: butter, amount: 25, unit: g, name: { en: "soft butter", de: "weiche Butter" } }
+  # The source says one sachet, which is 15 g in Germany.
+  - { id: baking-powder, item: baking-powder, amount: 15, unit: g, name: { en: "baking powder", de: "Backpulver" } }
+  - { id: vanilla, item: vanilla-sugar, measure: little, name: { en: "vanilla sugar", de: "Vanillezucker" } }
+  - { id: salt, item: salt, measure: little, name: { en: "salt", de: "Salz" } }
+  - { id: butter-top, item: butter, measure: little, name: { en: "melted butter for brushing", de: "geschmolzene Butter zum Bestreichen" } }
+  - { id: sugar-top, item: sugar, measure: little, name: { en: "sugar for rolling", de: "Zucker zum Wälzen" } }
+steps:
+  - title: { en: Knead the dough, de: Teig kneten }
+    text:
+      en: Knead the flour, baking powder, sugar, vanilla sugar, salt, quark, soft butter, and eggs with the dough hooks of a mixer until smooth.
+      de: Mehl, Backpulver, Zucker, Vanillezucker, Salz, Quark, weiche Butter und Eier mit den Knethaken zu einem glatten Teig kneten.
+    uses: [flour, baking-powder, sugar, vanilla, salt, quark, butter, eggs]
+  - title: { en: Shape and rest, de: Formen und ruhen lassen }
+    text:
+      en: Shape balls with floured hands, 3 per person. Cover them on a floured surface and let them rest.
+      de: Mit bemehlten Händen Bällchen formen, 3 pro Person. Auf einer bemehlten Fläche abdecken und ruhen lassen.
+    timer: 15
+  - title: { en: First half, de: Erste Hälfte }
+    text:
+      en: Put the crisper plate in the lower position. Cut baking paper to fit, so no edge sticks up, and lay it in together with the balls. Leave space between them.
+      de: Crisper-Platte in die untere Position einsetzen. Backpapier passend zuschneiden, damit nichts hochsteht, und zusammen mit den Bällchen hineinlegen. Etwas Abstand lassen.
+    temp: 180
+    timer: 5
+  - title: { en: Turn and finish, de: Wenden und fertig backen }
+    text:
+      en: Turn the balls and bake until golden brown, up to 2 minutes more if needed.
+      de: Bällchen wenden und goldbraun backen, bei Bedarf bis zu 2 Minuten länger.
+    temp: 180
+    timer: 5
+  - title: { en: Roll in sugar, de: In Zucker wälzen }
+    text:
+      en: Brush the hot balls with a little melted butter and roll them in sugar. They taste best warm.
+      de: Heiße Bällchen mit etwas geschmolzener Butter bestreichen und in Zucker wälzen. Lauwarm schmecken sie am besten.
+    uses: [butter-top, sugar-top]
+protein:
+  - { item: quark, amount: 150, unit: g, diet: vegetarian, text: { en: "Quark with berries next to them", de: "Quark mit Beeren dazu" } }

@@ -1,0 +1,65 @@
+title: { en: Meat pinwheels, de: Hack-Schnecken }
+summary:
+  en: Ground meat rolled up with ham and melting cheese, then sliced. Easy to prepare a day ahead.
+  de: Hackfleisch, aufgerollt mit Schinken und schmelzendem Käse, dann geschnitten. Lässt sich gut vorbereiten.
+source: { name: Rosario Cooking (YouTube), url: "https://www.youtube.com/watch?v=V9Xv9wXVkZM" }
+image: ./meat-pinwheels.webp
+imagePrompt: Six round browned meat pinwheel slices with a visible spiral of pink ham and golden melted cheese inside ground meat, crusty cheese on top, sprinkled with a little parsley, on a white plate
+color: mint
+diet: meat
+# The video names no servings. It cuts 12 slices, which is 3 per person.
+servings: 4
+time: { prep: 20, rest: 120, cook: 20 }
+method: airFryer
+temp: 180
+course: main
+ninja: { minutes: [20, 20], plate: upper, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: mince, item: mixed-mince, amount: 500, unit: g, name: { en: "fresh ground meat, for example mixed", de: "frisches Hackfleisch, zum Beispiel gemischtes" } }
+  - { id: egg, item: egg, amount: 1, unit: piece, name: { en: "egg", de: "Ei" } }
+  - { id: crumbs, item: panko, amount: 40, unit: g, name: { en: "breadcrumbs", de: "Semmelbrösel" } }
+  - { id: parmesan, item: parmesan, amount: 40, unit: g, name: { en: "parmesan, grated", de: "Parmesan, gerieben" } }
+  - { id: parsley, item: parsley, amount: 1, unit: bunch, grams: 15, name: { en: "fresh parsley, chopped", de: "frische Petersilie, gehackt" } }
+  - { id: paprika, item: paprika, amount: 0.5, unit: tsp, name: { en: "sweet paprika powder", de: "edelsüßes Paprikapulver" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt", de: "Salz" } }
+  - { id: pepper, item: pepper, amount: 1, unit: pinch, grams: 0.2, name: { en: "black pepper", de: "schwarzer Pfeffer" } }
+  - { id: cheese, item: edam, amount: 150, unit: g, name: { en: "Edam in slices", de: "Edamer in Scheiben" } }
+  - { id: ham, item: ham, amount: 150, unit: g, name: { en: "cooked ham, thin slices", de: "Kochschinken in dünnen Scheiben" } }
+steps:
+  - title: { en: Knead the meat, de: Hack verkneten }
+    text:
+      en: Knead the ground meat with the egg, breadcrumbs, parmesan, parsley, paprika, salt, and pepper until everything sticks together.
+      de: Hackfleisch mit Ei, Semmelbröseln, Parmesan, Petersilie, Paprika, Salz und Pfeffer verkneten, bis alles gut zusammenhält.
+    uses: [mince, egg, crumbs, parmesan, parsley, paprika, salt, pepper]
+  - title: { en: Press it flat, de: Flach drücken }
+    text:
+      en: Press the meat into an even, thin rectangle on baking paper. Cover it with the cheese, then with the ham. Leave a small edge free all around.
+      de: Hack auf Backpapier zu einem gleichmäßig dünnen Rechteck drücken. Erst mit dem Käse, dann mit dem Schinken belegen. Rundherum einen kleinen Rand frei lassen.
+    uses: [cheese, ham]
+  - title: { en: Roll it up, de: Aufrollen }
+    text:
+      en: Roll the meat up tightly from the long side and use the paper to lift it. Wrap the roll in the paper and twist the ends shut.
+      de: Hack von der langen Seite her fest aufrollen und dabei mit dem Papier nachhelfen. Rolle ins Papier wickeln und die Enden zudrehen.
+  - title: { en: Firm up in the freezer, de: Im Gefrierfach fest werden lassen }
+    text:
+      en: Put the roll in the freezer for about 2 hours. It should be firm, but not frozen through, so you can cut it cleanly.
+      de: Rolle für etwa 2 Stunden ins Gefrierfach legen. Sie soll fest, aber nicht durchgefroren sein, dann lässt sie sich sauber schneiden.
+    timer: 120
+  - title: { en: Cut the slices, de: Scheiben schneiden }
+    text:
+      en: Unwrap the roll and cut it into slices about 2 cm thick with a sharp knife. You get 3 per person.
+      de: Rolle auswickeln und mit einem scharfen Messer in etwa 2 cm dicke Scheiben schneiden. Das ergibt 3 pro Person.
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the upper position. Cut baking paper to fit, so no edge sticks up, and lay it in together with the slices, side by side. They are done when the cheese is golden and the meat reaches 72 °C inside.
+      de: Crisper-Platte in die obere Position einsetzen. Backpapier passend zuschneiden, damit nichts hochsteht, und zusammen mit den Scheiben hineinlegen, eine neben der anderen. Sie sind fertig, wenn der Käse goldbraun ist und das Fleisch innen 72 °C hat.
+    temp: 180
+    timer: 20
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Lift the slices out with a spatula and eat them hot. A green salad goes well with them.
+      de: Scheiben mit einem Pfannenwender herausheben und heiß essen. Dazu passt ein grüner Salat.
+tips:
+  freeze:
+    en: Freeze the raw slices and cook them whenever you want. Only do this with fresh meat that was not frozen before.
+    de: Rohe Scheiben einfrieren und garen, wann du willst. Das geht nur mit frischem Hack, das noch nicht gefroren war.

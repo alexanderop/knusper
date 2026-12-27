@@ -1,0 +1,4 @@
+name: { en: Smoked tofu, de: Räuchertofu }
+draw: rectangular block of golden brown smoked tofu with two slices cut off, pale inside
+search: Räuchertofu
+nutrition: { product: "26557304", kcal: 146, protein: 15, carbs: 1.9, fat: 8.5, fiber: 1 }
