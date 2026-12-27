@@ -390,11 +390,59 @@ h1:focus {
   margin-inline: auto;
 }
 
+.recipe-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.share {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0.25rem 1.1rem 0.25rem 0.9rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: transparent;
+  font-weight: 700;
+  touch-action: manipulation;
+}
+
+.share svg {
+  width: 1.5rem;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 2.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.toast {
+  position: fixed;
+  inset: auto 0 calc(6.5rem + env(safe-area-inset-bottom));
+  z-index: 1;
+  width: fit-content;
+  max-width: calc(100% - 2 * var(--gutter));
+  margin-inline: auto;
+  padding: 0.6rem 1.25rem;
+  border-radius: 999px;
+  color: var(--led);
+  background: var(--panel);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.toast:empty {
+  display: none;
+}
+
 .display {
   display: inline-flex;
-  gap: 2rem;
-  margin-top: 1.5rem;
-  padding: 0.9rem 1.5rem 0.75rem;
+  gap: 1.5rem;
+  padding: 0.9rem 1.25rem 0.75rem;
   border-radius: var(--radius);
   color: var(--led);
   background: var(--panel);
@@ -407,7 +455,8 @@ h1:focus {
 }
 
 .display dd {
-  font: 800 2.5rem/1 var(--font-display);
+  font: 800 clamp(2rem, 10.5vw, 2.5rem) / 1 var(--font-display);
+  white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 

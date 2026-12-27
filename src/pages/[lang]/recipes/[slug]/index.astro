@@ -23,7 +23,14 @@ const path = `recipes/${recipe.id}/`;
 const { perPerson, perIngredient } = recipeNutrition(recipe);
 ---
 
-<Page lang={lang} path={path} title={`${data.title[lang]} – Knusper`} description={data.summary[lang]} color={data.color}>
+<Page
+  lang={lang}
+  path={path}
+  title={`${data.title[lang]} – Knusper`}
+  description={data.summary[lang]}
+  color={data.color}
+  picture={data.image}
+>
   <article class="recipe" data-slug={recipe.id}>
     <RecipeHead recipe={recipe} lang={lang} path={path} />
 

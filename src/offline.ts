@@ -7,10 +7,13 @@ import ts from 'typescript';
 
 async function listFiles(root: string): Promise<string[]> {
   const entries = await readdir(root, { recursive: true, withFileTypes: true });
-  return entries
-    .filter((entry) => entry.isFile() && !entry.name.startsWith('.'))
-    .map((entry) => path.relative(root, path.join(entry.parentPath, entry.name)))
-    .toSorted();
+  return (
+    entries
+      // The JPEGs are only for link previews in other apps.
+      .filter((entry) => entry.isFile() && !entry.name.startsWith('.') && !entry.name.endsWith('.jpg'))
+      .map((entry) => path.relative(root, path.join(entry.parentPath, entry.name)))
+      .toSorted()
+  );
 }
 
 /** Browsers run plain JavaScript, so the types have to go. */

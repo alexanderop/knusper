@@ -1,0 +1,24 @@
+---
+import { ui, type Lang } from '../i18n';
+
+interface Props {
+  title: string;
+  lang: Lang;
+}
+const { title, lang } = Astro.props;
+const t = ui[lang];
+---
+
+<button type="button" class="share" data-share={title} data-copied={t.linkCopied}>
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M7 11H5v10h14V11h-2"></path>
+  </svg>
+  <span>{t.share}</span>
+</button>
+<p class="toast" role="status" data-share-status></p>
+
+<script>
+  import { find, findButton } from '../scripts/dom';
+  import { setupShare } from '../scripts/share';
+  setupShare(findButton(document, '[data-share]'), find(document, '[data-share-status]'));
+</script>
