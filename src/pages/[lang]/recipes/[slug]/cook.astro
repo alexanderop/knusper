@@ -27,7 +27,6 @@ const titles = [t.getReady, ...data.steps.map((step) => step.title[lang]), t.enj
   title={`${t.startCooking}: ${data.title[lang]} – Knusper`}
   description={data.summary[lang]}
   color={data.color}
-  picture={data.image}
 >
   <ui-stepper class="cook" data-slug={recipe.id} aria-label={t.steps} linear="false" loop="false" default-value="0">
     <StickerRain recipe={recipe} />

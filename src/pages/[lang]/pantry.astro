@@ -5,7 +5,7 @@ import PantryItem from '../../components/PantryItem.astro';
 import Toasts from '../../components/Toasts.astro';
 import { langs, shelves, ui, type Lang } from '../../i18n';
 import Page from '../../layouts/Page.astro';
-import { averageToBuy, basicsOf } from '../../pantry';
+import { basics, toBuy } from '../../recipes';
 import { url } from '../../url';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
@@ -16,13 +16,6 @@ interface Props {
 const { lang } = Astro.props;
 const t = ui[lang];
 const ingredients = new Map((await getCollection('ingredients')).map(({ id, data }) => [id, data]));
-// Water comes out of the tap.
-const recipes = (await getCollection('recipes')).map(({ data }) =>
-  data.ingredients.map(({ item }) => item.id).filter((id) => id !== 'water'),
-);
-const lasting = new Set([...ingredients].flatMap(([id, { pantry }]) => (pantry ? [id] : [])));
-const basics = basicsOf(recipes, lasting);
-const toBuy = averageToBuy(recipes, new Set(basics.map(({ id }) => id)));
 ---
 
 <Page lang={lang} path="pantry/" title={`${t.pantryTitle} – Knusper`} description={t.pantryIntro} color="sky">

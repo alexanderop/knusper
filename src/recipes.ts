@@ -2,6 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import type { ImageMetadata } from 'astro';
 import { langs } from './i18n';
 import { isLowInProtein, sumNutrition } from './nutrition';
+import { averageToBuy, basicsOf } from './pantry';
 
 export type Recipe = CollectionEntry<'recipes'>;
 
@@ -43,6 +44,15 @@ export const isFryerRecipe = (recipe: Recipe): recipe is FryerRecipe =>
   recipe.data.method === 'airFryer' && recipe.data.temp !== undefined && recipe.data.ninja !== undefined;
 
 const allRecipes = await getCollection('recipes');
+
+// Water comes out of the tap.
+const shoppingLists = allRecipes.map(({ data }) => data.ingredients.map(({ item }) => item.id).filter((id) => id !== 'water'));
+const lasting = new Set([...foods].flatMap(([id, { pantry }]) => (pantry ? [id] : [])));
+
+/** What to always have at home, most used first. */
+export const basics = basicsOf(shoppingLists, lasting);
+/** What is left to buy for a recipe on average when all of that is there. */
+export const toBuy = averageToBuy(shoppingLists, new Set(basics.map(({ id }) => id)));
 
 const MAX_PAIRINGS = 4;
 

@@ -62,6 +62,7 @@ All air fryer recipes are written for this model. Its official quick start guide
 - `src/arrange.ts`: orders the tiles of the start page, so that equal colors never touch
 - `src/scripts/filter.ts`: search and filters of the start page, kept in the address (`?q=`, `diet=`, `show=`)
 - `scripts/make-icons.ts`: draws the icons (`pnpm icon:image filters` or `details`). A new filter or kind of tip needs an icon.
+- `src/og.ts`, `src/pages/og/`: draw the preview picture (1200 × 630) that chat apps show for a shared link, one per page and language. New recipes get theirs in the build. A page without one fails the build.
 - `src/pantry.ts`: picks the things to always have at home by counting the recipes (page `pantry/`)
 - `src/schema.ts`: recipe data for search engines and recipe apps (JSON-LD)
 - `src/scripts/cook.ts`: cooking mode (steps, timers, alarm, screen stays on)

@@ -74,6 +74,11 @@
     "edam",
     "Vanillequark",
     "Kichererbsensalat",
-    "Tofuwürfel"
+    "Tofuwürfel",
+    "sofia",
+    "fontfile",
+    "mozjpeg",
+    "pangocairo",
+    "fontconfig"
   ]
 }
