@@ -1,0 +1,5 @@
+name: { en: Salmon, de: Lachs }
+draw: raw orange salmon fillet with silver skin
+search: categories:"en:salmon-fillets"
+grams: { piece: 170 }
+nutrition: { product: "20103781", kcal: 210, protein: 20.2, carbs: 0, fat: 14.2, fiber: 0 }

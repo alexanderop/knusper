@@ -1,0 +1,4 @@
+name: { en: Feta, de: Feta }
+draw: block of white crumbly feta cheese with a few crumbs
+search: categories:"en:feta"
+nutrition: { product: "20653781", kcal: 276, protein: 15.4, carbs: 1.8, fat: 23, fiber: 0 }

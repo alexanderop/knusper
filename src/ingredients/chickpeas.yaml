@@ -1,0 +1,4 @@
+name: { en: Dried chickpeas, de: Getrocknete Kichererbsen }
+draw: small burlap sack spilling dried beige chickpeas
+search: dried chickpeas
+nutrition: { product: "5601474112142", kcal: 340, protein: 20, carbs: 44, fat: 6, fiber: 16 }

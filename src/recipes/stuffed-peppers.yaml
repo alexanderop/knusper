@@ -1,0 +1,69 @@
+title: { en: Stuffed peppers, de: Gefüllte Paprika }
+summary:
+  en: A full dinner in one pepper, with lean beef, rice, and melted mozzarella.
+  de: Ein ganzes Abendessen in einer Paprika, mit magerem Rind, Reis und Mozzarella.
+source: { name: Feel Good Foodie, url: "https://feelgoodfoodie.net/recipe/air-fryer-stuffed-peppers/" }
+image: ./stuffed-peppers.webp
+imagePrompt: Three roasted red and yellow bell peppers standing upright, stuffed with ground beef, tomato and rice, topped with browned melted mozzarella, on a white oval plate
+color: lime
+diet: meat
+servings: 4
+time: { prep: 10, cook: 35 }
+method: airFryer
+temp: 180
+ingredients:
+  - { id: peppers, item: bell-pepper, amount: 4, unit: piece, name: { en: large bell peppers, de: große Paprika } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: onion, item: onion, amount: 1, unit: piece, grams: 70, name: { en: "small onion, diced", de: "kleine Zwiebel, gewürfelt" } }
+  - { id: beef, item: ground-beef, amount: 450, unit: g, name: { en: lean ground beef, de: mageres Rinderhackfleisch } }
+  - { id: garlic, item: garlic, amount: 3, unit: clove, name: { en: "garlic, minced", de: "Knoblauch, fein gehackt" } }
+  - { id: tomato, item: tomato-passata, amount: 425, unit: g, name: { en: tomato passata, de: passierte Tomaten } }
+  - { id: herbs, item: italian-herbs, amount: 1.5, unit: tsp, name: { en: Italian herbs for the filling, de: italienische Kräuter für die Füllung } }
+  - { id: paprika, item: paprika, amount: 1, unit: tsp, name: { en: paprika powder, de: Paprikapulver } }
+  - { id: salt, item: salt, amount: 1, unit: tsp, name: { en: salt, de: Salz } }
+  - { id: pepper, item: pepper, amount: 0.5, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
+  - { id: rice, item: rice, amount: 175, unit: g, name: { en: cooked rice, de: gekochter Reis } }
+  - { id: mozzarella, item: mozzarella, amount: 115, unit: g, name: { en: grated mozzarella, de: geriebener Mozzarella } }
+  - { id: herbs-top, item: italian-herbs, amount: 0.5, unit: tsp, name: { en: Italian herbs for the top, de: italienische Kräuter zum Bestreuen } }
+steps:
+  - title: { en: Prep the peppers, de: Paprika vorbereiten }
+    text:
+      en: Slice off the tops and dice them. Remove the seeds and keep the peppers whole.
+      de: Deckel abschneiden und würfeln. Kerne entfernen und die Paprika ganz lassen.
+    uses: [peppers]
+  - title: { en: Fry the onion, de: Zwiebel anbraten }
+    text:
+      en: Heat the oil in a pan over medium-high heat. Fry the onion and diced pepper tops until soft and brown, 6 to 7 minutes.
+      de: Öl in einer Pfanne bei mittlerer bis hoher Hitze erhitzen. Zwiebel und Paprikawürfel 6 bis 7 Minuten weich und braun braten.
+    uses: [oil, onion]
+    timer: 6
+  - title: { en: Brown the beef, de: Hackfleisch anbraten }
+    text:
+      en: Add the beef and break it up until no pink is left. Stir in the garlic for the last minute.
+      de: Hackfleisch zugeben und krümelig braten, bis nichts mehr rosa ist. In der letzten Minute den Knoblauch einrühren.
+    uses: [beef, garlic]
+  - title: { en: Simmer the filling, de: Füllung einkochen }
+    text:
+      en: Stir in the passata and spices and let it bubble until thick, about 5 minutes. Take the pan off the heat and mix in the rice.
+      de: Passierte Tomaten und Gewürze einrühren und etwa 5 Minuten dick einkochen. Pfanne vom Herd nehmen und den Reis untermischen.
+    uses: [tomato, herbs, paprika, salt, pepper, rice]
+    timer: 5
+  - title: { en: Preheat, de: Vorheizen }
+    text:
+      en: Heat the empty air fryer. Meanwhile, pack the filling tightly into the peppers.
+      de: Die leere Heißluftfritteuse vorheizen. Inzwischen die Füllung fest in die Paprika drücken.
+    temp: 180
+    timer: 5
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Stand the peppers upright in the basket and cook.
+      de: Paprika aufrecht in den Korb stellen und garen.
+    temp: 180
+    timer: 10
+  - title: { en: Melt the cheese, de: Käse schmelzen }
+    text:
+      en: Top with the mozzarella and herbs. Cook until the cheese is brown and bubbling.
+      de: Mozzarella und Kräuter darüberstreuen. Garen, bis der Käse braun ist und blubbert.
+    uses: [mozzarella, herbs-top]
+    temp: 180
+    timer: 2

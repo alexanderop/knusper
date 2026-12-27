@@ -1,0 +1,5 @@
+name: { en: Baking powder, de: Backpulver }
+draw: small open paper sachet spilling white baking powder
+search: baking powder
+grams: { tsp: 4 }
+nutrition: { product: "5059697402029", kcal: 161, protein: 3.5, carbs: 33.6, fat: 0.7, fiber: 2.9 }

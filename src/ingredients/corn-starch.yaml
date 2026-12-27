@@ -1,0 +1,5 @@
+name: { en: Corn starch, de: Speisestärke }
+draw: small bowl of fine white starch powder with a small corn cob
+search: categories:"en:corn-starch"
+grams: { tsp: 2.7, tbsp: 8 }
+nutrition: { product: "0646670310669", kcal: 350, protein: 0, carbs: 90, fat: 0, fiber: 0 }

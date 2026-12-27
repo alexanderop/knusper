@@ -1,0 +1,6 @@
+{
+  "extends": "astro/tsconfigs/strictest",
+  "include": [".astro/types.d.ts", "src", "scripts", "*.config.ts"],
+  "exclude": ["src/sw", "dist"],
+  "compilerOptions": { "erasableSyntaxOnly": true, "types": ["node"] }
+}

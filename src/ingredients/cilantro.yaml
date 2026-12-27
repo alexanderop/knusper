@@ -1,0 +1,5 @@
+name: { en: Cilantro, de: Koriander }
+draw: small bunch of fresh cilantro with rounded leaves
+search: categories:"en:coriander-leaves"
+grams: { bunch: 40 }
+nutrition: { product: "5400117592569", kcal: 22, protein: 2.1, carbs: 0.9, fat: 0.5, fiber: 2.8 }

@@ -1,0 +1,5 @@
+name: { en: Cayenne pepper, de: Cayennepfeffer }
+draw: small wooden bowl of bright red cayenne powder with one dried chili
+search: cayenne pepper ground
+grams: { tsp: 2, pinch: 0.3 }
+nutrition: { product: "9310645213248", kcal: 311.5, protein: 13.4, carbs: 14.9, fat: 14.3, fiber: 34.8 }

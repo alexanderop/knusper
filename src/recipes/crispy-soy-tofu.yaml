@@ -1,0 +1,59 @@
+title: { en: Crispy soy tofu, de: Knuspriger Soja-Tofu }
+summary:
+  en: Sweet, salty, crunchy cubes for rice bowls and salads. No deep fryer needed.
+  de: Süß-salzige, knusprige Würfel für Reis-Bowls und Salate. Ganz ohne Fritteuse.
+source: { name: Well Plated, url: "https://www.wellplated.com/air-fryer-tofu/" }
+image: ./crispy-soy-tofu.webp
+imagePrompt: A bowl full of dark golden crispy glazed tofu cubes with a few sliced spring onions, in a deep navy ceramic bowl
+color: lilac
+diet: vegan
+servings: 4
+time: { prep: 5, rest: 15, cook: 12 }
+method: airFryer
+temp: 200
+ingredients:
+  - { id: tofu, item: tofu, amount: 400, unit: g, name: { en: extra-firm tofu, de: sehr fester Tofu } }
+  - { id: soy, item: soy-sauce, amount: 3, unit: tbsp, name: { en: reduced-salt soy sauce, de: salzreduzierte Sojasauce } }
+  - { id: vinegar, item: rice-vinegar, amount: 1, unit: tbsp, name: { en: rice vinegar, de: Reisessig } }
+  - { id: maple, item: maple-syrup, amount: 1, unit: tbsp, name: { en: maple syrup, de: Ahornsirup } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: garlic, item: garlic-powder, amount: 1, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: ginger, item: ginger-ground, amount: 0.5, unit: tsp, name: { en: ground ginger, de: gemahlener Ingwer } }
+  - { id: sriracha, item: sriracha, amount: 0.5, unit: tsp, name: { en: sriracha, de: Sriracha } }
+  - { id: starch, item: corn-starch, amount: 1, unit: tbsp, name: { en: corn starch, de: Speisestärke } }
+  - { id: spray, item: olive-oil, name: { en: oil spray for the basket, de: Öl-Spray für den Korb } }
+steps:
+  - title: { en: Cut and dry the tofu, de: Tofu schneiden und trocknen }
+    text:
+      en: Squeeze the block gently, then cut it into 2.5 cm cubes. Press the cubes between two kitchen towels. The drier they are, the crispier they get.
+      de: Den Block sanft ausdrücken und in 2,5 cm große Würfel schneiden. Zwischen zwei Küchentüchern pressen. Je trockener, desto knuspriger.
+    uses: [tofu]
+  - title: { en: Marinate, de: Marinieren }
+    text:
+      en: Stir the marinade together and toss the tofu in it. Let it sit for 15 minutes and turn it once halfway.
+      de: Marinade verrühren und den Tofu darin wenden. 15 Minuten ziehen lassen und nach der Hälfte einmal wenden.
+    uses: [soy, vinegar, maple, oil, garlic, ginger, sriracha]
+    timer: 15
+  - title: { en: Preheat, de: Vorheizen }
+    text:
+      en: Heat the empty air fryer.
+      de: Die leere Heißluftfritteuse vorheizen.
+    temp: 200
+    timer: 3
+  - title: { en: Coat with starch, de: Mit Stärke bestäuben }
+    text:
+      en: Sprinkle the starch over the tofu and toss. Spray the basket and spread the cubes out so they don't touch.
+      de: Stärke über den Tofu streuen und durchmischen. Korb einsprühen und die Würfel so verteilen, dass sie sich nicht berühren.
+    uses: [starch, spray]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Cook until the cubes start to brown.
+      de: Garen, bis die Würfel anfangen zu bräunen.
+    temp: 200
+    timer: 9
+  - title: { en: Shake and crisp, de: Schütteln und knusprig garen }
+    text:
+      en: Shake the basket. Cook 2 to 4 minutes more and check every minute, because the glaze burns quickly.
+      de: Korb schütteln. Weitere 2 bis 4 Minuten garen und jede Minute nachsehen, denn die Glasur verbrennt schnell.
+    temp: 200
+    timer: 2

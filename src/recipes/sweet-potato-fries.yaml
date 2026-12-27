@@ -1,0 +1,51 @@
+title: { en: Sweet potato fries, de: Süßkartoffel-Pommes }
+summary:
+  en: Browned edges and just 2 teaspoons of oil for the whole batch.
+  de: Gebräunte Ränder und nur 2 Teelöffel Öl für die ganze Portion.
+source: { name: Well Plated, url: "https://www.wellplated.com/air-fryer-sweet-potato-fries/" }
+image: ./sweet-potato-fries.webp
+imagePrompt: A generous pile of thin crispy sweet potato fries with browned edges, sprinkled with chopped chives and coarse salt, on a pale blue plate
+color: butter
+diet: vegan
+servings: 3
+time: { prep: 15, cook: 15 }
+method: airFryer
+temp: 190
+ingredients:
+  - { id: potatoes, item: sweet-potato, amount: 450, unit: g, name: { en: sweet potatoes, de: Süßkartoffeln } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: coarse salt, de: grobes Salz } }
+  - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: paprika, item: paprika, amount: 0.5, unit: tsp, name: { en: paprika powder, de: Paprikapulver } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
+  - { id: chives, item: chives, name: { en: "fresh chives, chopped", de: "frischer Schnittlauch, gehackt" } }
+steps:
+  - title: { en: Cut the fries, de: Pommes schneiden }
+    text:
+      en: Scrub the sweet potatoes and leave the skin on. Cut them into sticks about 6 mm thick. Equal sticks cook evenly.
+      de: Süßkartoffeln abbürsten, die Schale kann dranbleiben. In etwa 6 mm dicke Stifte schneiden. Gleich dicke Stifte garen gleichmäßig.
+    uses: [potatoes]
+  - title: { en: Preheat and season, de: Vorheizen und würzen }
+    text:
+      en: Heat the air fryer. Meanwhile, toss the fries with the oil and spices until every stick is coated.
+      de: Heißluftfritteuse vorheizen. Pommes inzwischen mit Öl und Gewürzen mischen, bis jeder Stift überzogen ist.
+    uses: [oil, salt, garlic, paprika, pepper]
+    temp: 190
+    timer: 3
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Fill the basket with two layers at most. Too many fries at once steam and stay soft, so work in batches.
+      de: Höchstens zwei Lagen in den Korb geben. Zu viele Pommes auf einmal dämpfen und bleiben weich, also lieber in mehreren Durchgängen.
+    temp: 190
+    timer: 5
+  - title: { en: Toss and crisp, de: Wenden und knusprig garen }
+    text:
+      en: Turn the fries with tongs. Cook 5 to 7 minutes more until the edges brown, and check often near the end.
+      de: Pommes mit einer Zange wenden. Weitere 5 bis 7 Minuten garen, bis die Ränder braun sind. Gegen Ende oft nachsehen.
+    temp: 190
+    timer: 5
+  - title: { en: Salt and serve, de: Salzen und servieren }
+    text:
+      en: Add a pinch of salt right away, scatter the chives on top, and eat hot.
+      de: Sofort eine Prise Salz darübergeben, mit Schnittlauch bestreuen und heiß essen.
+    uses: [chives]

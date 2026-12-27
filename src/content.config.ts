@@ -1,0 +1,94 @@
+import { defineCollection, reference } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import { units } from './amount';
+import { methods } from './i18n';
+import { fitsCalories } from './nutrition';
+import { colors } from './palette';
+
+/** Every text exists in both languages. A missing translation fails the build. */
+const text = z.strictObject({ en: z.string().min(1), de: z.string().min(1) });
+const celsius = z.number().int().min(40).max(300);
+const minutes = z.number().positive();
+
+/** Nutrition per 100 g, looked up once per ingredient by `pnpm ingredient:nutrition`. */
+const ingredients = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/ingredients' }),
+  schema: z.strictObject({
+    name: text,
+    /** What the picture shows. */
+    draw: z.string(),
+    search: z.string().optional(),
+    /** Weight in grams of one unit, for example one teaspoon. */
+    grams: z.partialRecord(z.enum(units), z.number().positive()).default({}),
+    /** What the nutrition values refer to. Labels of oil and syrup use ml. */
+    per: z.enum(['100 g', '100 ml']).default('100 g'),
+    nutrition: z
+      .strictObject({
+        /** Barcode in Open Food Facts. Missing only for things without calories, such as water. */
+        product: z.string().optional(),
+        kcal: z.number().min(0).max(900),
+        protein: z.number().min(0).max(100),
+        carbs: z.number().min(0).max(100),
+        fat: z.number().min(0).max(100),
+        fiber: z.number().min(0).max(100),
+      })
+      .refine(fitsCalories, 'kcal does not fit protein, carbs, fat, and fiber'),
+  }),
+});
+
+const recipes = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/recipes' }),
+  schema: ({ image }) =>
+    z
+      .strictObject({
+        title: text,
+        summary: text,
+        source: z.strictObject({ name: z.string(), url: z.url() }),
+        image: image(),
+        imagePrompt: z.string(),
+        color: z.enum(colors),
+        diet: z.enum(['meat', 'fish', 'vegetarian', 'vegan']),
+        servings: z.number().int().positive(),
+        time: z.strictObject({ prep: minutes, rest: minutes.optional(), cook: minutes.optional() }),
+        method: z.enum(methods),
+        temp: celsius.optional(),
+        ingredients: z.array(
+          z
+            .strictObject({
+              id: z.string(),
+              /** File name in src/ingredients/. Gives the picture and the nutrition. */
+              item: reference('ingredients'),
+              amount: z.number().positive().optional(),
+              unit: z.enum(units).optional(),
+              /** Weight of one unit when it differs from the ingredient file, for example a large onion. */
+              grams: z.number().positive().optional(),
+              name: text,
+            })
+            .refine((item) => (item.amount === undefined) === (item.unit === undefined), 'amount and unit belong together'),
+        ),
+        steps: z
+          .array(
+            z.strictObject({
+              title: text,
+              text,
+              uses: z.array(z.string()).default([]),
+              temp: celsius.optional(),
+              timer: minutes.optional(),
+            }),
+          )
+          .min(1),
+      })
+      .superRefine((recipe, context) => {
+        const known = recipe.ingredients.map((item) => item.id);
+        const used = recipe.steps.flatMap((step) => step.uses);
+        const report = (message: string) => {
+          context.addIssue({ code: 'custom', message });
+        };
+        for (const id of known.filter((name, index) => known.indexOf(name) !== index)) report(`ingredient id "${id}" appears twice`);
+        for (const id of used.filter((name) => !known.includes(name))) report(`a step uses "${id}", which is not an ingredient`);
+        for (const id of known.filter((name) => !used.includes(name))) report(`ingredient "${id}" is not used in any step`);
+      }),
+});
+
+export const collections = { ingredients, recipes };

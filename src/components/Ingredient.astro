@@ -1,0 +1,31 @@
+---
+import { Image } from 'astro:assets';
+import { DEFAULT_PEOPLE, formatAmount } from '../amount';
+import type { Lang } from '../i18n';
+import { ingredientArt, type Recipe } from '../recipes';
+
+interface Props {
+  item: Recipe['data']['ingredients'][number];
+  /** Servings the recipe's amounts are written for. */
+  servings: number;
+  lang: Lang;
+  /** Calories for one person. Only shown when given. */
+  kcal?: number | undefined;
+}
+const { item, servings, lang, kcal } = Astro.props;
+---
+
+<Image class="sticker" src={ingredientArt(item.item.id)} alt="" width={144} height={144} />
+<span class="ingredient-text">
+  {item.amount && item.unit && (
+    <strong data-amount={item.amount / servings} data-unit={item.unit}>
+      {formatAmount((item.amount / servings) * DEFAULT_PEOPLE, item.unit, lang)}
+    </strong>
+  )}
+  <span>{item.name[lang]}</span>
+</span>
+{kcal !== undefined && kcal > 0 && (
+  <span class="ingredient-kcal">
+    <span data-per-person={kcal}>{Math.round(kcal * DEFAULT_PEOPLE)}</span> kcal
+  </span>
+)}

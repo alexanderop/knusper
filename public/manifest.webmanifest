@@ -1,0 +1,28 @@
+{
+  "name": "Knusper – My recipes",
+  "short_name": "Knusper",
+  "description": "My favourite recipes, step by step. Meine Lieblingsrezepte, Schritt für Schritt.",
+  "id": "/knusper/",
+  "start_url": "/knusper/",
+  "display": "standalone",
+  "background_color": "#FFD65C",
+  "theme_color": "#FFD65C",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

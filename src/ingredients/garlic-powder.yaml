@@ -1,0 +1,5 @@
+name: { en: Garlic powder, de: Knoblauchpulver }
+draw: small bowl of pale yellow powder with one garlic clove beside it
+search: garlic powder
+grams: { tsp: 3 }
+nutrition: { product: "0039974550358", kcal: 360, protein: 20, carbs: 70, fat: 0, fiber: 10 }

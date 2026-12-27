@@ -1,0 +1,4 @@
+name: { en: Firm tofu, de: Fester Tofu }
+draw: white block of firm tofu with two cut cubes
+search: firm tofu natural
+nutrition: { product: "0770333060001", kcal: 117.6, protein: 12.9, carbs: 2.4, fat: 7.1, fiber: 1.2 }

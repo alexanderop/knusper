@@ -1,0 +1,6 @@
+name: { en: Olive oil, de: Olivenöl }
+draw: glass bottle of golden green olive oil with two green olives
+search: natives Olivenöl extra
+grams: { tsp: 5, tbsp: 15 }
+per: 100 ml # the label gives values by volume, so `grams` holds ml
+nutrition: { product: "4061463962010", kcal: 824, protein: 0, carbs: 0, fat: 92, fiber: 0 }

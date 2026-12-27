@@ -1,0 +1,5 @@
+{
+  "extends": "astro/tsconfigs/strictest",
+  "include": ["*.ts"],
+  "compilerOptions": { "erasableSyntaxOnly": true, "moduleDetection": "force", "lib": ["ESNext", "WebWorker"], "types": [] }
+}

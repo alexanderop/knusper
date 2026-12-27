@@ -1,0 +1,53 @@
+title: { en: Juicy chicken breast, de: Saftige Hähnchenbrust }
+summary:
+  en: An hour in salt water keeps lean chicken juicy. The cooking takes 10 minutes.
+  de: Eine Stunde im Salzwasser hält mageres Hähnchen saftig. Das Garen dauert 10 Minuten.
+source: { name: Skinnytaste, url: "https://www.skinnytaste.com/air-fryer-chicken-breast/" }
+image: ./juicy-chicken-breast.webp
+imagePrompt: One golden-brown spice-rubbed boneless chicken breast, partly sliced to show the juicy white inside, with a few parsley leaves, on a pale yellow plate
+color: mint
+diet: meat
+servings: 4
+time: { prep: 5, rest: 60, cook: 10 }
+method: airFryer
+temp: 195
+ingredients:
+  - { id: chicken, item: chicken-breast, amount: 4, unit: piece, name: { en: "small chicken breasts, skinless (170 g each)", de: "kleine Hähnchenbrustfilets ohne Haut (je 170 g)" } }
+  - { id: water, item: water, amount: 1400, unit: ml, name: { en: lukewarm water for the brine, de: lauwarmes Wasser für die Salzlake } }
+  - { id: brine-salt, item: salt, amount: 35, unit: g, name: { en: coarse salt for the brine, de: grobes Salz für die Salzlake } }
+  - { id: rub-salt, item: salt, amount: 2, unit: g, name: { en: salt for the rub, de: Salz zum Würzen } }
+  - { id: garlic, item: garlic-powder, amount: 0.75, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: onion, item: onion-powder, amount: 0.75, unit: tsp, name: { en: onion powder, de: Zwiebelpulver } }
+  - { id: parsley, item: parsley, amount: 0.5, unit: tsp, name: { en: dried parsley, de: getrocknete Petersilie } }
+  - { id: paprika, item: paprika, amount: 0.5, unit: tsp, name: { en: smoked paprika, de: geräuchertes Paprikapulver } }
+  - { id: cayenne, item: cayenne, amount: 1, unit: pinch, name: { en: cayenne pepper, de: Cayennepfeffer } }
+  - { id: oil, item: olive-oil, name: { en: olive oil spray, de: Olivenöl-Spray } }
+steps:
+  - title: { en: Even out the chicken, de: Hähnchen flach klopfen }
+    text:
+      en: Pound the thick end of each breast until the whole piece is equally thick. It then cooks evenly.
+      de: Das dicke Ende jedes Filets flach klopfen, bis das ganze Stück gleich dick ist. So gart es gleichmäßig.
+    uses: [chicken]
+  - title: { en: Brine in the fridge, de: In Salzlake kühlen }
+    text:
+      en: Stir the salt into the water until it dissolves. Add the chicken and put the bowl in the fridge for 60 to 90 minutes.
+      de: Salz im Wasser auflösen. Hähnchen hineinlegen und die Schüssel 60 bis 90 Minuten in den Kühlschrank stellen.
+    uses: [water, brine-salt]
+    timer: 60
+  - title: { en: Dry and season, de: Trocknen und würzen }
+    text:
+      en: Pour the brine away and pat the chicken dry. Spray it with oil, mix the spices, and rub them in on all sides.
+      de: Salzlake wegschütten und das Hähnchen trocken tupfen. Mit Öl einsprühen, Gewürze mischen und rundum einreiben.
+    uses: [oil, rub-salt, garlic, onion, parsley, paprika, cayenne]
+  - title: { en: First side, de: Erste Seite }
+    text:
+      en: Lay the breasts in the basket in one layer. Cook in batches if they don't fit.
+      de: Filets in einer Lage in den Korb legen. Wenn nicht alle passen, in mehreren Durchgängen garen.
+    temp: 195
+    timer: 5
+  - title: { en: Flip and finish, de: Wenden und fertig garen }
+    text:
+      en: Turn the chicken over and cook the other side. The thickest part must reach 74 °C inside. Larger breasts need a few minutes more.
+      de: Hähnchen wenden und die andere Seite garen. An der dicksten Stelle müssen innen 74 °C erreicht sein. Größere Filets brauchen ein paar Minuten länger.
+    temp: 195
+    timer: 5

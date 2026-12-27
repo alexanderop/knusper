@@ -1,0 +1,4 @@
+name: { en: Beetroot, de: Rote Bete }
+draw: whole raw purple beetroot with green leaf stems, next to a cut half
+search: categories:"en:beetroot"
+nutrition: { product: "3279370000522", kcal: 44, protein: 2.3, carbs: 7.2, fat: 0.5, fiber: 2.3 }

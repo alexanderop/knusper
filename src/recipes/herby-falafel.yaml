@@ -1,0 +1,64 @@
+title: { en: Herby falafel, de: Kräuter-Falafel }
+summary:
+  en: Green inside and crunchy outside, with a spray of oil. Start the evening before.
+  de: Innen grün, außen knusprig, mit nur etwas Öl-Spray. Am Vorabend anfangen.
+source: { name: Feel Good Foodie, url: "https://feelgoodfoodie.net/recipe/air-fryer-falafel/" }
+image: ./herby-falafel.webp
+imagePrompt: Seven crunchy brown falafel balls, one broken open showing a bright green herby inside, with a small bowl of tahini sauce and tomato slices, on a white plate
+color: pink
+diet: vegan
+servings: 12
+time: { prep: 20, rest: 780, cook: 10 }
+method: airFryer
+temp: 200
+ingredients:
+  - { id: chickpeas, item: chickpeas, amount: 450, unit: g, name: { en: "dried chickpeas (not canned)", de: "getrocknete Kichererbsen (nicht aus der Dose)" } }
+  - { id: salt, item: salt, amount: 1, unit: tbsp, name: { en: salt, de: Salz } }
+  - { id: cilantro, item: cilantro, amount: 1, unit: bunch, name: { en: fresh cilantro, de: frischer Koriander } }
+  - { id: parsley, item: parsley, amount: 0.5, unit: bunch, name: { en: fresh parsley, de: frische Petersilie } }
+  - { id: onion, item: onion, amount: 1, unit: piece, grams: 150, name: { en: "large onion, roughly chopped", de: "große Zwiebel, grob gehackt" } }
+  - { id: garlic, item: garlic, amount: 2, unit: clove, name: { en: garlic, de: Knoblauch } }
+  - { id: cumin, item: cumin, amount: 2, unit: tsp, name: { en: ground cumin, de: gemahlener Kreuzkümmel } }
+  - { id: coriander, item: coriander-ground, amount: 2, unit: tsp, name: { en: ground coriander, de: gemahlene Koriandersamen } }
+  - { id: chili, item: chili-flakes, amount: 0.5, unit: tsp, name: { en: chili flakes, de: Chiliflocken } }
+  - { id: pepper, item: pepper, amount: 1, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
+  - { id: baking-powder, item: baking-powder, amount: 1, unit: tsp, name: { en: baking powder, de: Backpulver } }
+  - { id: oil, item: olive-oil, name: { en: olive oil spray, de: Olivenöl-Spray } }
+  - { id: serve, item: tahini, name: { en: "tahini sauce, lettuce, and tomato to serve", de: "Tahinisauce, Salat und Tomate zum Servieren" } }
+steps:
+  - title: { en: Soak overnight, de: Über Nacht einweichen }
+    text:
+      en: Cover the chickpeas with plenty of water and leave them at room temperature for 12 to 24 hours. They double in size.
+      de: Kichererbsen mit reichlich Wasser bedecken und 12 bis 24 Stunden bei Raumtemperatur stehen lassen. Sie werden doppelt so groß.
+    uses: [chickpeas]
+  - title: { en: Drain and dry, de: Abgießen und trocknen }
+    text:
+      en: Drain and rinse the chickpeas, then dry them as well as you can. Wet chickpeas make falafel that fall apart.
+      de: Kichererbsen abgießen, abspülen und so gut es geht trocknen. Mit nassen Kichererbsen zerfallen die Falafel.
+  - title: { en: Blend, de: Mixen }
+    text:
+      en: Pulse the chickpeas and salt to fine crumbs. Add the herbs, onion, garlic, and spices, then blend to a thick green paste.
+      de: Kichererbsen und Salz fein zerkleinern. Kräuter, Zwiebel, Knoblauch und Gewürze zugeben und zu einer dicken grünen Masse mixen.
+    uses: [salt, cilantro, parsley, onion, garlic, cumin, coriander, chili, pepper]
+  - title: { en: Chill the mix, de: Masse kühlen }
+    text:
+      en: Cover the mix and put it in the fridge for 1 hour so it firms up.
+      de: Masse abdecken und 1 Stunde in den Kühlschrank stellen, damit sie fest wird.
+    timer: 60
+  - title: { en: Shape the balls, de: Kugeln formen }
+    text:
+      en: Fold in the baking powder. Press about 1½ tablespoons of the mix firmly into a ball and repeat. You get 3 per person.
+      de: Backpulver unterheben. Je etwa 1½ Esslöffel Masse fest zu einer Kugel drücken. Das ergibt 3 Stück pro Person.
+    uses: [baking-powder]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Heat the air fryer first. Put up to 12 balls in the basket, spray them with oil, and cook until golden brown. Repeat if you have more.
+      de: Heißluftfritteuse erst vorheizen. Bis zu 12 Kugeln in den Korb legen, mit Öl einsprühen und goldbraun garen. Bei mehr Kugeln wiederholen.
+    uses: [oil]
+    temp: 200
+    timer: 10
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Serve 3 falafel per person with tahini sauce and salad.
+      de: Pro Person 3 Falafel mit Tahinisauce und Salat servieren.
+    uses: [serve]

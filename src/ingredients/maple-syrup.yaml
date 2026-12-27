@@ -1,0 +1,6 @@
+name: { en: Maple syrup, de: Ahornsirup }
+draw: small glass jug of amber maple syrup
+search: Ahornsirup
+grams: { tsp: 5, tbsp: 15 }
+per: 100 ml # the label gives values by volume, so `grams` holds ml
+nutrition: { product: "22048776", kcal: 356, protein: 0.1, carbs: 89, fat: 0, fiber: 0 }

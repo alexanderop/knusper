@@ -1,0 +1,58 @@
+title: { en: Crispy Brussels sprouts, de: Knuspriger Rosenkohl }
+summary:
+  en: Charred leaves, tender hearts, and a sweet balsamic finish.
+  de: Geröstete Blätter, zarter Kern und zum Schluss süßer Balsamico.
+source: { name: Well Plated, url: "https://www.wellplated.com/air-fryer-brussels-sprouts/" }
+image: ./crispy-brussels-sprouts.webp
+imagePrompt: Halved crispy charred Brussels sprouts with thin garlic slices and a drizzle of dark balsamic glaze, in a shallow white bowl
+color: orange
+diet: vegan
+servings: 4
+time: { prep: 10, cook: 12 }
+method: airFryer
+temp: 190
+ingredients:
+  - { id: sprouts, item: brussels-sprouts, amount: 450, unit: g, name: { en: Brussels sprouts, de: Rosenkohl } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: salt, item: salt, amount: 0.25, unit: tsp, name: { en: coarse salt, de: grobes Salz } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
+  - { id: garlic, item: garlic, amount: 3, unit: clove, name: { en: "garlic, thinly sliced (optional)", de: "Knoblauch, in dünnen Scheiben (optional)" } }
+  - { id: balsamic, item: balsamic, amount: 1, unit: tbsp, name: { en: balsamic glaze (optional), de: Balsamico-Creme (optional) } }
+  - { id: maple, item: maple-syrup, amount: 2, unit: tsp, name: { en: maple syrup (optional), de: Ahornsirup (optional) } }
+steps:
+  - title: { en: Trim and halve, de: Putzen und halbieren }
+    text:
+      en: Cut off the ends and pull away brown leaves. Halve the sprouts, and quarter the big ones so all pieces are a similar size.
+      de: Enden abschneiden und braune Blätter entfernen. Rosenkohl halbieren, große vierteln, damit alle Stücke ähnlich groß sind.
+    uses: [sprouts]
+  - title: { en: Preheat and season, de: Vorheizen und würzen }
+    text:
+      en: Heat the air fryer. Meanwhile, toss the sprouts with the oil, salt, and pepper.
+      de: Heißluftfritteuse vorheizen. Rosenkohl inzwischen mit Öl, Salz und Pfeffer mischen.
+    uses: [oil, salt, pepper]
+    temp: 190
+    timer: 3
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the sprouts in the basket and cook.
+      de: Rosenkohl in den Korb geben und garen.
+    temp: 190
+    timer: 5
+  - title: { en: Shake and continue, de: Schütteln und weitergaren }
+    text:
+      en: Shake the basket well and cook again. The sprouts should now look almost crispy.
+      de: Korb kräftig schütteln und weitergaren. Der Rosenkohl sollte jetzt fast knusprig aussehen.
+    temp: 190
+    timer: 5
+  - title: { en: Add the garlic, de: Knoblauch dazu }
+    text:
+      en: Toss in the garlic and cook 2 to 4 minutes more. Check often, because garlic burns fast.
+      de: Knoblauch untermischen und 2 bis 4 Minuten weitergaren. Oft nachsehen, denn Knoblauch verbrennt schnell.
+    uses: [garlic]
+    temp: 190
+    timer: 2
+  - title: { en: Glaze and serve, de: Glasieren und servieren }
+    text:
+      en: Toss with the balsamic glaze and maple syrup in a bowl. Eat hot.
+      de: In einer Schüssel mit Balsamico-Creme und Ahornsirup mischen. Heiß essen.
+    uses: [balsamic, maple]

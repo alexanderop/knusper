@@ -1,0 +1,33 @@
+---
+import { langNames, langs, ui, type Lang } from '../i18n';
+import { url } from '../url';
+
+interface Props {
+  lang: Lang;
+  path: string;
+}
+const { lang, path } = Astro.props;
+---
+
+<nav class="lang-switch" aria-label={ui[lang].language}>
+  {langs.map((code) => (
+    <a
+      href={url(`${code}/${path}`)}
+      hreflang={code}
+      lang={code}
+      aria-label={langNames[code]}
+      aria-current={code === lang ? 'true' : undefined}
+    >
+      {code.toUpperCase()}
+    </a>
+  ))}
+</nav>
+
+<script>
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('.lang-switch a')) {
+    link.addEventListener('click', () => {
+      localStorage.setItem('knusper:lang', link.hreflang);
+      link.hash = location.hash;
+    });
+  }
+</script>

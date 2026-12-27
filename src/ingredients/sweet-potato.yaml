@@ -1,0 +1,4 @@
+name: { en: Sweet potato, de: Süßkartoffel }
+draw: whole orange-brown sweet potato next to a cut slice
+search: categories:"en:sweet-potatoes"
+nutrition: { product: "5099874241669", kcal: 87, protein: 1.2, carbs: 21, fat: 0.3, fiber: 2.4 }

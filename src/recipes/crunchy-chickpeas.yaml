@@ -1,0 +1,40 @@
+title: { en: Crunchy chickpeas, de: Knusper-Kichererbsen }
+summary:
+  en: One can, one teaspoon of oil, 15 minutes. A snack that replaces crisps.
+  de: Eine Dose, ein Teelöffel Öl, 15 Minuten. Ein Snack statt Chips.
+source: { name: Feel Good Foodie, url: "https://feelgoodfoodie.net/recipe/air-fryer-chickpeas/" }
+image: ./crunchy-chickpeas.webp
+imagePrompt: A small cream ceramic bowl heaped with crunchy golden roasted chickpeas dusted with cumin, a few chickpeas scattered beside it
+color: tomato
+diet: vegan
+servings: 2
+time: { prep: 3, cook: 12 }
+method: airFryer
+temp: 200
+ingredients:
+  - { id: chickpeas, item: chickpeas-canned, amount: 1, unit: can, name: { en: chickpeas (400 g), de: Kichererbsen (400 g) } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: cumin, item: cumin, amount: 0.5, unit: tsp, name: { en: ground cumin, de: gemahlener Kreuzkümmel } }
+  - { id: salt, item: salt, name: { en: salt and pepper, de: Salz und Pfeffer } }
+steps:
+  - title: { en: Rinse and dry, de: Abspülen und trocknen }
+    text:
+      en: Drain and rinse the chickpeas. Dab them dry with kitchen paper. Dry chickpeas turn crunchy, wet ones stay soft.
+      de: Kichererbsen abgießen und abspülen. Mit Küchenpapier trocken tupfen. Trockene Kichererbsen werden knusprig, nasse bleiben weich.
+    uses: [chickpeas]
+  - title: { en: Season, de: Würzen }
+    text:
+      en: Toss the chickpeas with the oil and spices until they are coated all over. Heat the air fryer to 200 °C meanwhile.
+      de: Kichererbsen mit Öl und Gewürzen mischen, bis alle überzogen sind. Heißluftfritteuse nebenbei auf 200 °C vorheizen.
+    uses: [oil, garlic, cumin, salt]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Cook for 12 to 15 minutes. Shake the basket once or twice along the way.
+      de: 12 bis 15 Minuten garen. Den Korb zwischendurch ein- bis zweimal schütteln.
+    temp: 200
+    timer: 12
+  - title: { en: Cool, de: Abkühlen }
+    text:
+      en: Let them cool slightly, then eat them warm or cold.
+      de: Kurz abkühlen lassen und warm oder kalt essen.

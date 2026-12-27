@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "import", "promise", "node", "vitest"],
+  "categories": { "correctness": "error", "suspicious": "error", "perf": "error", "pedantic": "error" },
+  "options": { "typeAware": true, "typeCheck": true, "reportUnusedDisableDirectives": "error" },
+  "env": { "browser": true, "node": true, "es2024": true },
+  "ignorePatterns": ["dist", ".astro"],
+  "rules": {
+    "eslint/max-lines-per-function": "off",
+    "eslint/no-inline-comments": "off",
+    "typescript/prefer-readonly-parameter-types": "off",
+    "unicorn/no-array-callback-reference": "off",
+    "import/no-unassigned-import": ["error", { "allow": ["**/*.css"] }],
+    "typescript/no-explicit-any": "error",
+    "typescript/no-non-null-assertion": "error",
+    "typescript/consistent-type-imports": "error"
+  }
+}

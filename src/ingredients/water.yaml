@@ -1,0 +1,4 @@
+name: { en: Water, de: Wasser }
+draw: glass of clear water
+grams: { ml: 1 }
+nutrition: { kcal: 0, protein: 0, carbs: 0, fat: 0, fiber: 0 }

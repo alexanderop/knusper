@@ -1,0 +1,178 @@
+---
+import { Image } from 'astro:assets';
+import { DEFAULT_PEOPLE, formatMinutes } from '../../../../amount';
+import Ingredient from '../../../../components/Ingredient.astro';
+import LangSwitch from '../../../../components/LangSwitch.astro';
+import { ui, type Lang } from '../../../../i18n';
+import Page from '../../../../layouts/Page.astro';
+import { nutrients, type Nutrition } from '../../../../nutrition';
+import { recipeNutrition, recipePaths, totalMinutes, type Recipe } from '../../../../recipes';
+import { url } from '../../../../url';
+
+export const getStaticPaths = recipePaths;
+
+interface Props {
+  lang: Lang;
+  recipe: Recipe;
+}
+const { lang, recipe } = Astro.props;
+const { data } = recipe;
+const t = ui[lang];
+const path = `recipes/${recipe.id}/`;
+const heat = data.temp ? `${data.temp} °C` : data.time.cook && formatMinutes(data.time.cook);
+const { perPerson, perIngredient, uncounted } = recipeNutrition(recipe);
+const nutrientLabels = { kcal: t.calories, protein: t.protein, carbs: t.carbs, fat: t.fat, fiber: t.fiber };
+const nutrientUnit = (key: keyof Nutrition) => (key === 'kcal' ? 'kcal' : 'g');
+---
+
+<Page lang={lang} path={path} title={`${data.title[lang]} – Knusper`} description={data.summary[lang]} color={data.color}>
+  <article class="recipe" data-slug={recipe.id} data-servings={data.servings}>
+    <header class="recipe-head">
+      <div class="bar">
+        <a class="back" href={url(`${lang}/`)}>
+          ← {t.back}
+        </a>
+        <LangSwitch lang={lang} path={path} />
+      </div>
+      <div class="recipe-intro">
+        <h1>{data.title[lang]}</h1>
+        <p>{data.summary[lang]}</p>
+        <dl class="display">
+          {heat && (
+            <div>
+              <dt>{t[data.method]}</dt>
+              <dd>{heat}</dd>
+            </div>
+          )}
+          <div>
+            <dt>{t.total}</dt>
+            <dd>{formatMinutes(totalMinutes(recipe))}</dd>
+          </div>
+        </dl>
+      </div>
+      <Image
+        class="dish"
+        style={`view-transition-name: dish-${recipe.id}`}
+        src={data.image}
+        alt={data.title[lang]}
+        width={800}
+        height={800}
+        loading="eager"
+        fetchpriority="high"
+      />
+    </header>
+
+    <div class="recipe-body">
+      <section>
+        <div class="section-head">
+          <h2>{t.ingredients}</h2>
+          <div class="stepper" role="group" aria-label={t.people}>
+            <button type="button" data-people-change="-1" aria-label={t.fewer}>
+              −
+            </button>
+            <output data-people>
+              {DEFAULT_PEOPLE} {t.people}
+            </output>
+            <button type="button" data-people-change="1" aria-label={t.more}>
+              +
+            </button>
+          </div>
+        </div>
+        <p class="calories" aria-live="polite">
+          <span class="calories-total">
+            <b data-per-person={perPerson.kcal}>{Math.round(perPerson.kcal * DEFAULT_PEOPLE)}</b> {t.caloriesTotal}
+          </span>
+          <span>
+            {Math.round(perPerson.kcal)} kcal {t.perPerson}
+          </span>
+        </p>
+        {data.method === 'airFryer' && (
+          <p class="note" data-batches hidden>
+            {t.batches}
+          </p>
+        )}
+        <ul class="ingredients">
+          {data.ingredients.map((item) => (
+            <li>
+              <Ingredient item={item} servings={data.servings} lang={lang} kcal={perIngredient.get(item.id)} />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section>
+        <h2>{t.steps}</h2>
+        <ol class="steps">
+          {data.steps.map((step) => (
+            <li>
+              <h3>{step.title[lang]}</h3>
+              <p>{step.text[lang]}</p>
+              {(step.temp || step.timer) && (
+                <p class="step-setting">
+                  {[step.temp && `${step.temp} °C`, step.timer && formatMinutes(step.timer)].filter(Boolean).join(' · ')}
+                </p>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section class="nutrition">
+        <h2>{t.calories}</h2>
+        <table>
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col">{t.inTotal}</th>
+              <th scope="col">{t.perPerson}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {nutrients.map((key) => (
+              <tr>
+                <th scope="row">{nutrientLabels[key]}</th>
+                <td>
+                  <span data-per-person={perPerson[key]}>{Math.round(perPerson[key] * DEFAULT_PEOPLE)}</span> {nutrientUnit(key)}
+                </td>
+                <td>
+                  {Math.round(perPerson[key])} {nutrientUnit(key)}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="note">
+          {t.calculated}{' '}
+          <a href="https://world.openfoodfacts.org" rel="noopener">
+            Open Food Facts
+          </a>{' '}
+          (ODbL).
+        </p>
+        {uncounted.length > 0 && (
+          <p class="note">
+            {t.notCounted} {uncounted.map((item) => item.name[lang]).join('; ')}.
+          </p>
+        )}
+        <p class="note">
+          {t.basedOn}{' '}
+          <a href={data.source.url} rel="noopener">
+            {data.source.name}
+          </a>
+          .
+        </p>
+      </section>
+    </div>
+
+    <div class="cook-cta">
+      <a class="button" href={url(`${lang}/${path}cook/`)}>
+        {t.startCooking}
+      </a>
+    </div>
+  </article>
+</Page>
+
+<script>
+  import { setupServings } from '../../../../scripts/servings';
+  import { find } from '../../../../scripts/dom';
+  setupServings(find(document, '.recipe'));
+</script>

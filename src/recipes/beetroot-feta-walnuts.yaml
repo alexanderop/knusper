@@ -1,0 +1,49 @@
+title: { en: Beetroot with feta and walnuts, de: Rote Bete mit Feta und Walnüssen }
+summary:
+  en: Raw beetroot goes straight into the basket. No boiling first.
+  de: Rohe Rote Bete kommt direkt in den Korb. Ganz ohne Vorkochen.
+source: { name: Gaumenfreundin, url: "https://www.gaumenfreundin.de/rote-bete-airfryer/" }
+image: ./beetroot-feta-walnuts.webp
+imagePrompt: Roasted deep-purple beetroot cubes topped with crumbled white feta and chopped toasted walnuts, in a shallow cream ceramic bowl
+color: lime
+diet: vegetarian
+servings: 4
+time: { prep: 5, cook: 30 }
+method: airFryer
+temp: 200
+ingredients:
+  - { id: beetroot, item: beetroot, amount: 600, unit: g, name: { en: raw beetroot, de: rohe Rote Bete } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tsp, name: { en: olive oil, de: Olivenöl } }
+  - { id: salt, item: salt, name: { en: salt and pepper, de: Salz und Pfeffer } }
+  - { id: feta, item: feta, amount: 100, unit: g, name: { en: feta, de: Feta } }
+  - { id: walnuts, item: walnuts, amount: 30, unit: g, name: { en: walnuts, de: Walnüsse } }
+steps:
+  - title: { en: Peel and dice, de: Schälen und würfeln }
+    text:
+      en: Peel the beetroot and cut it into even cubes. Wear gloves, because the juice stains.
+      de: Rote Bete schälen und in gleich große Würfel schneiden. Am besten mit Handschuhen, denn der Saft färbt.
+    uses: [beetroot]
+  - title: { en: Season, de: Würzen }
+    text:
+      en: Mix the cubes with the oil, salt, and pepper.
+      de: Würfel mit Öl, Salz und Pfeffer mischen.
+    uses: [oil, salt]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the beetroot in the basket and cook the first half.
+      de: Rote Bete in den Korb geben und die erste Hälfte garen.
+    temp: 200
+    timer: 10
+  - title: { en: Stir and continue, de: Umrühren und weitergaren }
+    text:
+      en: Stir once and cook until a fork slides in easily. Large cubes need up to 5 minutes more.
+      de: Einmal umrühren und garen, bis eine Gabel leicht hineingleitet. Große Würfel brauchen bis zu 5 Minuten länger.
+    temp: 200
+    timer: 10
+  - title: { en: Add feta and walnuts, de: Feta und Walnüsse dazu }
+    text:
+      en: Crumble the feta, chop the walnuts roughly, and scatter both on top. Cook until the feta turns golden.
+      de: Feta zerbröseln, Walnüsse grob hacken und beides darüberstreuen. Garen, bis der Feta goldgelb wird.
+    uses: [feta, walnuts]
+    temp: 200
+    timer: 5

@@ -1,0 +1,4 @@
+name: { en: Brussels sprouts, de: Rosenkohl }
+draw: three green Brussels sprouts, one cut in half
+search: categories:"en:brussels-sprouts"
+nutrition: { product: "26061481", kcal: 44, protein: 3.4, carbs: 5.2, fat: 0.5, fiber: 3.8 }

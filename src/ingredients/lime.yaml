@@ -1,0 +1,5 @@
+name: { en: Lime, de: Limette }
+draw: whole green lime next to a lime wedge
+search: fresh limes
+grams: { piece: 65 }
+nutrition: { product: "00040488", kcal: 69.6, protein: 1, carbs: 15.7, fat: 0.3, fiber: 4.2 }

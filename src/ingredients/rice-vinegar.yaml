@@ -1,0 +1,6 @@
+name: { en: Rice vinegar, de: Reisessig }
+draw: slim glass bottle of clear pale yellow rice vinegar
+search: rice vinegar
+grams: { tsp: 5, tbsp: 15 }
+per: 100 ml # the label gives values by volume, so `grams` holds ml
+nutrition: { product: "0074261170154", kcal: 24, protein: 1.3, carbs: 5.3, fat: 0, fiber: 0 }

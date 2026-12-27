@@ -1,0 +1,21 @@
+---
+import { langNames, langs, ui } from '../i18n';
+import Page from '../layouts/Page.astro';
+import { url } from '../url';
+---
+
+<Page lang="en" path="" title="Knusper" description={ui.en.siteTitle}>
+  <main class="choose-lang">
+    <h1>Knusper</h1>
+    {langs.map((code) => (
+      <a class="button" href={url(`${code}/`)} lang={code} hreflang={code}>
+        {langNames[code]}
+      </a>
+    ))}
+  </main>
+  <script>
+    import { url } from '../url';
+    const saved = localStorage.getItem('knusper:lang') ?? navigator.language;
+    location.replace(url(saved.startsWith('de') ? 'de/' : 'en/'));
+  </script>
+</Page>

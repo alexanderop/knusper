@@ -1,0 +1,5 @@
+name: { en: Chives, de: Schnittlauch }
+draw: small tied bunch of fresh green chives
+search: categories:"en:chives"
+grams: { bunch: 25 }
+nutrition: { product: "3060731015831", kcal: 31, protein: 2.8, carbs: 1.6, fat: 0.6, fiber: 3.9 }

@@ -1,0 +1,5 @@
+name: { en: Parsley, de: Petersilie }
+draw: small bunch of fresh curly green parsley
+search: fresh parsley
+grams: { tsp: 0.5, bunch: 40 }
+nutrition: { product: "2000000125339", kcal: 21.6, protein: 1.8, carbs: 3.8, fat: 0.5, fiber: 2 }

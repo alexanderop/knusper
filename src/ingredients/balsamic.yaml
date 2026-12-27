@@ -1,0 +1,5 @@
+name: { en: Balsamic glaze, de: Balsamico-Creme }
+draw: small glass bottle of dark balsamic vinegar
+search: crema di balsamico
+grams: { tbsp: 18 }
+nutrition: { product: "8054934940101", kcal: 213, protein: 0.6, carbs: 53, fat: 0, fiber: 0.5 }

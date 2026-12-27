@@ -1,0 +1,134 @@
+---
+import { Image } from 'astro:assets';
+import Ingredient from '../../../../components/Ingredient.astro';
+import LangSwitch from '../../../../components/LangSwitch.astro';
+import { ui, type Lang } from '../../../../i18n';
+import Page from '../../../../layouts/Page.astro';
+import { recipePaths, type Recipe } from '../../../../recipes';
+import { url } from '../../../../url';
+
+export const getStaticPaths = recipePaths;
+
+interface Props {
+  lang: Lang;
+  recipe: Recipe;
+}
+const { lang, recipe } = Astro.props;
+const { data } = recipe;
+const t = ui[lang];
+const recipePath = `recipes/${recipe.id}/`;
+const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filter((item) => step.uses.includes(item.id));
+---
+
+<Page
+  lang={lang}
+  path={`${recipePath}cook/`}
+  title={`${t.startCooking}: ${data.title[lang]} – Knusper`}
+  description={data.summary[lang]}
+  color={data.color}
+>
+  <div class="cook" data-slug={recipe.id} data-servings={data.servings}>
+    <header class="cook-head">
+      <div class="bar">
+        <a class="back" href={url(`${lang}/${recipePath}`)} aria-label={t.close}>
+          ✕ {data.title[lang]}
+        </a>
+        <LangSwitch lang={lang} path={`${recipePath}cook/`} />
+      </div>
+      <div class="progress" aria-hidden="true">
+        {[...data.steps, 'ready', 'done'].map(() => (
+          <span />
+        ))}
+      </div>
+    </header>
+
+    <main class="cook-steps">
+      <section data-step>
+        <h1 tabindex="-1">{t.getReady}</h1>
+        <p class="cook-text">{t.getReadyText}</p>
+        <ul class="checklist">
+          {data.ingredients.map((item) => (
+            <li>
+              <label>
+                <input type="checkbox" />
+                <Ingredient item={item} servings={data.servings} lang={lang} />
+              </label>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {data.steps.map((step, index) => (
+        <section data-step>
+          <p class="cook-count">
+            {t.step} {index + 1} {t.of} {data.steps.length}
+          </p>
+          <h1 tabindex="-1">{step.title[lang]}</h1>
+          <p class="cook-text">{step.text[lang]}</p>
+          {step.uses.length > 0 && (
+            <ul class="cook-ingredients">
+              {usedBy(step).map((item) => (
+                <li>
+                  <Ingredient item={item} servings={data.servings} lang={lang} />
+                </li>
+              ))}
+            </ul>
+          )}
+          {(step.temp || step.timer) && (
+            <div class="panel" data-timer={step.timer && step.timer * 60} data-title={step.title[lang]}>
+              <div class="panel-values">
+                {step.temp && <p class="panel-temp">{step.temp} °C</p>}
+                {step.timer && (
+                  <p class="panel-time" role="timer">
+                    {String(step.timer).padStart(2, '0')}:00
+                  </p>
+                )}
+              </div>
+              {step.timer && (
+                <>
+                  <div class="panel-buttons">
+                    <button type="button" class="button" data-timer-toggle>
+                      {t.timerStart}
+                    </button>
+                    <button type="button" class="button quiet" data-timer-more>
+                      {t.timerMore}
+                    </button>
+                  </div>
+                  <p class="panel-hint">{t.timerHint}</p>
+                </>
+              )}
+            </div>
+          )}
+        </section>
+      ))}
+
+      <section data-step class="cook-done">
+        <h1 tabindex="-1">{t.enjoy}</h1>
+        <p class="cook-text">{t.enjoyText}</p>
+        <Image class="dish" src={data.image} alt="" width={800} height={800} />
+      </section>
+    </main>
+
+    <footer class="cook-foot">
+      <button type="button" class="running" data-running hidden></button>
+      <p class="visually-hidden" role="alert" data-alert></p>
+      <div class="cook-nav">
+        <button type="button" class="button quiet" data-previous>
+          {t.previous}
+        </button>
+        <button type="button" class="button" data-next>
+          {t.next}
+        </button>
+      </div>
+    </footer>
+  </div>
+</Page>
+
+<script>
+  import { setupCooking } from '../../../../scripts/cook';
+  import { setupServings } from '../../../../scripts/servings';
+  import { find } from '../../../../scripts/dom';
+  const root = find(document, '.cook');
+  setupServings(root);
+  setupCooking(root);
+</script>

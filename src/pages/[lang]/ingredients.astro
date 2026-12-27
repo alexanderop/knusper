@@ -1,0 +1,46 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import LangSwitch from '../../components/LangSwitch.astro';
+import { langs, ui, type Lang } from '../../i18n';
+import Page from '../../layouts/Page.astro';
+import { ingredientArt } from '../../recipes';
+import { url } from '../../url';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+const ingredients = (await getCollection('ingredients')).toSorted((a, b) => a.data.name[lang].localeCompare(b.data.name[lang], lang));
+---
+
+<Page lang={lang} path="ingredients/" title={`${t.allIngredients} – Knusper`} description={t.ingredientsIntro} color="mint">
+  <header class="pantry-head">
+    <div class="bar">
+      <a class="back" href={url(`${lang}/`)}>
+        ← {t.back}
+      </a>
+      <LangSwitch lang={lang} path="ingredients/" />
+    </div>
+    <h1>
+      {ingredients.length} {t.ingredients}
+    </h1>
+    <p>{t.ingredientsIntro}</p>
+  </header>
+  <main>
+    <ul class="pantry">
+      {ingredients.map(({ id, data }, index) => (
+        <li>
+          <Image class="sticker" src={ingredientArt(id)} alt="" width={240} height={240} loading={index < 8 ? 'eager' : 'lazy'} />
+          <h2>{data.name[lang]}</h2>
+          <span>
+            {Math.round(data.nutrition.kcal)} kcal / {data.per}
+          </span>
+        </li>
+      ))}
+    </ul>
+  </main>
+</Page>

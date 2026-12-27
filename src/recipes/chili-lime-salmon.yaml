@@ -1,0 +1,44 @@
+title: { en: Chili-lime salmon, de: Chili-Limetten-Lachs }
+summary:
+  en: Crisp edges and a juicy middle in a quarter of an hour.
+  de: Knuspriger Rand und saftiger Kern in einer Viertelstunde.
+source: { name: Skinnytaste, url: "https://www.skinnytaste.com/chili-lime-air-fryer-salmon/" }
+image: ./chili-lime-salmon.webp
+imagePrompt: Two roasted skin-on salmon fillets dusted with red chili-lime seasoning, lime wedges and chopped cilantro, on a white plate
+color: sky
+diet: fish
+servings: 4
+time: { prep: 5, cook: 8 }
+method: airFryer
+temp: 200
+ingredients:
+  - { id: salmon, item: salmon, amount: 4, unit: piece, name: { en: "salmon fillets, skin on (170 g each)", de: "Lachsfilets mit Haut (je 170 g)" } }
+  - { id: chili-lime, item: chili-lime, amount: 1.25, unit: tsp, name: { en: chili-lime seasoning (Tajín), de: Chili-Limetten-Gewürz (Tajín) } }
+  - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: oregano, item: oregano, amount: 0.5, unit: tsp, name: { en: dried oregano, de: getrockneter Oregano } }
+  - { id: paprika, item: paprika, amount: 0.25, unit: tsp, name: { en: smoked paprika, de: geräuchertes Paprikapulver } }
+  - { id: salt, item: salt, amount: 0.25, unit: tsp, name: { en: coarse salt, de: grobes Salz } }
+  - { id: oil, item: olive-oil, name: { en: olive oil spray, de: Olivenöl-Spray } }
+  - { id: lime, item: lime, name: { en: lime wedges, de: Limettenspalten } }
+  - { id: cilantro, item: cilantro, name: { en: "fresh cilantro, chopped", de: "frischer Koriander, gehackt" } }
+steps:
+  - title: { en: Season the salmon, de: Lachs würzen }
+    text:
+      en: Spray the fillets with oil on all sides. Mix the spices and rub them into the fish.
+      de: Filets rundum mit Öl einsprühen. Gewürze mischen und in den Fisch reiben.
+    uses: [salmon, oil, chili-lime, garlic, oregano, paprika, salt]
+  - title: { en: Load the basket, de: Korb füllen }
+    text:
+      en: Spray the basket with a little oil. Lay the fillets in skin side down, with space between them.
+      de: Korb leicht mit Öl einsprühen. Filets mit der Haut nach unten hineinlegen und Abstand lassen.
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Cook for 6 minutes, then check. The fish is done when it flakes easily with a fork. Thick fillets need up to 2 minutes more.
+      de: 6 Minuten garen, dann prüfen. Der Fisch ist fertig, wenn er sich mit der Gabel leicht zerteilen lässt. Dicke Filets brauchen bis zu 2 Minuten länger.
+    temp: 200
+    timer: 6
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Squeeze lime over the fish and scatter the cilantro on top.
+      de: Limette über den Fisch pressen und mit Koriander bestreuen.
+    uses: [lime, cilantro]

@@ -1,0 +1,5 @@
+name: { en: Chicken breast, de: Hähnchenbrust }
+draw: raw boneless pink chicken breast
+search: raw chicken breast fillets
+grams: { piece: 170 }
+nutrition: { product: "4088600238661", kcal: 115, protein: 21.5, carbs: 0, fat: 3.3, fiber: 0 }

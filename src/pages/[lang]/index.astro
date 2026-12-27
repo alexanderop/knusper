@@ -1,0 +1,95 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import { DEFAULT_PEOPLE, formatMinutes } from '../../amount';
+import LangSwitch from '../../components/LangSwitch.astro';
+import { langs, ui, type Lang } from '../../i18n';
+import Page from '../../layouts/Page.astro';
+import { palette } from '../../palette';
+import cookingPot from '../../assets/cooking-pot.webp';
+import { recipeNutrition, totalMinutes, type Recipe } from '../../recipes';
+import { url } from '../../url';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+const recipes = await getCollection('recipes');
+const kcal = new Map(recipes.map((recipe) => [recipe.id, recipeNutrition(recipe).perPerson.kcal]));
+const kcalFor = (recipe: Recipe, people: number) => Math.round((kcal.get(recipe.id) ?? 0) * people);
+const filters = ['all', 'meat', 'fish', 'vegetarian', 'vegan'] as const;
+---
+
+<Page lang={lang} path="" title={`Knusper – ${t.siteTitle}`} description={t.tagline}>
+  <header class="masthead">
+    <div class="bar">
+      <a class="bar-link" href={url(`${lang}/ingredients/`)}>
+        {t.allIngredients}
+      </a>
+      <LangSwitch lang={lang} path="" />
+    </div>
+    <div class="masthead-title">
+      <div>
+        <h1>Knusper</h1>
+        <p>
+          <strong>{t.siteTitle}.</strong> {t.tagline}
+        </p>
+      </div>
+      <Image src={cookingPot} alt="" width={240} height={240} loading="eager" />
+    </div>
+    <fieldset class="filters">
+      <legend class="visually-hidden">{t.filter}</legend>
+      {filters.map((filter) => (
+        <label>
+          <input type="radio" name="diet" value={filter} checked={filter === 'all'} />
+          <span>{t[filter]}</span>
+        </label>
+      ))}
+    </fieldset>
+  </header>
+
+  <main>
+    <ul class="recipes">
+      {recipes.map((recipe, index) => (
+        <li data-diet={recipe.data.diet} style={`--color: ${palette[recipe.data.color]}`}>
+          <a href={url(`${lang}/recipes/${recipe.id}/`)}>
+            <h2>{recipe.data.title[lang]}</h2>
+            <p class="tile-facts">
+              <span>{formatMinutes(totalMinutes(recipe))}</span>
+              <span>
+                {kcalFor(recipe, DEFAULT_PEOPLE)} kcal ({kcalFor(recipe, 1)} {t.perPersonShort})
+              </span>
+              <span>{t[recipe.data.diet]}</span>
+              <span>{t[recipe.data.method]}</span>
+            </p>
+            <Image
+              class="dish"
+              style={`view-transition-name: dish-${recipe.id}`}
+              src={recipe.data.image}
+              alt=""
+              width={800}
+              height={800}
+              loading={index < 2 ? 'eager' : 'lazy'}
+            />
+          </a>
+        </li>
+      ))}
+    </ul>
+  </main>
+</Page>
+
+<script>
+  const apply = (filter: string) => {
+    for (const item of document.querySelectorAll<HTMLElement>('[data-diet]')) {
+      const diet = item.dataset['diet'];
+      item.hidden = filter !== 'all' && filter !== diet && !(filter === 'vegetarian' && diet === 'vegan');
+    }
+  };
+  for (const input of document.querySelectorAll<HTMLInputElement>('.filters input')) {
+    input.addEventListener('change', () => apply(input.value));
+    if (input.checked) apply(input.value);
+  }
+</script>

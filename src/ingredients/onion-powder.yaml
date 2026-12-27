@@ -1,0 +1,5 @@
+name: { en: Onion powder, de: Zwiebelpulver }
+draw: small bowl of cream-coloured powder with a small onion beside it
+search: onion powder
+grams: { tsp: 2.4 }
+nutrition: { product: "5020933024473", kcal: 371, protein: 10, carbs: 80.5, fat: 1, fiber: 17.3 }
