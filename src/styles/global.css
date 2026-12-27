@@ -435,18 +435,18 @@ ui-segmented-control-indicator[data-activation-direction='none'] {
   stroke-linejoin: round;
 }
 
+/* UI SDK moves a centered region back by half its width. */
 ui-toast-region {
   position: fixed;
-  inset: auto var(--gutter) calc(6.5rem + env(safe-area-inset-bottom));
+  bottom: calc(6.5rem + env(safe-area-inset-bottom));
+  left: 50%;
   z-index: 1;
-  display: grid;
-  justify-content: center;
-  pointer-events: none;
+  width: max-content;
+  max-width: calc(100% - 2 * var(--gutter));
 }
 
 ui-toast {
   display: block;
-  pointer-events: auto;
   padding: 0.6rem 1.25rem;
   border-radius: 1.5rem;
   color: var(--led);
