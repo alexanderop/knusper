@@ -1,0 +1,5 @@
+name: { en: Banana, de: Banane }
+draw: one ripe yellow banana next to a half-peeled banana
+search: categories:"en:bananas"
+grams: { piece: 110 }
+nutrition: { product: "0201100016797", kcal: 90.5, protein: 1.1, carbs: 19.7, fat: 0.5, fiber: 2.7 }

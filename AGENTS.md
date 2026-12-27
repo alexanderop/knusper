@@ -5,6 +5,7 @@ A static Astro site for any kind of meal, not only air fryer recipes. Each recip
 ## Add a recipe
 
 1. Read the source: `pnpm recipe:read <url>` prints ingredients, steps, and times.
+   For a YouTube video, read the description and captions with `yt-dlp --skip-download`. If amounts or pieces are missing, look at the video frames.
 2. Create `src/recipes/<slug>.yaml`. Copy the structure of `src/recipes/beetroot-feta-walnuts.yaml`.
 3. Reuse the ingredients in `src/ingredients/`. For a new one:
    - Create `src/ingredients/<name>.yaml` with `name` (English and German), `draw` (what the picture shows), `search` (Open Food Facts search words, or a category such as `categories:"en:feta"`), and `grams` (weight of one `tsp`, `piece`, and so on).
@@ -44,6 +45,7 @@ All air fryer recipes are written for this model. Its official quick start guide
 - `ninja.minutes` is `[shortest, longest]`. The timers of all steps with `temp` must add up to the shortest.
 - `peoplePerDrawer` comes from the amounts in the chart. The site then tells the cook when to use both drawers (MATCH).
 - `course` is `main`, `side`, or `snack`. Mains and sides are suggested together with SYNC automatically.
+- Use baking paper only for sticky doughs, never for food that should get crisp. Cut it to fit, always weigh it down with food, and stay at or below 220 °C. Loose paper can fly into the heating element.
 - Write "drawer", not "basket". Meat is done at the core temperature, not at the time. Poultry needs 74 °C.
 - For an oven recipe the manual says to lower the temperature by 10 °C.
 

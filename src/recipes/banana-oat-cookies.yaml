@@ -1,0 +1,44 @@
+title: { en: Banana oat cookies, de: Bananen-Hafer-Kekse }
+summary:
+  en: Three ingredients, one fork, no added flour. Use bananas that are already getting spots.
+  de: Drei Zutaten, eine Gabel, kein Mehl. Am besten mit Bananen, die schon Flecken haben.
+source: { name: Rosario Cooking (YouTube), url: "https://www.youtube.com/watch?v=w_SxMBwNtTI" }
+image: ./banana-oat-cookies.webp
+imagePrompt: Eight small round golden-brown banana oat cookie balls with visible rolled oats and melted dark chocolate chips, one broken open showing a soft inside, on a white plate
+color: pink
+diet: vegetarian
+servings: 4
+time: { prep: 10, cook: 15 }
+method: airFryer
+temp: 180
+course: snack
+ninja: { minutes: [15, 15], plate: lower, peoplePerDrawer: 4, basis: source }
+ingredients:
+  - { id: bananas, item: banana, amount: 2, unit: piece, name: { en: "medium bananas, ripe", de: "mittelgroße Bananen, reif" } }
+  - { id: oats, item: oats, amount: 120, unit: g, name: { en: rolled oats, de: Haferflocken } }
+  - { id: chocolate, item: chocolate-chips, amount: 40, unit: g, name: { en: chocolate chips, de: Schokotropfen } }
+steps:
+  - title: { en: Mash the bananas, de: Bananen zerdrücken }
+    text:
+      en: Peel the bananas and mash them with a fork until almost smooth.
+      de: Bananen schälen und mit einer Gabel fast glatt zerdrücken.
+    uses: [bananas]
+  - title: { en: Mix, de: Mischen }
+    text:
+      en: Stir in the oats and chocolate chips until everything sticks together.
+      de: Haferflocken und Schokotropfen unterrühren, bis alles zusammenhält.
+    uses: [oats, chocolate]
+  - title: { en: Shape little balls, de: Kleine Kugeln formen }
+    text:
+      en: Wet your hands so nothing sticks. Roll the mix into small balls, 3 per person.
+      de: Hände anfeuchten, damit nichts klebt. Kleine Kugeln rollen, 3 pro Person.
+  - title: { en: Bake, de: Backen }
+    text:
+      en: Put the crisper plate in the lower position. Cut baking paper to fit, so no edge sticks up, and lay it in together with the balls. They hold it down.
+      de: Crisper-Platte in die untere Position einsetzen. Backpapier passend zuschneiden, sodass kein Rand hochsteht, und zusammen mit den Kugeln hineinlegen. Sie halten es unten.
+    temp: 180
+    timer: 15
+  - title: { en: Let them cool, de: Abkühlen lassen }
+    text:
+      en: They are soft while hot. Lift them off carefully once they have cooled a little.
+      de: Heiß sind sie noch weich. Erst etwas abkühlen lassen, dann vorsichtig lösen.
