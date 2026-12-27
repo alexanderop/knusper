@@ -57,6 +57,14 @@ All air fryer recipes are written for this model. Its official quick start guide
 - `src/offline.ts`, `src/sw/sw.ts`: offline support, only active in a production build
 - `scripts/`: recipe reader, image generators, and nutrition lookup
 
+## Interactive controls: UI SDK
+
+Controls with keyboard, focus, or screen reader behavior use the web components from `@ui-sdk/web` (still in beta). Current uses: number input (people), segmented control (filter), stepper (cooking), toast (link copied).
+
+- Before you add or change one, read `node_modules/@ui-sdk/web/docs/llms.txt` and the page of that component in `docs/components/`.
+- The components have no styles. Style them by their `ui-*` tags and `data-*` state attributes in `src/styles/global.css`.
+- Import only the components a page needs. Keep native elements where they are enough, such as links and checkboxes.
+
 ## Check changes
 
 - `pnpm check` runs everything: formatting (Oxfmt), type-aware lint (Oxlint), spelling in English and German (CSpell), unused code (Knip), types, tests (Vitest), and the build. It must pass before a change is done.

@@ -1,3 +1,4 @@
+import '@ui-sdk/web/stepper';
 import { ui } from '../i18n';
 import { find, findAll, findButton } from './dom';
 import { url } from '../url';
@@ -48,10 +49,9 @@ async function keepScreenOn() {
   }
 }
 
-export function setupCooking(root: HTMLElement) {
+export function setupCooking(root: HTMLElementTagNameMap['ui-stepper']) {
   const t = ui[pageLang()];
-  const steps = findAll(root, '[data-step]');
-  const dots = findAll(root, '.progress span');
+  const steps = findAll(root, 'ui-stepper-panel');
   const previous = findButton(root, '[data-previous]');
   const next = findButton(root, '[data-next]');
   const running = findButton(root, '[data-running]');
@@ -115,8 +115,7 @@ export function setupCooking(root: HTMLElement) {
   function show(step: number) {
     current = clamp(step);
     history.replaceState(null, '', `#${current}`);
-    for (const [index, section] of steps.entries()) section.hidden = index !== current;
-    for (const [index, dot] of dots.entries()) dot.classList.toggle('is-done', index <= current);
+    root.value = String(current);
     previous.disabled = current === 0;
     next.textContent = current === last ? t.finish : t.next;
     scroller.scrollTo(0, 0);
@@ -160,6 +159,9 @@ export function setupCooking(root: HTMLElement) {
     });
   }
 
+  root.addEventListener('valuechange', ({ detail }) => {
+    show(Number(detail.value));
+  });
   previous.addEventListener('click', () => {
     goTo(current - 1);
   });
@@ -175,6 +177,8 @@ export function setupCooking(root: HTMLElement) {
     goTo(Number(running.dataset['running']));
   });
   document.addEventListener('keydown', (event) => {
+    // The step bar and the number field use the arrow keys themselves.
+    if (event.defaultPrevented) return;
     if (event.key === 'ArrowRight') goTo(current + 1);
     if (event.key === 'ArrowLeft') goTo(current - 1);
   });

@@ -1,3 +1,4 @@
+import '@ui-sdk/web/number-input';
 import { DEFAULT_PEOPLE, formatAmount, isUnit, MAX_PEOPLE } from '../amount';
 import { ui } from '../i18n';
 import { drawersFor } from '../ninja';
@@ -14,7 +15,7 @@ export function setupServings(root: HTMLElement) {
   const key = `knusper:servings:${root.dataset['slug'] ?? ''}`;
   const lang = pageLang();
   const t = ui[lang];
-  const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-people-change]')];
+  const input = root.querySelector('ui-number-input');
   let people = readPeople(key);
 
   const render = () => {
@@ -25,25 +26,21 @@ export function setupServings(root: HTMLElement) {
     for (const element of findAll(root, '[data-per-person]')) {
       element.textContent = String(Math.round(Number(element.dataset['perPerson']) * people));
     }
-    for (const element of findAll(root, '[data-people]')) element.textContent = `${people} ${people === 1 ? t.person : t.people}`;
-    for (const button of buttons) {
-      const next = people + Number(button.dataset['peopleChange']);
-      button.disabled = next < 1 || next > MAX_PEOPLE;
-    }
+    for (const element of findAll(root, '[data-people-label]')) element.textContent = people === 1 ? t.person : t.people;
     for (const element of findAll(root, '[data-per-drawer]')) {
       const wanted = drawersFor(people, Number(element.dataset['perDrawer']));
       for (const option of findAll(element, '[data-drawers]')) option.hidden = option.dataset['drawers'] !== wanted;
     }
   };
 
-  const change = (difference: number) => {
-    people += difference;
-    localStorage.setItem(key, String(people));
-    render();
-  };
-  for (const button of buttons) {
-    button.addEventListener('click', () => {
-      change(Number(button.dataset['peopleChange']));
+  if (input) {
+    input.value = people;
+    input.addEventListener('valuechange', ({ detail }) => {
+      // The field is empty for a moment while someone types a new number.
+      if (detail.value === null) return;
+      people = detail.value;
+      localStorage.setItem(key, String(people));
+      render();
     });
   }
   render();

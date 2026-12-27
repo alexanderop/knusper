@@ -1,13 +1,13 @@
 ---
-import { DEFAULT_PEOPLE, formatMinutes } from '../../../../amount';
+import { formatMinutes } from '../../../../amount';
 import Calories from '../../../../components/Calories.astro';
-import Ingredient from '../../../../components/Ingredient.astro';
+import Ingredients from '../../../../components/Ingredients.astro';
 import { ui, type Lang } from '../../../../i18n';
 import Ninja from '../../../../components/Ninja.astro';
 import Pairings from '../../../../components/Pairings.astro';
 import RecipeHead from '../../../../components/RecipeHead.astro';
 import Page from '../../../../layouts/Page.astro';
-import { isFryerRecipe, recipeNutrition, recipePaths, type Recipe } from '../../../../recipes';
+import { isFryerRecipe, recipePaths, type Recipe } from '../../../../recipes';
 import { url } from '../../../../url';
 
 export const getStaticPaths = recipePaths;
@@ -20,7 +20,6 @@ const { lang, recipe } = Astro.props;
 const { data } = recipe;
 const t = ui[lang];
 const path = `recipes/${recipe.id}/`;
-const { perPerson, perIngredient } = recipeNutrition(recipe);
 ---
 
 <Page
@@ -35,37 +34,7 @@ const { perPerson, perIngredient } = recipeNutrition(recipe);
     <RecipeHead recipe={recipe} lang={lang} path={path} />
 
     <div class="recipe-body">
-      <section>
-        <div class="section-head">
-          <h2>{t.ingredients}</h2>
-          <div class="stepper" role="group" aria-label={t.people}>
-            <button type="button" data-people-change="-1" aria-label={t.fewer}>
-              −
-            </button>
-            <output data-people>
-              {DEFAULT_PEOPLE} {t.people}
-            </output>
-            <button type="button" data-people-change="1" aria-label={t.more}>
-              +
-            </button>
-          </div>
-        </div>
-        <p class="calories" aria-live="polite">
-          <span class="calories-total">
-            <b data-per-person={perPerson.kcal}>{Math.round(perPerson.kcal * DEFAULT_PEOPLE)}</b> {t.caloriesTotal}
-          </span>
-          <span>
-            {Math.round(perPerson.kcal)} kcal {t.perPerson}
-          </span>
-        </p>
-        <ul class="ingredients">
-          {data.ingredients.map((item) => (
-            <li>
-              <Ingredient item={item} servings={data.servings} lang={lang} kcal={perIngredient.get(item.id)} />
-            </li>
-          ))}
-        </ul>
-      </section>
+      <Ingredients recipe={recipe} lang={lang} />
 
       <section>
         {isFryerRecipe(recipe) && <Ninja settings={recipe.data.ninja} temp={recipe.data.temp} lang={lang} />}

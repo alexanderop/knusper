@@ -17,6 +17,7 @@ const { lang, recipe } = Astro.props;
 const { data } = recipe;
 const t = ui[lang];
 const recipePath = `recipes/${recipe.id}/`;
+const titles = [t.getReady, ...data.steps.map((step) => step.title[lang]), t.enjoy];
 const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filter((item) => step.uses.includes(item.id));
 ---
 
@@ -28,7 +29,7 @@ const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filte
   color={data.color}
   picture={data.image}
 >
-  <div class="cook" data-slug={recipe.id}>
+  <ui-stepper class="cook" data-slug={recipe.id} aria-label={t.steps} linear="false" loop="false" default-value="0">
     <header class="cook-head">
       <div class="bar">
         <a class="back" href={url(`${lang}/${recipePath}`)} aria-label={t.close}>
@@ -36,15 +37,22 @@ const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filte
         </a>
         <LangSwitch lang={lang} path={`${recipePath}cook/`} />
       </div>
-      <div class="progress" aria-hidden="true">
-        {[...data.steps, 'ready', 'done'].map(() => (
-          <span />
+      <ui-stepper-list class="progress">
+        {titles.map((title, index) => (
+          <ui-stepper-item value={String(index)}>
+            <ui-stepper-trigger>
+              <button type="button">
+                <ui-stepper-indicator />
+              </button>
+            </ui-stepper-trigger>
+            <ui-stepper-title class="visually-hidden">{title}</ui-stepper-title>
+          </ui-stepper-item>
         ))}
-      </div>
+      </ui-stepper-list>
     </header>
 
     <main class="cook-steps">
-      <section data-step>
+      <ui-stepper-panel value="0">
         <h1 tabindex="-1">{t.getReady}</h1>
         <p class="cook-text">{t.getReadyText}</p>
         <ul class="checklist">
@@ -57,10 +65,10 @@ const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filte
             </li>
           ))}
         </ul>
-      </section>
+      </ui-stepper-panel>
 
       {data.steps.map((step, index) => (
-        <section data-step>
+        <ui-stepper-panel value={String(index + 1)} hidden>
           <p class="cook-count">
             {t.step} {index + 1} {t.of} {data.steps.length}
           </p>
@@ -100,14 +108,14 @@ const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filte
               )}
             </div>
           )}
-        </section>
+        </ui-stepper-panel>
       ))}
 
-      <section data-step class="cook-done">
+      <ui-stepper-panel value={String(titles.length - 1)} class="cook-done" hidden>
         <h1 tabindex="-1">{t.enjoy}</h1>
         <p class="cook-text">{t.enjoyText}</p>
         <Image class="dish" src={data.image} alt="" width={800} height={800} />
-      </section>
+      </ui-stepper-panel>
     </main>
 
     <footer class="cook-foot">
@@ -122,14 +130,15 @@ const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filte
         </button>
       </div>
     </footer>
-  </div>
+  </ui-stepper>
 </Page>
 
 <script>
   import { setupCooking } from '../../../../scripts/cook';
   import { setupServings } from '../../../../scripts/servings';
-  import { find } from '../../../../scripts/dom';
-  const root = find(document, '.cook');
-  setupServings(root);
-  setupCooking(root);
+  const stepper = document.querySelector('ui-stepper');
+  if (stepper) {
+    setupServings(stepper);
+    setupCooking(stepper);
+  }
 </script>

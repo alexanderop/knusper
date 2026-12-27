@@ -20,6 +20,8 @@
     "ingredient:nutrition": "node scripts/find-nutrition.ts"
   },
   "dependencies": {
+    "@ui-sdk/core": "0.1.0-beta.26",
+    "@ui-sdk/web": "0.1.0-beta.26",
     "astro": "^7.5.3",
     "sharp": "^0.35.6"
   },

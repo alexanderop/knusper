@@ -1,0 +1,28 @@
+---
+import { DEFAULT_PEOPLE, MAX_PEOPLE } from '../amount';
+import { ui, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+const t = ui[Astro.props.lang];
+---
+
+<ui-number-input class="people" default-value={DEFAULT_PEOPLE} min="1" max={MAX_PEOPLE}>
+  <ui-number-input-group>
+    <ui-number-input-decrement>
+      <button type="button" aria-label={t.fewer}>
+        −
+      </button>
+    </ui-number-input-decrement>
+    <ui-number-input-control>
+      <input aria-label={t.people} inputmode="numeric" value={DEFAULT_PEOPLE} />
+    </ui-number-input-control>
+    <span data-people-label>{t.people}</span>
+    <ui-number-input-increment>
+      <button type="button" aria-label={t.more}>
+        +
+      </button>
+    </ui-number-input-increment>
+  </ui-number-input-group>
+</ui-number-input>

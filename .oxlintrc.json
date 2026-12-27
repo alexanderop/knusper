@@ -10,7 +10,7 @@
     "eslint/no-inline-comments": "off",
     "typescript/prefer-readonly-parameter-types": "off",
     "unicorn/no-array-callback-reference": "off",
-    "import/no-unassigned-import": ["error", { "allow": ["**/*.css"] }],
+    "import/no-unassigned-import": ["error", { "allow": ["**/*.css", "@ui-sdk/web/*"] }],
     "typescript/no-explicit-any": "error",
     "typescript/no-non-null-assertion": "error",
     "typescript/consistent-type-imports": "error"

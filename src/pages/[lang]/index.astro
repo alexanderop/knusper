@@ -40,15 +40,14 @@ const filters = ['all', 'meat', 'fish', 'vegetarian', 'vegan'] as const;
       </div>
       <Image src={cookingPot} alt="" width={240} height={240} loading="eager" />
     </div>
-    <fieldset class="filters">
-      <legend class="visually-hidden">{t.filter}</legend>
-      {filters.map((filter) => (
-        <label>
-          <input type="radio" name="diet" value={filter} checked={filter === 'all'} />
-          <span>{t[filter]}</span>
-        </label>
-      ))}
-    </fieldset>
+    <div class="filters">
+      <ui-segmented-control aria-label={t.filter} default-value="all">
+        <ui-segmented-control-indicator />
+        {filters.map((filter) => (
+          <ui-segmented-control-item value={filter}>{t[filter]}</ui-segmented-control-item>
+        ))}
+      </ui-segmented-control>
+    </div>
   </header>
 
   <main>
@@ -82,14 +81,16 @@ const filters = ['all', 'meat', 'fish', 'vegetarian', 'vegan'] as const;
 </Page>
 
 <script>
-  const apply = (filter: string) => {
-    for (const item of document.querySelectorAll<HTMLElement>('[data-diet]')) {
+  import '@ui-sdk/web/segmented-control';
+  import { findAll } from '../../scripts/dom';
+
+  const apply = (filter: string | null) => {
+    for (const item of findAll(document, '[data-diet]')) {
       const diet = item.dataset['diet'];
       item.hidden = filter !== 'all' && filter !== diet && !(filter === 'vegetarian' && diet === 'vegan');
     }
   };
-  for (const input of document.querySelectorAll<HTMLInputElement>('.filters input')) {
-    input.addEventListener('change', () => apply(input.value));
-    if (input.checked) apply(input.value);
-  }
+  document.querySelector('ui-segmented-control')?.addEventListener('valuechange', ({ detail }) => {
+    apply(detail.value);
+  });
 </script>

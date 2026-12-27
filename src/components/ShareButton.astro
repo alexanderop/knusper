@@ -15,10 +15,16 @@ const t = ui[lang];
   </svg>
   <span>{t.share}</span>
 </button>
-<p class="toast" role="status" data-share-status></p>
+<ui-toast-region side="bottom" align="center">
+  <template>
+    <ui-toast>
+      <ui-toast-title />
+    </ui-toast>
+  </template>
+</ui-toast-region>
 
 <script>
-  import { find, findButton } from '../scripts/dom';
+  import { findButton } from '../scripts/dom';
   import { setupShare } from '../scripts/share';
-  setupShare(findButton(document, '[data-share]'), find(document, '[data-share-status]'));
+  setupShare(findButton(document, '[data-share]'));
 </script>
