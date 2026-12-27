@@ -7,6 +7,7 @@
   "ignoreRegExpList": ["Urls", "/^search: .*$/gm", "/uses: .*/g"],
   "words": [
     "Airfryer",
+    "alexanderop",
     "Balsamico",
     "brussels",
     "celsius",
@@ -15,6 +16,7 @@
     "darüberstreuen",
     "esbuild",
     "gart",
+    "Gartabelle",
     "italian",
     "Knoblauchpulver",
     "knusper",
@@ -32,7 +34,6 @@
     "tsconfigs",
     "tsgolint",
     "webp",
-    "weitergaren",
-    "alexanderop"
+    "weitergaren"
   ]
 }

@@ -27,7 +27,7 @@ const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filte
   description={data.summary[lang]}
   color={data.color}
 >
-  <div class="cook" data-slug={recipe.id} data-servings={data.servings}>
+  <div class="cook" data-slug={recipe.id}>
     <header class="cook-head">
       <div class="bar">
         <a class="back" href={url(`${lang}/${recipePath}`)} aria-label={t.close}>

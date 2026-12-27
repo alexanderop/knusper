@@ -1,0 +1,62 @@
+---
+import { DEFAULT_PEOPLE } from '../amount';
+import { ui, type Lang } from '../i18n';
+import { nutrients, type Nutrition } from '../nutrition';
+import { recipeNutrition, type Recipe } from '../recipes';
+
+interface Props {
+  recipe: Recipe;
+  lang: Lang;
+}
+const { recipe, lang } = Astro.props;
+const { data } = recipe;
+const t = ui[lang];
+const { perPerson, uncounted } = recipeNutrition(recipe);
+const nutrientLabels = { kcal: t.calories, protein: t.protein, carbs: t.carbs, fat: t.fat, fiber: t.fiber };
+const nutrientUnit = (key: keyof Nutrition) => (key === 'kcal' ? 'kcal' : 'g');
+---
+
+<section class="nutrition">
+  <h2>{t.calories}</h2>
+  <table>
+    <thead>
+      <tr>
+        <td></td>
+        <th scope="col">{t.inTotal}</th>
+        <th scope="col">{t.perPerson}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {nutrients.map((key) => (
+        <tr>
+          <th scope="row">{nutrientLabels[key]}</th>
+          <td>
+            <span data-per-person={perPerson[key]}>{Math.round(perPerson[key] * DEFAULT_PEOPLE)}</span> {nutrientUnit(key)}
+          </td>
+          <td>
+            {Math.round(perPerson[key])} {nutrientUnit(key)}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <p class="note">
+    {t.calculated}{' '}
+    <a href="https://world.openfoodfacts.org" rel="noopener">
+      Open Food Facts
+    </a>{' '}
+    (ODbL).
+  </p>
+  {uncounted.length > 0 && (
+    <p class="note">
+      {t.notCounted} {uncounted.map((item) => item.name[lang]).join('; ')}.
+    </p>
+  )}
+  <p class="note">
+    {t.basedOn}{' '}
+    <a href={data.source.url} rel="noopener">
+      {data.source.name}
+    </a>
+    .
+  </p>
+</section>

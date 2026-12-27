@@ -1,16 +1,18 @@
 title: { en: Juicy chicken breast, de: Saftige Hähnchenbrust }
 summary:
-  en: An hour in salt water keeps lean chicken juicy. The cooking takes 10 minutes.
-  de: Eine Stunde im Salzwasser hält mageres Hähnchen saftig. Das Garen dauert 10 Minuten.
+  en: An hour in salt water keeps lean chicken juicy. The cooking takes 17 minutes.
+  de: Eine Stunde im Salzwasser hält mageres Hähnchen saftig. Das Garen dauert 17 Minuten.
 source: { name: Skinnytaste, url: "https://www.skinnytaste.com/air-fryer-chicken-breast/" }
 image: ./juicy-chicken-breast.webp
 imagePrompt: One golden-brown spice-rubbed boneless chicken breast, partly sliced to show the juicy white inside, with a few parsley leaves, on a pale yellow plate
 color: mint
 diet: meat
 servings: 4
-time: { prep: 5, rest: 60, cook: 10 }
+time: { prep: 5, rest: 60, cook: 17 }
 method: airFryer
-temp: 195
+temp: 200
+course: main
+ninja: { minutes: [17, 18], plate: upper, peoplePerDrawer: 4, basis: chart }
 ingredients:
   - { id: chicken, item: chicken-breast, amount: 4, unit: piece, name: { en: "small chicken breasts, skinless (170 g each)", de: "kleine Hähnchenbrustfilets ohne Haut (je 170 g)" } }
   - { id: water, item: water, amount: 1400, unit: ml, name: { en: lukewarm water for the brine, de: lauwarmes Wasser für die Salzlake } }
@@ -41,13 +43,13 @@ steps:
     uses: [oil, rub-salt, garlic, onion, parsley, paprika, cayenne]
   - title: { en: First side, de: Erste Seite }
     text:
-      en: Lay the breasts in the basket in one layer. Cook in batches if they don't fit.
-      de: Filets in einer Lage in den Korb legen. Wenn nicht alle passen, in mehreren Durchgängen garen.
-    temp: 195
-    timer: 5
+      en: Put the crisper plate in the upper position. Lay the breasts on it in one layer.
+      de: Crisper-Platte in die obere Position einsetzen. Filets in einer Lage darauflegen.
+    temp: 200
+    timer: 9
   - title: { en: Flip and finish, de: Wenden und fertig garen }
     text:
       en: Turn the chicken over and cook the other side. The thickest part must reach 74 °C inside. Larger breasts need a few minutes more.
       de: Hähnchen wenden und die andere Seite garen. An der dicksten Stelle müssen innen 74 °C erreicht sein. Größere Filets brauchen ein paar Minuten länger.
-    temp: 195
-    timer: 5
+    temp: 200
+    timer: 8

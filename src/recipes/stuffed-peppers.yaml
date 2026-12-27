@@ -8,9 +8,11 @@ imagePrompt: Three roasted red and yellow bell peppers standing upright, stuffed
 color: lime
 diet: meat
 servings: 4
-time: { prep: 10, cook: 35 }
+time: { prep: 10, cook: 30 }
 method: airFryer
 temp: 180
+course: main
+ninja: { minutes: [12, 17], plate: lower, peoplePerDrawer: 4, basis: source }
 ingredients:
   - { id: peppers, item: bell-pepper, amount: 4, unit: piece, name: { en: large bell peppers, de: große Paprika } }
   - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: olive oil, de: Olivenöl } }
@@ -48,22 +50,20 @@ steps:
       de: Passierte Tomaten und Gewürze einrühren und etwa 5 Minuten dick einkochen. Pfanne vom Herd nehmen und den Reis untermischen.
     uses: [tomato, herbs, paprika, salt, pepper, rice]
     timer: 5
-  - title: { en: Preheat, de: Vorheizen }
+  - title: { en: Fill the peppers, de: Paprika füllen }
     text:
-      en: Heat the empty air fryer. Meanwhile, pack the filling tightly into the peppers.
-      de: Die leere Heißluftfritteuse vorheizen. Inzwischen die Füllung fest in die Paprika drücken.
-    temp: 180
-    timer: 5
+      en: Pack the filling tightly into the peppers.
+      de: Die Füllung fest in die Paprika drücken.
   - title: { en: Air fry, de: Garen }
     text:
-      en: Stand the peppers upright in the basket and cook.
-      de: Paprika aufrecht in den Korb stellen und garen.
+      en: Put the crisper plate in the lower position. Stand the peppers upright on it and cook.
+      de: Crisper-Platte in die untere Position einsetzen. Paprika aufrecht daraufstellen und garen.
     temp: 180
     timer: 10
   - title: { en: Melt the cheese, de: Käse schmelzen }
     text:
-      en: Top with the mozzarella and herbs. Cook until the cheese is brown and bubbling.
-      de: Mozzarella und Kräuter darüberstreuen. Garen, bis der Käse braun ist und blubbert.
+      en: Top with the mozzarella and herbs. Cook until the cheese is brown and bubbling. Give firm peppers up to 5 minutes more.
+      de: Mozzarella und Kräuter darüberstreuen. Garen, bis der Käse braun ist und blubbert. Feste Paprika brauchen bis zu 5 Minuten länger.
     uses: [mozzarella, herbs-top]
     temp: 180
     timer: 2

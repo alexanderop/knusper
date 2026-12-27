@@ -1,0 +1,46 @@
+---
+import { DEFAULT_PEOPLE } from '../amount';
+import { ui, type Lang } from '../i18n';
+import { drawersFor, formatRange, type Drawers } from '../ninja';
+import type { Recipe } from '../recipes';
+
+interface Props {
+  settings: NonNullable<Recipe['data']['ninja']>;
+  temp: number;
+  lang: Lang;
+}
+const { settings, temp, lang } = Astro.props;
+const t = ui[lang];
+const current = drawersFor(DEFAULT_PEOPLE, settings.peoplePerDrawer);
+const drawers: Record<Drawers, string> = { one: t.oneDrawer, both: t.bothDrawers, batches: t.batches };
+---
+
+<div class="ninja">
+  <h2>Ninja Double Stack XL</h2>
+  <p class="ninja-values">
+    {temp} °C · {formatRange(settings.minutes)}
+  </p>
+  <dl>
+    <div>
+      <dt>{t.program}</dt>
+      <dd>AIR FRY</dd>
+    </div>
+    <div>
+      <dt>{t.crisperPlate}</dt>
+      <dd>{settings.plate === 'upper' ? t.upper : t.lower}</dd>
+    </div>
+    <div>
+      <dt>{t.drawers}</dt>
+      <dd data-per-drawer={settings.peoplePerDrawer}>
+        {Object.entries(drawers).map(([name, text]) => (
+          <span data-drawers={name} hidden={name !== current}>
+            {text}
+          </span>
+        ))}
+      </dd>
+    </div>
+  </dl>
+  <p>
+    {t.noPreheat} {settings.basis === 'chart' ? t.basisChart : t.basisSource}
+  </p>
+</div>

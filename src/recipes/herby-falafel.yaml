@@ -11,6 +11,8 @@ servings: 12
 time: { prep: 20, rest: 780, cook: 10 }
 method: airFryer
 temp: 200
+course: main
+ninja: { minutes: [10, 12], plate: upper, peoplePerDrawer: 4, basis: source }
 ingredients:
   - { id: chickpeas, item: chickpeas, amount: 450, unit: g, name: { en: "dried chickpeas (not canned)", de: "getrocknete Kichererbsen (nicht aus der Dose)" } }
   - { id: salt, item: salt, amount: 1, unit: tbsp, name: { en: salt, de: Salz } }
@@ -52,8 +54,8 @@ steps:
     uses: [baking-powder]
   - title: { en: Air fry, de: Garen }
     text:
-      en: Heat the air fryer first. Put up to 12 balls in the basket, spray them with oil, and cook until golden brown. Repeat if you have more.
-      de: Heißluftfritteuse erst vorheizen. Bis zu 12 Kugeln in den Korb legen, mit Öl einsprühen und goldbraun garen. Bei mehr Kugeln wiederholen.
+      en: Put the crisper plate in the upper position. Lay up to 12 balls in each drawer, spray them with oil, and cook until golden brown.
+      de: Crisper-Platte in die obere Position einsetzen. Bis zu 12 Kugeln pro Schublade hineinlegen, mit Öl einsprühen und goldbraun garen.
     uses: [oil]
     temp: 200
     timer: 10

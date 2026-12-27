@@ -1,5 +1,6 @@
 import { DEFAULT_PEOPLE, formatAmount, isUnit, MAX_PEOPLE } from '../amount';
 import { ui } from '../i18n';
+import { drawersFor } from '../ninja';
 import { findAll } from './dom';
 import { pageLang } from './lang';
 
@@ -11,7 +12,6 @@ function readPeople(key: string): number {
 /** Keeps every amount and calorie number on the page in step with the number of people. */
 export function setupServings(root: HTMLElement) {
   const key = `knusper:servings:${root.dataset['slug'] ?? ''}`;
-  const recipeServings = Number(root.dataset['servings']);
   const lang = pageLang();
   const t = ui[lang];
   const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-people-change]')];
@@ -30,7 +30,10 @@ export function setupServings(root: HTMLElement) {
       const next = people + Number(button.dataset['peopleChange']);
       button.disabled = next < 1 || next > MAX_PEOPLE;
     }
-    for (const hint of findAll(root, '[data-batches]')) hint.hidden = people <= recipeServings;
+    for (const element of findAll(root, '[data-per-drawer]')) {
+      const wanted = drawersFor(people, Number(element.dataset['perDrawer']));
+      for (const option of findAll(element, '[data-drawers]')) option.hidden = option.dataset['drawers'] !== wanted;
+    }
   };
 
   const change = (difference: number) => {

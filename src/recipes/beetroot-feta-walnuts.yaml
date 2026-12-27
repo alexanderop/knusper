@@ -1,16 +1,18 @@
 title: { en: Beetroot with feta and walnuts, de: Rote Bete mit Feta und Walnüssen }
 summary:
-  en: Raw beetroot goes straight into the basket. No boiling first.
-  de: Rohe Rote Bete kommt direkt in den Korb. Ganz ohne Vorkochen.
+  en: Raw beetroot goes straight into the air fryer. No boiling first.
+  de: Rohe Rote Bete kommt direkt in den Airfryer. Ganz ohne Vorkochen.
 source: { name: Gaumenfreundin, url: "https://www.gaumenfreundin.de/rote-bete-airfryer/" }
 image: ./beetroot-feta-walnuts.webp
 imagePrompt: Roasted deep-purple beetroot cubes topped with crumbled white feta and chopped toasted walnuts, in a shallow cream ceramic bowl
 color: lime
 diet: vegetarian
 servings: 4
-time: { prep: 5, cook: 30 }
+time: { prep: 5, cook: 25 }
 method: airFryer
 temp: 200
+course: side
+ninja: { minutes: [25, 30], plate: lower, peoplePerDrawer: 3, basis: source }
 ingredients:
   - { id: beetroot, item: beetroot, amount: 600, unit: g, name: { en: raw beetroot, de: rohe Rote Bete } }
   - { id: oil, item: olive-oil, amount: 2, unit: tsp, name: { en: olive oil, de: Olivenöl } }
@@ -30,8 +32,8 @@ steps:
     uses: [oil, salt]
   - title: { en: Air fry, de: Garen }
     text:
-      en: Put the beetroot in the basket and cook the first half.
-      de: Rote Bete in den Korb geben und die erste Hälfte garen.
+      en: Put the crisper plate in the lower position, add the beetroot, and cook the first half.
+      de: Crisper-Platte in die untere Position einsetzen, Rote Bete darauf verteilen und die erste Hälfte garen.
     temp: 200
     timer: 10
   - title: { en: Stir and continue, de: Umrühren und weitergaren }

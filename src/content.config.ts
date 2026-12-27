@@ -53,6 +53,19 @@ const recipes = defineCollection({
         time: z.strictObject({ prep: minutes, rest: minutes.optional(), cook: minutes.optional() }),
         method: z.enum(methods),
         temp: celsius.optional(),
+        /** What the dish is in a meal. Mains and sides are suggested together for the two drawers. */
+        course: z.enum(['main', 'side', 'snack']),
+        /** Settings for the Ninja Double Stack XL. */
+        ninja: z
+          .strictObject({
+            minutes: z.tuple([minutes, minutes]),
+            plate: z.enum(['upper', 'lower']),
+            /** How many people one drawer feeds with the food in one layer. */
+            peoplePerDrawer: z.number().int().positive(),
+            /** `chart`: based on Ninja's cooking chart. `source`: the chart has no such food. */
+            basis: z.enum(['chart', 'source']),
+          })
+          .optional(),
         ingredients: z.array(
           z
             .strictObject({
@@ -85,6 +98,12 @@ const recipes = defineCollection({
         const report = (message: string) => {
           context.addIssue({ code: 'custom', message });
         };
+        const { ninja, temp, method } = recipe;
+        if (method === 'airFryer' && (!ninja || temp === undefined)) report('air fryer recipes need "ninja" and "temp"');
+        const fryerMinutes = recipe.steps.reduce((sum, step) => sum + (step.temp === undefined ? 0 : (step.timer ?? 0)), 0);
+        if (ninja && ninja.minutes[0] !== fryerMinutes) {
+          report(`ninja.minutes starts at ${ninja.minutes[0]}, but the timers of the steps with "temp" add up to ${fryerMinutes}`);
+        }
         for (const id of known.filter((name, index) => known.indexOf(name) !== index)) report(`ingredient id "${id}" appears twice`);
         for (const id of used.filter((name) => !known.includes(name))) report(`a step uses "${id}", which is not an ingredient`);
         for (const id of known.filter((name) => !used.includes(name))) report(`ingredient "${id}" is not used in any step`);

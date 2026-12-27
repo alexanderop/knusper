@@ -11,6 +11,8 @@ servings: 2
 time: { prep: 3, cook: 12 }
 method: airFryer
 temp: 200
+course: snack
+ninja: { minutes: [12, 15], plate: lower, peoplePerDrawer: 2, basis: source }
 ingredients:
   - { id: chickpeas, item: chickpeas-canned, amount: 1, unit: can, name: { en: chickpeas (400 g), de: Kichererbsen (400 g) } }
   - { id: oil, item: olive-oil, amount: 1, unit: tsp, name: { en: olive oil, de: Olivenöl } }
@@ -25,13 +27,13 @@ steps:
     uses: [chickpeas]
   - title: { en: Season, de: Würzen }
     text:
-      en: Toss the chickpeas with the oil and spices until they are coated all over. Heat the air fryer to 200 °C meanwhile.
-      de: Kichererbsen mit Öl und Gewürzen mischen, bis alle überzogen sind. Heißluftfritteuse nebenbei auf 200 °C vorheizen.
+      en: Toss the chickpeas with the oil and spices until they are coated all over.
+      de: Kichererbsen mit Öl und Gewürzen mischen, bis alle überzogen sind.
     uses: [oil, garlic, cumin, salt]
   - title: { en: Air fry, de: Garen }
     text:
-      en: Cook for 12 to 15 minutes. Shake the basket once or twice along the way.
-      de: 12 bis 15 Minuten garen. Den Korb zwischendurch ein- bis zweimal schütteln.
+      en: Put the crisper plate in the lower position. Cook for 12 to 15 minutes and shake the drawer three times along the way.
+      de: Crisper-Platte in die untere Position einsetzen. 12 bis 15 Minuten garen und die Schublade zwischendurch dreimal schütteln.
     temp: 200
     timer: 12
   - title: { en: Cool, de: Abkühlen }

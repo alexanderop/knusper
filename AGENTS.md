@@ -17,7 +17,7 @@ A static Astro site for any kind of meal, not only air fryer recipes. Each recip
 
 ## Recipe rules
 
-- Take numbers from the source. Never invent temperatures or times.
+- Take numbers from the source or from the Ninja chart below. Never invent temperatures or times.
 - Write the steps in your own words, in English and German, and link the source. Never copy its text or photos.
 - Keep `servings` and all amounts as in the source. The site converts them and starts at 2 people.
 - Never write calories into a recipe. They are calculated from the ingredients, so give every ingredient with calories an amount if the source has one.
@@ -32,9 +32,23 @@ A static Astro site for any kind of meal, not only air fryer recipes. Each recip
 - Quote any text with a comma, colon, or `#` in it.
 - `color` is a name from `src/palette.ts`. Pick one that contrasts with the food.
 
+## The air fryer: Ninja Double Stack XL (SL400)
+
+All air fryer recipes are written for this model. Its official quick start guide is the source: https://cdn.shopify.com/s/files/1/0282/2625/6999/files/SL400-Quick_Start_Guide.pdf
+
+- It has two drawers (zones), each with a crisper plate and a stacked meal rack. It needs no preheating, so never write a preheating step.
+- Crisper plate: `upper` for fish, meat, and tofu, `lower` for vegetables.
+- Look up the food in the guide's air fry chart (pages 20 to 25). Use that temperature and time with `basis: chart`. Smaller amounts and pieces may start a little earlier. If the chart has no such food, keep the source's values with `basis: source`.
+- `ninja.minutes` is `[shortest, longest]`. The timers of all steps with `temp` must add up to the shortest.
+- `peoplePerDrawer` comes from the amounts in the chart. The site then tells the cook when to use both drawers (MATCH).
+- `course` is `main`, `side`, or `snack`. Mains and sides are suggested together with SYNC automatically.
+- Write "drawer", not "basket". Meat is done at the core temperature, not at the time. Poultry needs 74 °C.
+- For an oven recipe the manual says to lower the temperature by 10 °C.
+
 ## Where things are
 
 - `src/content.config.ts`: recipe format and checks
+- `src/ninja.ts`: drawer and SYNC rules
 - `src/nutrition.ts`: calorie calculation
 - `src/i18n.ts`: interface texts in both languages
 - `src/scripts/cook.ts`: cooking mode (steps, timers, alarm, screen stays on)

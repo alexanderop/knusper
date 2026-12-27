@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+import { DEFAULT_PEOPLE } from '../amount';
+import { ui, type Lang } from '../i18n';
+import { holdMinutes } from '../ninja';
+import { palette } from '../palette';
+import { pairingsFor, recipeNutrition, type FryerRecipe } from '../recipes';
+import { url } from '../url';
+
+interface Props {
+  recipe: FryerRecipe;
+  lang: Lang;
+}
+const { recipe, lang } = Astro.props;
+const t = ui[lang];
+
+const settingsOf = ({ data: { temp, ninja } }: FryerRecipe) => ({ temp, minutes: ninja.minutes });
+const zoneText = (zone: FryerRecipe, other: FryerRecipe) => {
+  const hold = holdMinutes(settingsOf(zone), settingsOf(other));
+  return `${zone.data.temp} °C · ${zone.data.ninja.minutes[0]} min${hold > 0 ? ` · HOLD ${hold} min` : ''}`;
+};
+const kcalFor = (partner: FryerRecipe) =>
+  Math.round((recipeNutrition(recipe).perPerson.kcal + recipeNutrition(partner).perPerson.kcal) * DEFAULT_PEOPLE);
+const partners = pairingsFor(recipe);
+---
+
+{partners.length > 0 && (
+  <section class="pairings">
+    <h2>{t.pairings}</h2>
+    <p>{t.pairingsText}</p>
+    <ul>
+      {partners.map((partner) => (
+        <li style={`--color: ${palette[partner.data.color]}`}>
+          <a href={url(`${lang}/recipes/${partner.id}/`)}>
+            <Image class="dish" src={partner.data.image} alt="" width={800} height={800} loading="lazy" />
+            <div>
+              <h3>{partner.data.title[lang]}</h3>
+              <p>
+                <b>Zone 1</b> {zoneText(recipe, partner)}
+              </p>
+              <p>
+                <b>Zone 2</b> {zoneText(partner, recipe)}
+              </p>
+              <p>
+                {kcalFor(partner)} kcal {t.forTwo}
+              </p>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

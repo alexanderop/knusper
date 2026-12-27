@@ -8,9 +8,11 @@ imagePrompt: Two roasted skin-on salmon fillets dusted with red chili-lime seaso
 color: sky
 diet: fish
 servings: 4
-time: { prep: 5, cook: 8 }
+time: { prep: 5, cook: 10 }
 method: airFryer
 temp: 200
+course: main
+ninja: { minutes: [10, 12], plate: upper, peoplePerDrawer: 3, basis: chart }
 ingredients:
   - { id: salmon, item: salmon, amount: 4, unit: piece, name: { en: "salmon fillets, skin on (170 g each)", de: "Lachsfilets mit Haut (je 170 g)" } }
   - { id: chili-lime, item: chili-lime, amount: 1.25, unit: tsp, name: { en: chili-lime seasoning (Tajín), de: Chili-Limetten-Gewürz (Tajín) } }
@@ -27,16 +29,16 @@ steps:
       en: Spray the fillets with oil on all sides. Mix the spices and rub them into the fish.
       de: Filets rundum mit Öl einsprühen. Gewürze mischen und in den Fisch reiben.
     uses: [salmon, oil, chili-lime, garlic, oregano, paprika, salt]
-  - title: { en: Load the basket, de: Korb füllen }
+  - title: { en: Load the drawer, de: Schublade füllen }
     text:
-      en: Spray the basket with a little oil. Lay the fillets in skin side down, with space between them.
-      de: Korb leicht mit Öl einsprühen. Filets mit der Haut nach unten hineinlegen und Abstand lassen.
+      en: Put the crisper plate in the upper position and spray it with a little oil. Lay the fillets on it skin side down, with space between them.
+      de: Crisper-Platte in die obere Position einsetzen und leicht mit Öl einsprühen. Filets mit der Haut nach unten darauflegen und Abstand lassen.
   - title: { en: Air fry, de: Garen }
     text:
-      en: Cook for 6 minutes, then check. The fish is done when it flakes easily with a fork. Thick fillets need up to 2 minutes more.
-      de: 6 Minuten garen, dann prüfen. Der Fisch ist fertig, wenn er sich mit der Gabel leicht zerteilen lässt. Dicke Filets brauchen bis zu 2 Minuten länger.
+      en: Cook for 10 minutes, then check. The fish is done when it flakes easily with a fork. Thick fillets need up to 2 minutes more.
+      de: 10 Minuten garen, dann prüfen. Der Fisch ist fertig, wenn er sich mit der Gabel leicht zerteilen lässt. Dicke Filets brauchen bis zu 2 Minuten länger.
     temp: 200
-    timer: 6
+    timer: 10
   - title: { en: Serve, de: Servieren }
     text:
       en: Squeeze lime over the fish and scatter the cilantro on top.

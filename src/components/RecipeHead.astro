@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+import { formatMinutes } from '../amount';
+import { ui, type Lang } from '../i18n';
+import { totalMinutes, type Recipe } from '../recipes';
+import { url } from '../url';
+import LangSwitch from './LangSwitch.astro';
+
+interface Props {
+  recipe: Recipe;
+  lang: Lang;
+  path: string;
+}
+const { recipe, lang, path } = Astro.props;
+const { data } = recipe;
+const t = ui[lang];
+const heat = data.temp ? `${data.temp} °C` : data.time.cook && formatMinutes(data.time.cook);
+---
+
+<header class="recipe-head">
+  <div class="bar">
+    <a class="back" href={url(`${lang}/`)}>
+      ← {t.back}
+    </a>
+    <LangSwitch lang={lang} path={path} />
+  </div>
+  <div class="recipe-intro">
+    <h1>{data.title[lang]}</h1>
+    <p>{data.summary[lang]}</p>
+    <dl class="display">
+      {heat && (
+        <div>
+          <dt>{t[data.method]}</dt>
+          <dd>{heat}</dd>
+        </div>
+      )}
+      <div>
+        <dt>{t.total}</dt>
+        <dd>{formatMinutes(totalMinutes(recipe))}</dd>
+      </div>
+    </dl>
+  </div>
+  <Image
+    class="dish"
+    style={`view-transition-name: dish-${recipe.id}`}
+    src={data.image}
+    alt={data.title[lang]}
+    width={800}
+    height={800}
+    loading="eager"
+    fetchpriority="high"
+  />
+</header>

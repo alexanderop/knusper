@@ -11,6 +11,8 @@ servings: 4
 time: { prep: 5, rest: 15, cook: 12 }
 method: airFryer
 temp: 200
+course: main
+ninja: { minutes: [12, 15], plate: upper, peoplePerDrawer: 2, basis: chart }
 ingredients:
   - { id: tofu, item: tofu, amount: 400, unit: g, name: { en: extra-firm tofu, de: sehr fester Tofu } }
   - { id: soy, item: soy-sauce, amount: 3, unit: tbsp, name: { en: reduced-salt soy sauce, de: salzreduzierte Sojasauce } }
@@ -34,16 +36,10 @@ steps:
       de: Marinade verrühren und den Tofu darin wenden. 15 Minuten ziehen lassen und nach der Hälfte einmal wenden.
     uses: [soy, vinegar, maple, oil, garlic, ginger, sriracha]
     timer: 15
-  - title: { en: Preheat, de: Vorheizen }
-    text:
-      en: Heat the empty air fryer.
-      de: Die leere Heißluftfritteuse vorheizen.
-    temp: 200
-    timer: 3
   - title: { en: Coat with starch, de: Mit Stärke bestäuben }
     text:
-      en: Sprinkle the starch over the tofu and toss. Spray the basket and spread the cubes out so they don't touch.
-      de: Stärke über den Tofu streuen und durchmischen. Korb einsprühen und die Würfel so verteilen, dass sie sich nicht berühren.
+      en: Sprinkle the starch over the tofu and toss. Put the crisper plate in the upper position, spray it, and spread the cubes out so they don't touch.
+      de: Stärke über den Tofu streuen und durchmischen. Crisper-Platte in die obere Position einsetzen, einsprühen und die Würfel so verteilen, dass sie sich nicht berühren.
     uses: [starch, spray]
   - title: { en: Air fry, de: Garen }
     text:
@@ -53,7 +49,7 @@ steps:
     timer: 9
   - title: { en: Shake and crisp, de: Schütteln und knusprig garen }
     text:
-      en: Shake the basket. Cook 2 to 4 minutes more and check every minute, because the glaze burns quickly.
-      de: Korb schütteln. Weitere 2 bis 4 Minuten garen und jede Minute nachsehen, denn die Glasur verbrennt schnell.
+      en: Shake the drawer. Cook 3 to 6 minutes more and check every minute, because the glaze burns quickly.
+      de: Schublade schütteln. Weitere 3 bis 6 Minuten garen und jede Minute nachsehen, denn die Glasur verbrennt schnell.
     temp: 200
-    timer: 2
+    timer: 3
