@@ -67,3 +67,10 @@ steps:
     uses: [mozzarella, herbs-top]
     temp: 180
     timer: 2
+tips:
+  storage:
+    en: Keeps 3 to 4 days, in an airtight container.
+    de: Hält luftdicht verpackt 3 bis 4 Tage.
+  reheat:
+    en: Air fry at 175 °C for 5 minutes.
+    de: Im Airfryer bei 175 °C 5 Minuten aufwärmen.

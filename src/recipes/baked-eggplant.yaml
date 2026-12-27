@@ -15,14 +15,14 @@ course: main
 ninja: { minutes: [32, 32], plate: lower, peoplePerDrawer: 2, basis: source }
 ingredients:
   - { id: eggplant, item: eggplant, amount: 1, unit: piece, name: { en: "eggplant", de: "Aubergine" } }
-  - { id: oil, item: olive-oil, name: { en: "olive oil for drizzling and frying", de: "Olivenöl zum Beträufeln und Braten" } }
-  - { id: salt, item: salt, name: { en: "salt", de: "Salz" } }
+  - { id: oil, item: olive-oil, measure: little, name: { en: "olive oil for drizzling and frying", de: "Olivenöl zum Beträufeln und Braten" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt", de: "Salz" } }
   - { id: garlic, item: garlic, amount: 1, unit: clove, name: { en: "garlic, chopped", de: "Knoblauch, gehackt" } }
   - { id: tomato, item: tomato-passata, amount: 400, unit: g, name: { en: "chopped tomatoes or passata", de: "stückige oder passierte Tomaten" } }
   - { id: basil, item: basil, amount: 0.25, unit: bunch, name: { en: "fresh basil", de: "frisches Basilikum" } }
   - { id: mozzarella, item: mozzarella, amount: 100, unit: g, name: { en: "mozzarella, in pieces", de: "Mozzarella, in Stücken" } }
-  - { id: olives, item: olives, name: { en: "a few black olives", de: "ein paar schwarze Oliven" } }
-  - { id: oregano, item: oregano, name: { en: "dried oregano", de: "getrockneter Oregano" } }
+  - { id: olives, item: olives, measure: few, name: { en: black olives, de: schwarze Oliven } }
+  - { id: oregano, item: oregano, measure: toTaste, name: { en: "dried oregano", de: "getrockneter Oregano" } }
 steps:
   - title: { en: Score the eggplant, de: Aubergine einschneiden }
     text:

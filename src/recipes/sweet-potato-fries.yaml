@@ -20,7 +20,7 @@ ingredients:
   - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
   - { id: paprika, item: paprika, amount: 0.5, unit: tsp, name: { en: paprika powder, de: Paprikapulver } }
   - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
-  - { id: chives, item: chives, name: { en: "fresh chives, chopped", de: "frischer Schnittlauch, gehackt" } }
+  - { id: chives, item: chives, measure: toServe, name: { en: "fresh chives, chopped", de: "frischer Schnittlauch, gehackt" } }
 steps:
   - title: { en: Cut the fries, de: Pommes schneiden }
     text:
@@ -49,3 +49,13 @@ steps:
       en: Add a pinch of salt right away, scatter the chives on top, and eat hot.
       de: Sofort eine Prise Salz darübergeben, mit Schnittlauch bestreuen und heiß essen.
     uses: [chives]
+tips:
+  storage:
+    en: Keeps up to 3 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 3 Tage im Kühlschrank.
+  reheat:
+    en: Air fry at 190 °C in one layer until crisp.
+    de: Im Airfryer bei 190 °C in einer Lage knusprig aufwärmen.
+  freeze:
+    en: Freeze the fries side by side first, then pack them. They keep up to 3 months. Reheat from frozen.
+    de: Pommes erst nebeneinander anfrieren, dann verpacken. Hält bis zu 3 Monate. Gefroren aufwärmen.

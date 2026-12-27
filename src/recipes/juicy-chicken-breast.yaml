@@ -23,7 +23,7 @@ ingredients:
   - { id: parsley, item: parsley, amount: 0.5, unit: tsp, name: { en: dried parsley, de: getrocknete Petersilie } }
   - { id: paprika, item: paprika, amount: 0.5, unit: tsp, name: { en: smoked paprika, de: geräuchertes Paprikapulver } }
   - { id: cayenne, item: cayenne, amount: 1, unit: pinch, name: { en: cayenne pepper, de: Cayennepfeffer } }
-  - { id: oil, item: olive-oil, name: { en: olive oil spray, de: Olivenöl-Spray } }
+  - { id: oil, item: olive-oil, measure: little, name: { en: olive oil spray, de: Olivenöl-Spray } }
 steps:
   - title: { en: Even out the chicken, de: Hähnchen flach klopfen }
     text:
@@ -53,3 +53,16 @@ steps:
       de: Hähnchen wenden und die andere Seite garen. An der dicksten Stelle müssen innen 74 °C erreicht sein. Größere Filets brauchen ein paar Minuten länger.
     temp: 200
     timer: 8
+tips:
+  storage:
+    en: Keeps up to 4 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 4 Tage im Kühlschrank.
+  reheat:
+    en: Warm it in a pan on low heat with a splash of water, so it stays juicy.
+    de: In der Pfanne bei niedriger Hitze mit einem Schuss Wasser aufwärmen, dann bleibt es saftig.
+  freeze:
+    en: Let it cool, then freeze it in one layer for up to 3 months.
+    de: Abkühlen lassen und in einer Lage bis zu 3 Monate einfrieren.
+  swap:
+    en: Use your favorite spice mix instead of the single spices.
+    de: Statt der einzelnen Gewürze geht deine liebste Gewürzmischung.

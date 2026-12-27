@@ -1,0 +1,36 @@
+---
+import { getImage } from 'astro:assets';
+import { formatAmount } from '../amount';
+import { ui, type Lang } from '../i18n';
+import { recipeNutrition, type Recipe } from '../recipes';
+import { asScript, recipeSchema } from '../schema';
+
+interface Props {
+  recipe: Recipe;
+  lang: Lang;
+}
+const { recipe, lang } = Astro.props;
+const { data } = recipe;
+const t = ui[lang];
+
+const { src: photo } = await getImage({ src: data.image, format: 'jpg', width: 800, height: 800 });
+const schema = recipeSchema({
+  lang,
+  title: data.title[lang],
+  summary: data.summary[lang],
+  image: new URL(photo, Astro.site).href,
+  source: data.source.url,
+  diet: data.diet,
+  course: t[data.course],
+  method: t[data.method],
+  servings: data.servings,
+  time: data.time,
+  nutrition: recipeNutrition(recipe).perPerson,
+  ingredients: data.ingredients.map(({ amount, unit, name }) =>
+    amount && unit ? `${formatAmount(amount, unit, lang)} ${name[lang]}` : name[lang],
+  ),
+  steps: data.steps.map((step) => ({ title: step.title[lang], text: step.text[lang] })),
+});
+---
+
+<script is:inline type="application/ld+json" set:html={asScript(schema)} />

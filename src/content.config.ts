@@ -2,7 +2,7 @@ import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { units } from './amount';
-import { methods } from './i18n';
+import { courses, diets, measures, methods, tipKinds } from './i18n';
 import { fitsCalories } from './nutrition';
 import { colors } from './palette';
 
@@ -58,13 +58,13 @@ const recipes = defineCollection({
         image: image(),
         imagePrompt: z.string(),
         color: z.enum(colors),
-        diet: z.enum(['meat', 'fish', 'vegetarian', 'vegan']),
+        diet: z.enum(diets),
         servings: z.number().int().positive(),
         time: z.strictObject({ prep: minutes, rest: minutes.optional(), cook: minutes.optional() }),
         method: z.enum(methods),
         temp: celsius.optional(),
         /** What the dish is in a meal. Mains and sides are suggested together for the two drawers. */
-        course: z.enum(['main', 'side', 'snack']),
+        course: z.enum(courses),
         /** Settings for the Ninja Double Stack XL. */
         ninja: z
           .strictObject({
@@ -84,11 +84,14 @@ const recipes = defineCollection({
               item: reference('ingredients'),
               amount: z.number().positive().optional(),
               unit: z.enum(units).optional(),
+              /** For ingredients that the source gives no amount for. */
+              measure: z.enum(measures).optional(),
               /** Edible weight of one unit when it differs from the ingredient file, for example a large onion or meat with bones. */
               grams: z.number().positive().optional(),
               name: text,
             })
-            .refine((item) => (item.amount === undefined) === (item.unit === undefined), 'amount and unit belong together'),
+            .refine((item) => (item.amount === undefined) === (item.unit === undefined), 'amount and unit belong together')
+            .refine((item) => (item.amount === undefined) !== (item.measure === undefined), 'needs either "amount" or "measure"'),
         ),
         steps: z
           .array(
@@ -101,6 +104,8 @@ const recipes = defineCollection({
             }),
           )
           .min(1),
+        /** Only what the source says. */
+        tips: z.partialRecord(z.enum(tipKinds), text).optional(),
       })
       .superRefine((recipe, context) => {
         const known = recipe.ingredients.map((item) => item.id);

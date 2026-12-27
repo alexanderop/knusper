@@ -15,15 +15,15 @@ course: main
 ninja: { minutes: [20, 20], plate: lower, peoplePerDrawer: 1, basis: source }
 ingredients:
   - { id: fish, item: sea-bream, amount: 1, unit: piece, name: { en: "whole sea bream or sea bass, gutted and scaled (about 400 g)", de: "ganze Dorade oder Wolfsbarsch, ausgenommen und geschuppt (etwa 400 g)" } }
-  - { id: lemon, item: lemon, name: { en: "lemon slices for the fish", de: "Zitronenscheiben für den Fisch" } }
+  - { id: lemon, item: lemon, measure: few, name: { en: "lemon slices for the fish", de: "Zitronenscheiben für den Fisch" } }
   - { id: parsley, item: parsley, amount: 0.25, unit: bunch, name: { en: "parsley for the fish", de: "Petersilie für den Fisch" } }
   - { id: garlic, item: garlic, amount: 1, unit: clove, name: { en: "garlic for the fish, crushed", de: "Knoblauch für den Fisch, zerdrückt" } }
   - { id: potato, item: potato, amount: 1, unit: piece, grams: 130, name: { en: "medium potato", de: "mittelgroße Kartoffel" } }
   - { id: onion, item: onion, amount: 1, unit: piece, grams: 70, name: { en: "small red onion, in wedges", de: "kleine rote Zwiebel, in Spalten" } }
-  - { id: tomatoes, item: cherry-tomato, name: { en: "a handful of cherry tomatoes", de: "eine Handvoll Kirschtomaten" } }
-  - { id: olives, item: olives, name: { en: "a few black olives", de: "ein paar schwarze Oliven" } }
-  - { id: oil, item: olive-oil, name: { en: "olive oil for drizzling", de: "Olivenöl zum Beträufeln" } }
-  - { id: salt, item: salt, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
+  - { id: tomatoes, item: cherry-tomato, measure: handful, name: { en: cherry tomatoes, de: Kirschtomaten } }
+  - { id: olives, item: olives, measure: few, name: { en: black olives, de: schwarze Oliven } }
+  - { id: oil, item: olive-oil, measure: little, name: { en: "olive oil for drizzling", de: "Olivenöl zum Beträufeln" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
   - { id: sauce-parsley, item: parsley, amount: 0.5, unit: bunch, name: { en: "parsley for the sauce", de: "Petersilie für die Sauce" } }
   - { id: sauce-garlic, item: garlic, amount: 1, unit: clove, name: { en: "garlic for the sauce", de: "Knoblauch für die Sauce" } }
   - { id: sauce-oil, item: olive-oil, amount: 2, unit: tbsp, name: { en: "olive oil for the sauce", de: "Olivenöl für die Sauce" } }

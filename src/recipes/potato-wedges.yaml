@@ -52,3 +52,13 @@ steps:
       de: Noch einmal wenden und goldbraun garen. Eine volle Schublade braucht bis zu 5 Minuten länger. Leicht salzen und heiß essen.
     temp: 200
     timer: 10
+tips:
+  storage:
+    en: Keeps up to 3 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 3 Tage im Kühlschrank.
+  reheat:
+    en: Air fry at 190 °C for a few minutes until crisp.
+    de: Im Airfryer bei 190 °C ein paar Minuten knusprig aufwärmen.
+  freeze:
+    en: Freeze the wedges side by side first, then pack them. They keep up to 3 months. Reheat from frozen.
+    de: Ecken erst nebeneinander anfrieren, dann verpacken. Hält bis zu 3 Monate. Gefroren aufwärmen.

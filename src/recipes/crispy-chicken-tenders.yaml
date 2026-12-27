@@ -22,7 +22,7 @@ ingredients:
   - { id: garlic, item: garlic-powder, amount: 1, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
   - { id: onion, item: onion-powder, amount: 0.5, unit: tsp, name: { en: onion powder, de: Zwiebelpulver } }
   - { id: paprika, item: paprika, amount: 0.5, unit: tsp, name: { en: paprika powder, de: Paprikapulver } }
-  - { id: oil, item: olive-oil, name: { en: olive oil spray, de: Olivenöl-Spray } }
+  - { id: oil, item: olive-oil, measure: little, name: { en: olive oil spray, de: Olivenöl-Spray } }
 steps:
   - title: { en: Season the chicken, de: Hähnchen würzen }
     text:
@@ -51,3 +51,16 @@ steps:
       de: Streifen wenden. Sie sind fertig, wenn sie goldbraun sind und innen 74 °C erreichen. Dicke Streifen brauchen bis zu 4 Minuten länger.
     temp: 200
     timer: 4
+tips:
+  storage:
+    en: Keeps 3 to 4 days in the fridge. Put baking paper between the layers.
+    de: Hält 3 bis 4 Tage im Kühlschrank. Backpapier zwischen die Lagen legen.
+  reheat:
+    en: Air fry at 175 °C in one layer.
+    de: Im Airfryer bei 175 °C in einer Lage aufwärmen.
+  freeze:
+    en: Freeze the strips side by side first, then pack them. They keep up to 3 months.
+    de: Streifen erst nebeneinander anfrieren, dann verpacken. Hält bis zu 3 Monate.
+  swap:
+    en: Other breadcrumbs or crushed crackers work instead of panko.
+    de: Statt Panko gehen andere Semmelbrösel oder zerdrückte Cracker.

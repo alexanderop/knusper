@@ -1,11 +1,11 @@
 ---
-import { formatMinutes } from '../../../../amount';
 import Calories from '../../../../components/Calories.astro';
 import Ingredients from '../../../../components/Ingredients.astro';
 import { ui, type Lang } from '../../../../i18n';
-import Ninja from '../../../../components/Ninja.astro';
 import Pairings from '../../../../components/Pairings.astro';
 import RecipeHead from '../../../../components/RecipeHead.astro';
+import Steps from '../../../../components/Steps.astro';
+import Tips from '../../../../components/Tips.astro';
 import Page from '../../../../layouts/Page.astro';
 import { isFryerRecipe, recipePaths, type Recipe } from '../../../../recipes';
 import { url } from '../../../../url';
@@ -36,25 +36,11 @@ const path = `recipes/${recipe.id}/`;
     <div class="recipe-body">
       <Ingredients recipe={recipe} lang={lang} />
 
-      <section>
-        {isFryerRecipe(recipe) && <Ninja settings={recipe.data.ninja} temp={recipe.data.temp} lang={lang} />}
-        <h2>{t.steps}</h2>
-        <ol class="steps">
-          {data.steps.map((step) => (
-            <li>
-              <h3>{step.title[lang]}</h3>
-              <p>{step.text[lang]}</p>
-              {(step.temp || step.timer) && (
-                <p class="step-setting">
-                  {[step.temp && `${step.temp} °C`, step.timer && formatMinutes(step.timer)].filter(Boolean).join(' · ')}
-                </p>
-              )}
-            </li>
-          ))}
-        </ol>
-      </section>
+      <Steps recipe={recipe} lang={lang} />
 
       {isFryerRecipe(recipe) && <Pairings recipe={recipe} lang={lang} />}
+
+      {data.tips && <Tips tips={data.tips} lang={lang} />}
 
       <Calories recipe={recipe} lang={lang} />
     </div>
@@ -69,6 +55,9 @@ const path = `recipes/${recipe.id}/`;
 
 <script>
   import { setupServings } from '../../../../scripts/servings';
+  import { setupShopping } from '../../../../scripts/shopping';
   import { find } from '../../../../scripts/dom';
-  setupServings(find(document, '.recipe'));
+  const recipe = find(document, '.recipe');
+  setupServings(recipe);
+  setupShopping(recipe);
 </script>

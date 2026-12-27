@@ -1,0 +1,42 @@
+---
+import { formatMinutes } from '../amount';
+import { ui, type Lang } from '../i18n';
+import { ingredientsOf, isFryerRecipe, type Recipe } from '../recipes';
+import Amount from './Amount.astro';
+import Ninja from './Ninja.astro';
+
+interface Props {
+  recipe: Recipe;
+  lang: Lang;
+}
+const { recipe, lang } = Astro.props;
+const { data } = recipe;
+const t = ui[lang];
+---
+
+<section>
+  {isFryerRecipe(recipe) && <Ninja settings={recipe.data.ninja} temp={recipe.data.temp} lang={lang} />}
+  <h2>{t.steps}</h2>
+  <ol class="steps">
+    {data.steps.map((step) => (
+      <li>
+        <h3>{step.title[lang]}</h3>
+        <p>{step.text[lang]}</p>
+        {step.uses.length > 0 && (
+          <ul class="step-uses">
+            {ingredientsOf(recipe, step).map((item) => (
+              <li>
+                <Amount item={item} servings={data.servings} lang={lang} /> {item.name[lang]}
+              </li>
+            ))}
+          </ul>
+        )}
+        {(step.temp || step.timer) && (
+          <p class="step-setting">
+            {[step.temp && `${step.temp} °C`, step.timer && formatMinutes(step.timer)].filter(Boolean).join(' · ')}
+          </p>
+        )}
+      </li>
+    ))}
+  </ol>
+</section>

@@ -22,6 +22,8 @@ A static Astro site for any kind of meal, not only air fryer recipes. Each recip
 - Write the steps in your own words, in English and German, and link the source. Never copy its text or photos.
 - Keep `servings` and all amounts as in the source. The site converts them and starts at 2 people.
 - Never write calories into a recipe. They are calculated from the ingredients, so give every ingredient with calories an amount if the source has one.
+- If the source gives no amount, set `measure` instead of `amount` and `unit`: `toTaste`, `little`, `few`, `handful`, or `toServe`. Leave those words out of the `name`.
+- `tips` is optional: `storage`, `reheat`, `freeze`, and `swap`. Take them only from the source. Leave out what it does not say.
 - Raw, cooked, dried, and canned foods are different ingredients, because their calories differ.
 - For meat with bones, set `grams` on the recipe ingredient to the edible share of a gram, such as `grams: 0.55` for wings.
 - In step texts, avoid totals that change with the number of people.
@@ -55,6 +57,10 @@ All air fryer recipes are written for this model. Its official quick start guide
 - `src/ninja.ts`: drawer and SYNC rules
 - `src/nutrition.ts`: calorie calculation
 - `src/i18n.ts`: interface texts in both languages
+- `src/arrange.ts`: orders the tiles of the start page, so that equal colors never touch
+- `src/scripts/filter.ts`: search and filters of the start page, kept in the address (`?q=`, `diet=`, `show=`)
+- `scripts/make-icons.ts`: draws the icons (`pnpm icon:image filters` or `details`). A new filter or kind of tip needs an icon.
+- `src/schema.ts`: recipe data for search engines and recipe apps (JSON-LD)
 - `src/scripts/cook.ts`: cooking mode (steps, timers, alarm, screen stays on)
 - `src/url.ts`: every internal link must use `url()`, because the site lives under `/knusper/`
 - `src/check-links.ts`: fails the build on broken links
@@ -63,7 +69,7 @@ All air fryer recipes are written for this model. Its official quick start guide
 
 ## Interactive controls: UI SDK
 
-Controls with keyboard, focus, or screen reader behavior use the web components from `@ui-sdk/web` (still in beta). Current uses: number input (people), segmented control (filter), stepper (cooking), toast (link copied).
+Controls with keyboard, focus, or screen reader behavior use the web components from `@ui-sdk/web` (still in beta). Current uses: number input (people), input (search), segmented control (diet), toggle group (time and course), button (share, copy, reset, surprise), collapsible (calories per ingredient), stepper (cooking), toast (link or ingredients copied).
 
 - Before you add or change one, read `node_modules/@ui-sdk/web/docs/llms.txt` and the page of that component in `docs/components/`.
 - The components have no styles. Style them by their `ui-*` tags and `data-*` state attributes in `src/styles/global.css`.

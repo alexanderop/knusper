@@ -1,6 +1,5 @@
 ---
 import { Image } from 'astro:assets';
-import { DEFAULT_PEOPLE } from '../amount';
 import { ui, type Lang } from '../i18n';
 import { holdMinutes } from '../ninja';
 import { palette } from '../palette';
@@ -19,8 +18,7 @@ const zoneText = (zone: FryerRecipe, other: FryerRecipe) => {
   const hold = holdMinutes(settingsOf(zone), settingsOf(other));
   return `${zone.data.temp} °C · ${zone.data.ninja.minutes[0]} min${hold > 0 ? ` · HOLD ${hold} min` : ''}`;
 };
-const kcalFor = (partner: FryerRecipe) =>
-  Math.round((recipeNutrition(recipe).perPerson.kcal + recipeNutrition(partner).perPerson.kcal) * DEFAULT_PEOPLE);
+const kcalFor = (partner: FryerRecipe) => Math.round(recipeNutrition(recipe).perPerson.kcal + recipeNutrition(partner).perPerson.kcal);
 const partners = pairingsFor(recipe);
 ---
 
@@ -42,7 +40,7 @@ const partners = pairingsFor(recipe);
                 <b>Zone 2</b> {zoneText(partner, recipe)}
               </p>
               <p>
-                {kcalFor(partner)} kcal {t.forTwo}
+                {kcalFor(partner)} kcal {t.perPerson}
               </p>
             </div>
           </a>

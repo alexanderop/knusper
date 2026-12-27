@@ -21,7 +21,7 @@ ingredients:
   - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
   - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: salt, de: Salz } }
   - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
-  - { id: lemon, item: lemon, name: { en: lemon wedges, de: Zitronenspalten } }
+  - { id: lemon, item: lemon, measure: toServe, name: { en: lemon wedges, de: Zitronenspalten } }
 steps:
   - title: { en: Cut into florets, de: In Röschen teilen }
     text:
@@ -50,3 +50,16 @@ steps:
       en: Squeeze lemon over the florets and eat them right away.
       de: Zitrone über die Röschen pressen und sofort essen.
     uses: [lemon]
+tips:
+  storage:
+    en: Keeps 3 to 4 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt 3 bis 4 Tage im Kühlschrank.
+  reheat:
+    en: Warm it in the air fryer or oven. The microwave makes it soft.
+    de: Im Airfryer oder Ofen aufwärmen. In der Mikrowelle wird er weich.
+  freeze:
+    en: Better not. It tastes best fresh.
+    de: Lieber nicht. Frisch schmeckt er am besten.
+  swap:
+    en: Frozen cauliflower works without thawing, but takes a bit longer.
+    de: Tiefgekühlter Blumenkohl geht ohne Auftauen, braucht aber etwas länger.

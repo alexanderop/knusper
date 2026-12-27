@@ -4,6 +4,7 @@ import { ui, type Lang } from '../i18n';
 import { recipeNutrition, type Recipe } from '../recipes';
 import Ingredient from './Ingredient.astro';
 import PeopleInput from './PeopleInput.astro';
+import Toasts from './Toasts.astro';
 
 interface Props {
   recipe: Recipe;
@@ -12,7 +13,7 @@ interface Props {
 const { recipe, lang } = Astro.props;
 const { data } = recipe;
 const t = ui[lang];
-const { perPerson, perIngredient } = recipeNutrition(recipe);
+const { perPerson } = recipeNutrition(recipe);
 ---
 
 <section>
@@ -21,18 +22,27 @@ const { perPerson, perIngredient } = recipeNutrition(recipe);
     <PeopleInput lang={lang} />
   </div>
   <p class="calories" aria-live="polite">
-    <span class="calories-total">
-      <b data-per-person={perPerson.kcal}>{Math.round(perPerson.kcal * DEFAULT_PEOPLE)}</b> {t.caloriesTotal}
-    </span>
-    <span>
+    <strong>
       {Math.round(perPerson.kcal)} kcal {t.perPerson}
+    </strong>
+    <span>
+      <span data-per-person={perPerson.kcal}>{Math.round(perPerson.kcal * DEFAULT_PEOPLE)}</span> {t.caloriesTotal}
     </span>
   </p>
   <ul class="ingredients">
     {data.ingredients.map((item) => (
       <li>
-        <Ingredient item={item} servings={data.servings} lang={lang} kcal={perIngredient.get(item.id)} />
+        <Ingredient item={item} servings={data.servings} lang={lang} />
       </li>
     ))}
   </ul>
+  <ui-button data-copy-ingredients>
+    <button type="button" class="pill">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 8h11v13H9zM15 8V3H4v13h5"></path>
+      </svg>
+      <span>{t.copyIngredients}</span>
+    </button>
+  </ui-button>
+  <Toasts />
 </section>

@@ -4,7 +4,9 @@ import { formatMinutes } from '../amount';
 import { ui, type Lang } from '../i18n';
 import { totalMinutes, type Recipe } from '../recipes';
 import { url } from '../url';
+import Icon from './Icon.astro';
 import LangSwitch from './LangSwitch.astro';
+import RecipeSchema from './RecipeSchema.astro';
 import ShareButton from './ShareButton.astro';
 
 interface Props {
@@ -15,9 +17,16 @@ interface Props {
 const { recipe, lang, path } = Astro.props;
 const { data } = recipe;
 const t = ui[lang];
+const { prep, rest, cook } = data.time;
+const times = [
+  { name: 'prep', minutes: prep },
+  { name: 'rest', minutes: rest },
+  { name: 'cook', minutes: cook },
+] as const;
 const heat = data.temp ? `${data.temp} °C` : data.time.cook && formatMinutes(data.time.cook);
 ---
 
+<RecipeSchema recipe={recipe} lang={lang} />
 <header class="recipe-head">
   <div class="bar">
     <a class="back" href={url(`${lang}/`)}>
@@ -29,18 +38,32 @@ const heat = data.temp ? `${data.temp} °C` : data.time.cook && formatMinutes(da
     <h1>{data.title[lang]}</h1>
     <p>{data.summary[lang]}</p>
     <div class="recipe-actions">
-      <dl class="display">
-        {heat && (
+      <div class="display">
+        <dl>
+          {heat && (
+            <div>
+              <dt>{t[data.method]}</dt>
+              <dd>{heat}</dd>
+            </div>
+          )}
           <div>
-            <dt>{t[data.method]}</dt>
-            <dd>{heat}</dd>
+            <dt>{t.total}</dt>
+            <dd>{formatMinutes(totalMinutes(recipe))}</dd>
           </div>
-        )}
-        <div>
-          <dt>{t.total}</dt>
-          <dd>{formatMinutes(totalMinutes(recipe))}</dd>
-        </div>
-      </dl>
+        </dl>
+        <ul class="times">
+          {times.map(
+            ({ name, minutes }) =>
+              minutes !== undefined && (
+                <li>
+                  <Icon name={name} />
+                  <b>{formatMinutes(minutes)}</b>
+                  <span>{t[name]}</span>
+                </li>
+              ),
+          )}
+        </ul>
+      </div>
       <ShareButton title={data.title[lang]} lang={lang} />
     </div>
   </div>
@@ -55,3 +78,9 @@ const heat = data.temp ? `${data.temp} °C` : data.time.cook && formatMinutes(da
     fetchpriority="high"
   />
 </header>
+
+<script>
+  import { setupBack } from '../scripts/back';
+  const link = document.querySelector<HTMLAnchorElement>('.recipe-head .back');
+  if (link) setupBack(link);
+</script>

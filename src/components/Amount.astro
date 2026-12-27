@@ -1,0 +1,19 @@
+---
+import { DEFAULT_PEOPLE, formatAmount } from '../amount';
+import type { Lang } from '../i18n';
+import type { Recipe } from '../recipes';
+
+interface Props {
+  item: Recipe['data']['ingredients'][number];
+  /** Servings the recipe's amounts are written for. */
+  servings: number;
+  lang: Lang;
+}
+const { item, servings, lang } = Astro.props;
+---
+
+{item.amount && item.unit && (
+  <strong data-amount={item.amount / servings} data-unit={item.unit}>
+    {formatAmount((item.amount / servings) * DEFAULT_PEOPLE, item.unit, lang)}
+  </strong>
+)}

@@ -15,6 +15,10 @@ export function ingredientArt(name: string): ImageMetadata {
 
 export const totalMinutes = ({ data: { time } }: Recipe) => time.prep + (time.rest ?? 0) + (time.cook ?? 0);
 
+/** The ingredients that a step needs. */
+export const ingredientsOf = ({ data }: Recipe, step: Recipe['data']['steps'][number]) =>
+  data.ingredients.filter((item) => step.uses.includes(item.id));
+
 const foods = new Map((await getCollection('ingredients')).map((food) => [food.id, food.data]));
 
 export const recipeNutrition = ({ data }: Recipe) => sumNutrition(data.ingredients, data.servings, foods);
@@ -29,14 +33,18 @@ const allRecipes = await getCollection('recipes');
 
 const MAX_PAIRINGS = 4;
 
+/** SYNC runs each zone at one temperature, so a recipe that changes it midway has to cook alone. */
+const keepsTemperature = ({ data }: FryerRecipe) => data.steps.every(({ temp }) => temp === undefined || temp === data.temp);
+
 /** Mains go with sides and the other way round, closest cooking times first. Snacks stay alone. */
-export function pairingsFor({ data }: FryerRecipe): FryerRecipe[] {
-  if (data.course === 'snack') return [];
+export function pairingsFor(recipe: FryerRecipe): FryerRecipe[] {
+  const { data } = recipe;
+  if (data.course === 'snack' || !keepsTemperature(recipe)) return [];
   const wanted = data.course === 'main' ? 'side' : 'main';
   const difference = (partner: FryerRecipe) => Math.abs(partner.data.ninja.minutes[0] - data.ninja.minutes[0]);
   return allRecipes
     .filter(isFryerRecipe)
-    .filter((partner) => partner.data.course === wanted)
+    .filter((partner) => partner.data.course === wanted && keepsTemperature(partner))
     .toSorted((a, b) => difference(a) - difference(b))
     .slice(0, MAX_PAIRINGS);
 }

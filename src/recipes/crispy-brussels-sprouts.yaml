@@ -56,3 +56,13 @@ steps:
       en: Toss with the balsamic glaze and maple syrup in a bowl. Eat hot.
       de: In einer Schüssel mit Balsamico-Creme und Ahornsirup mischen. Heiß essen.
     uses: [balsamic, maple]
+tips:
+  storage:
+    en: Keeps up to 4 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 4 Tage im Kühlschrank.
+  reheat:
+    en: Warm it in the air fryer at 175 °C.
+    de: Im Airfryer bei 175 °C aufwärmen.
+  freeze:
+    en: Better not. The sprouts turn soft when they thaw.
+    de: Lieber nicht. Der Rosenkohl wird beim Auftauen weich.

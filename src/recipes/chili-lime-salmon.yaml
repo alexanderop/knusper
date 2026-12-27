@@ -20,9 +20,9 @@ ingredients:
   - { id: oregano, item: oregano, amount: 0.5, unit: tsp, name: { en: dried oregano, de: getrockneter Oregano } }
   - { id: paprika, item: paprika, amount: 0.25, unit: tsp, name: { en: smoked paprika, de: geräuchertes Paprikapulver } }
   - { id: salt, item: salt, amount: 0.25, unit: tsp, name: { en: coarse salt, de: grobes Salz } }
-  - { id: oil, item: olive-oil, name: { en: olive oil spray, de: Olivenöl-Spray } }
-  - { id: lime, item: lime, name: { en: lime wedges, de: Limettenspalten } }
-  - { id: cilantro, item: cilantro, name: { en: "fresh cilantro, chopped", de: "frischer Koriander, gehackt" } }
+  - { id: oil, item: olive-oil, measure: little, name: { en: olive oil spray, de: Olivenöl-Spray } }
+  - { id: lime, item: lime, measure: toServe, name: { en: lime wedges, de: Limettenspalten } }
+  - { id: cilantro, item: cilantro, measure: toServe, name: { en: "fresh cilantro, chopped", de: "frischer Koriander, gehackt" } }
 steps:
   - title: { en: Season the salmon, de: Lachs würzen }
     text:

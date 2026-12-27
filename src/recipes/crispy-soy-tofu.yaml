@@ -23,7 +23,7 @@ ingredients:
   - { id: ginger, item: ginger-ground, amount: 0.5, unit: tsp, name: { en: ground ginger, de: gemahlener Ingwer } }
   - { id: sriracha, item: sriracha, amount: 0.5, unit: tsp, name: { en: sriracha, de: Sriracha } }
   - { id: starch, item: corn-starch, amount: 1, unit: tbsp, name: { en: corn starch, de: Speisestärke } }
-  - { id: spray, item: olive-oil, name: { en: oil spray for the basket, de: Öl-Spray für den Korb } }
+  - { id: spray, item: olive-oil, measure: little, name: { en: oil spray for the basket, de: Öl-Spray für den Korb } }
 steps:
   - title: { en: Cut and dry the tofu, de: Tofu schneiden und trocknen }
     text:
@@ -53,3 +53,13 @@ steps:
       de: Schublade schütteln. Weitere 3 bis 6 Minuten garen und jede Minute nachsehen, denn die Glasur verbrennt schnell.
     temp: 200
     timer: 3
+tips:
+  storage:
+    en: Keeps up to 4 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 4 Tage im Kühlschrank.
+  reheat:
+    en: Air fry at 190 °C for a few minutes. Check often, because it burns fast.
+    de: Im Airfryer bei 190 °C ein paar Minuten aufwärmen. Oft nachsehen, denn er verbrennt schnell.
+  freeze:
+    en: Freeze for up to 3 months. The texture can change a little.
+    de: Bis zu 3 Monate einfrieren. Die Konsistenz kann sich etwas ändern.

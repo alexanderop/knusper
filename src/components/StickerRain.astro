@@ -1,0 +1,27 @@
+---
+import { Image } from 'astro:assets';
+import { ingredientArt, type Recipe } from '../recipes';
+
+interface Props {
+  recipe: Recipe;
+}
+const PIECES = 18;
+const names = [...new Set(Astro.props.recipe.data.ingredients.map(({ item }) => item.id))];
+/** Looks random, but is the same in every build. */
+const pieces = Array.from({ length: PIECES }, (_, index) => ({
+  art: ingredientArt(names[index % names.length] ?? ''),
+  style: [
+    `left: ${((index * 5) % PIECES) * (94 / PIECES)}%`,
+    `width: ${3.5 + ((index * 13) % 5) * 0.4}rem`,
+    `--delay: ${((index * 29) % 18) / 10}s`,
+    `--time: ${2.6 + ((index * 17) % 10) / 8}s`,
+    `--turn: ${((index * 71) % 5) * 90 - 180}deg`,
+  ].join('; '),
+}));
+---
+
+<div class="rain" aria-hidden="true">
+  {pieces.map(({ art, style }) => (
+    <Image src={art} alt="" width={144} height={144} style={style} />
+  ))}
+</div>

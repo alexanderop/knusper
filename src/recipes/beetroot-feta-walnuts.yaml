@@ -16,7 +16,7 @@ ninja: { minutes: [25, 30], plate: lower, peoplePerDrawer: 3, basis: source }
 ingredients:
   - { id: beetroot, item: beetroot, amount: 600, unit: g, name: { en: raw beetroot, de: rohe Rote Bete } }
   - { id: oil, item: olive-oil, amount: 2, unit: tsp, name: { en: olive oil, de: Olivenöl } }
-  - { id: salt, item: salt, name: { en: salt and pepper, de: Salz und Pfeffer } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: salt and pepper, de: Salz und Pfeffer } }
   - { id: feta, item: feta, amount: 100, unit: g, name: { en: feta, de: Feta } }
   - { id: walnuts, item: walnuts, amount: 30, unit: g, name: { en: walnuts, de: Walnüsse } }
 steps:
@@ -49,3 +49,13 @@ steps:
     uses: [feta, walnuts]
     temp: 200
     timer: 5
+tips:
+  storage:
+    en: Keeps 2 to 3 days in the fridge, covered. Also good cold, as a salad.
+    de: Hält abgedeckt 2 bis 3 Tage im Kühlschrank. Schmeckt auch kalt als Salat.
+  freeze:
+    en: Freeze the beetroot without the feta, for up to 3 months.
+    de: Rote Bete ohne Feta einfrieren, bis zu 3 Monate.
+  swap:
+    en: Pine nuts or pumpkin seeds work instead of walnuts.
+    de: Statt Walnüssen passen Pinienkerne oder Kürbiskerne.

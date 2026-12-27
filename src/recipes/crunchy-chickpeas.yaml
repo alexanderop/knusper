@@ -18,7 +18,7 @@ ingredients:
   - { id: oil, item: olive-oil, amount: 1, unit: tsp, name: { en: olive oil, de: Olivenöl } }
   - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: garlic powder, de: Knoblauchpulver } }
   - { id: cumin, item: cumin, amount: 0.5, unit: tsp, name: { en: ground cumin, de: gemahlener Kreuzkümmel } }
-  - { id: salt, item: salt, name: { en: salt and pepper, de: Salz und Pfeffer } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: salt and pepper, de: Salz und Pfeffer } }
 steps:
   - title: { en: Rinse and dry, de: Abspülen und trocknen }
     text:
@@ -40,3 +40,10 @@ steps:
     text:
       en: Let them cool slightly, then eat them warm or cold.
       de: Kurz abkühlen lassen und warm oder kalt essen.
+tips:
+  storage:
+    en: Keeps up to 1 week at room temperature, in an airtight container. They are crunchiest on the first day.
+    de: Hält luftdicht verpackt bis zu 1 Woche bei Raumtemperatur. Am ersten Tag sind sie am knusprigsten.
+  swap:
+    en: Avocado oil works instead of olive oil.
+    de: Statt Olivenöl geht auch Avocadoöl.

@@ -1,10 +1,11 @@
 ---
 import { Image } from 'astro:assets';
 import Ingredient from '../../../../components/Ingredient.astro';
+import StickerRain from '../../../../components/StickerRain.astro';
 import LangSwitch from '../../../../components/LangSwitch.astro';
 import { ui, type Lang } from '../../../../i18n';
 import Page from '../../../../layouts/Page.astro';
-import { recipePaths, type Recipe } from '../../../../recipes';
+import { ingredientsOf, recipePaths, type Recipe } from '../../../../recipes';
 import { url } from '../../../../url';
 
 export const getStaticPaths = recipePaths;
@@ -18,7 +19,6 @@ const { data } = recipe;
 const t = ui[lang];
 const recipePath = `recipes/${recipe.id}/`;
 const titles = [t.getReady, ...data.steps.map((step) => step.title[lang]), t.enjoy];
-const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filter((item) => step.uses.includes(item.id));
 ---
 
 <Page
@@ -30,6 +30,7 @@ const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filte
   picture={data.image}
 >
   <ui-stepper class="cook" data-slug={recipe.id} aria-label={t.steps} linear="false" loop="false" default-value="0">
+    <StickerRain recipe={recipe} />
     <header class="cook-head">
       <div class="bar">
         <a class="back" href={url(`${lang}/${recipePath}`)} aria-label={t.close}>
@@ -76,7 +77,7 @@ const usedBy = (step: Recipe['data']['steps'][number]) => data.ingredients.filte
           <p class="cook-text">{step.text[lang]}</p>
           {step.uses.length > 0 && (
             <ul class="cook-ingredients">
-              {usedBy(step).map((item) => (
+              {ingredientsOf(recipe, step).map((item) => (
                 <li>
                   <Ingredient item={item} servings={data.servings} lang={lang} />
                 </li>

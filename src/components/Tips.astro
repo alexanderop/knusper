@@ -1,0 +1,30 @@
+---
+import { tipKinds, ui, type Lang } from '../i18n';
+import type { Recipe } from '../recipes';
+import Icon from './Icon.astro';
+
+interface Props {
+  tips: NonNullable<Recipe['data']['tips']>;
+  lang: Lang;
+}
+const { tips, lang } = Astro.props;
+const t = ui[lang];
+---
+
+<section class="tips">
+  <h2>{t.tips}</h2>
+  <dl>
+    {tipKinds.map((kind) => {
+      const tip = tips[kind];
+      return (
+        tip && (
+          <div>
+            <Icon name={kind} />
+            <dt>{t[kind]}</dt>
+            <dd>{tip[lang]}</dd>
+          </div>
+        )
+      );
+    })}
+  </dl>
+</section>

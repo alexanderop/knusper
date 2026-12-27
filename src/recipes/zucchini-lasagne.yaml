@@ -15,7 +15,7 @@ course: main
 ninja: { minutes: [20, 20], plate: lower, peoplePerDrawer: 2, basis: source }
 ingredients:
   - { id: zucchini, item: zucchini, amount: 400, unit: g, name: { en: "zucchini", de: "Zucchini" } }
-  - { id: salt, item: salt, name: { en: "salt", de: "Salz" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt", de: "Salz" } }
   - { id: ham, item: ham, amount: 100, unit: g, name: { en: "cooked ham, thin slices", de: "Kochschinken in dünnen Scheiben" } }
   - { id: mozzarella, item: mozzarella, amount: 200, unit: g, name: { en: "firm mozzarella, grated", de: "fester Mozzarella, gerieben" } }
   - { id: parmesan, item: parmesan, amount: 30, unit: g, name: { en: "parmesan, grated", de: "Parmesan, gerieben" } }
@@ -46,3 +46,7 @@ steps:
     text:
       en: Wait a few minutes before you cut it, then it holds together.
       de: Vor dem Schneiden ein paar Minuten warten, dann hält sie zusammen.
+tips:
+  swap:
+    en: Any cheese you like works here.
+    de: Hier passt jeder Käse, den du magst.

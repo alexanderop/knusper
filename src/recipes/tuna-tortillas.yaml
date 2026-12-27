@@ -16,13 +16,13 @@ ninja: { minutes: [8, 8], plate: lower, peoplePerDrawer: 1, basis: source }
 ingredients:
   - { id: tuna, item: tuna, amount: 150, unit: g, name: { en: "canned tuna, drained", de: "Thunfisch aus der Dose, abgetropft" } }
   - { id: eggs, item: egg, amount: 2, unit: piece, name: { en: "eggs", de: "Eier" } }
-  - { id: salt, item: salt, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
   - { id: spring-onions, item: spring-onion, amount: 2, unit: piece, name: { en: "small spring onions, chopped", de: "kleine Frühlingszwiebeln, gehackt" } }
   - { id: tomatoes, item: cherry-tomato, amount: 6, unit: piece, name: { en: "cherry tomatoes, chopped", de: "Kirschtomaten, klein geschnitten" } }
-  - { id: olives, item: olives, name: { en: "a few black olives and capers, chopped", de: "ein paar schwarze Oliven und Kapern, gehackt" } }
+  - { id: olives, item: olives, measure: few, name: { en: "black olives and capers, chopped", de: "schwarze Oliven und Kapern, gehackt" } }
   - { id: mozzarella, item: mozzarella, amount: 100, unit: g, name: { en: "mozzarella, grated", de: "Mozzarella, gerieben" } }
   - { id: tortillas, item: tortilla, amount: 4, unit: piece, name: { en: "wheat tortillas", de: "Weizentortillas" } }
-  - { id: sesame, item: sesame, name: { en: "sesame seeds for the top", de: "Sesam zum Bestreuen" } }
+  - { id: sesame, item: sesame, measure: little, name: { en: "sesame seeds for the top", de: "Sesam zum Bestreuen" } }
 steps:
   - title: { en: Mix the filling, de: Füllung mischen }
     text:

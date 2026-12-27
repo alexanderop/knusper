@@ -9,22 +9,17 @@ const { title, lang } = Astro.props;
 const t = ui[lang];
 ---
 
-<button type="button" class="share" data-share={title} data-copied={t.linkCopied}>
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M7 11H5v10h14V11h-2"></path>
-  </svg>
-  <span>{t.share}</span>
-</button>
-<ui-toast-region side="bottom" align="center">
-  <template>
-    <ui-toast>
-      <ui-toast-title />
-    </ui-toast>
-  </template>
-</ui-toast-region>
+<ui-button data-share={title} data-copied={t.linkCopied}>
+  <button type="button" class="pill">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M7 11H5v10h14V11h-2"></path>
+    </svg>
+    <span>{t.share}</span>
+  </button>
+</ui-button>
 
 <script>
-  import { findButton } from '../scripts/dom';
+  import { find } from '../scripts/dom';
   import { setupShare } from '../scripts/share';
-  setupShare(findButton(document, '[data-share]'));
+  setupShare(find(document, '[data-share]'));
 </script>

@@ -1,13 +1,12 @@
 ---
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
-import { DEFAULT_PEOPLE, formatMinutes } from '../../amount';
+import Finder from '../../components/Finder.astro';
 import LangSwitch from '../../components/LangSwitch.astro';
 import { langs, ui, type Lang } from '../../i18n';
+import RecipeList from '../../components/RecipeList.astro';
 import Page from '../../layouts/Page.astro';
-import { palette } from '../../palette';
 import cookingPot from '../../assets/cooking-pot.webp';
-import { recipeNutrition, totalMinutes, type Recipe } from '../../recipes';
 import { url } from '../../url';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
@@ -18,9 +17,6 @@ interface Props {
 const { lang } = Astro.props;
 const t = ui[lang];
 const recipes = await getCollection('recipes');
-const kcal = new Map(recipes.map((recipe) => [recipe.id, recipeNutrition(recipe).perPerson.kcal]));
-const kcalFor = (recipe: Recipe, people: number) => Math.round((kcal.get(recipe.id) ?? 0) * people);
-const filters = ['all', 'meat', 'fish', 'vegetarian', 'vegan'] as const;
 ---
 
 <Page lang={lang} path="" title={`Knusper – ${t.siteTitle}`} description={t.tagline}>
@@ -32,65 +28,21 @@ const filters = ['all', 'meat', 'fish', 'vegetarian', 'vegan'] as const;
       <LangSwitch lang={lang} path="" />
     </div>
     <div class="masthead-title">
-      <div>
-        <h1>Knusper</h1>
-        <p>
-          <strong>{t.siteTitle}.</strong> {t.tagline}
-        </p>
-      </div>
+      <h1>Knusper</h1>
       <Image src={cookingPot} alt="" width={240} height={240} loading="eager" />
+      <p>
+        <strong>{t.siteTitle}.</strong> {t.tagline}
+      </p>
     </div>
-    <div class="filters">
-      <ui-segmented-control aria-label={t.filter} default-value="all">
-        <ui-segmented-control-indicator />
-        {filters.map((filter) => (
-          <ui-segmented-control-item value={filter}>{t[filter]}</ui-segmented-control-item>
-        ))}
-      </ui-segmented-control>
-    </div>
+    <Finder lang={lang} total={recipes.length} />
   </header>
 
   <main>
-    <ul class="recipes">
-      {recipes.map((recipe, index) => (
-        <li data-diet={recipe.data.diet} style={`--color: ${palette[recipe.data.color]}`}>
-          <a href={url(`${lang}/recipes/${recipe.id}/`)}>
-            <h2>{recipe.data.title[lang]}</h2>
-            <p class="tile-facts">
-              <span>{formatMinutes(totalMinutes(recipe))}</span>
-              <span>
-                {kcalFor(recipe, DEFAULT_PEOPLE)} kcal ({kcalFor(recipe, 1)} {t.perPersonShort})
-              </span>
-              <span>{t[recipe.data.diet]}</span>
-              <span>{t[recipe.data.method]}</span>
-            </p>
-            <Image
-              class="dish"
-              style={`view-transition-name: dish-${recipe.id}`}
-              src={recipe.data.image}
-              alt=""
-              width={800}
-              height={800}
-              loading={index < 2 ? 'eager' : 'lazy'}
-            />
-          </a>
-        </li>
-      ))}
-    </ul>
+    <RecipeList recipes={recipes} lang={lang} />
   </main>
 </Page>
 
 <script>
-  import '@ui-sdk/web/segmented-control';
-  import { findAll } from '../../scripts/dom';
-
-  const apply = (filter: string | null) => {
-    for (const item of findAll(document, '[data-diet]')) {
-      const diet = item.dataset['diet'];
-      item.hidden = filter !== 'all' && filter !== diet && !(filter === 'vegetarian' && diet === 'vegan');
-    }
-  };
-  document.querySelector('ui-segmented-control')?.addEventListener('valuechange', ({ detail }) => {
-    apply(detail.value);
-  });
+  import { setupHome } from '../../scripts/home';
+  setupHome();
 </script>

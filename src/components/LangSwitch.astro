@@ -27,6 +27,7 @@ const { lang, path } = Astro.props;
   for (const link of document.querySelectorAll<HTMLAnchorElement>('.lang-switch a')) {
     link.addEventListener('click', () => {
       localStorage.setItem('knusper:lang', link.hreflang);
+      link.search = location.search;
       link.hash = location.hash;
     });
   }

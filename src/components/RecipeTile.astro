@@ -1,0 +1,58 @@
+---
+import { Image } from 'astro:assets';
+import { getEntries } from 'astro:content';
+import { formatMinutes } from '../amount';
+import { langs, ui, type Lang } from '../i18n';
+import { palette } from '../palette';
+import { recipeNutrition, totalMinutes, type Recipe } from '../recipes';
+import { url } from '../url';
+
+interface Props {
+  recipe: Recipe;
+  lang: Lang;
+  /** Load the picture right away, because it is visible at the start. */
+  eager: boolean;
+}
+const { recipe, lang, eager } = Astro.props;
+const { data } = recipe;
+const t = ui[lang];
+const ingredients = await getEntries(data.ingredients.map(({ item }) => item));
+/** Everything a search looks at, in both languages. */
+const words = [data.title, ...data.ingredients.map(({ name }) => name), ...ingredients.map((item) => item.data.name)]
+  .flatMap((text) => langs.map((code) => text[code]))
+  .join(' ');
+const { prep, rest, cook = 0 } = data.time;
+const time = [formatMinutes(prep + cook), rest && `${formatMinutes(rest)} ${t.rest}`].filter(Boolean).join(' + ');
+---
+
+<li
+  data-words={words}
+  data-diet={data.diet}
+  data-course={data.course}
+  data-minutes={totalMinutes(recipe)}
+  data-color={data.color}
+  style={`--color: ${palette[data.color]}; --tile: tile-${recipe.id}`}
+>
+  <a href={url(`${lang}/recipes/${recipe.id}/`)}>
+    <h2>{data.title[lang]}</h2>
+    <p class="tile-facts">
+      <span>{time}</span>
+      <span>
+        {Math.round(recipeNutrition(recipe).perPerson.kcal)} kcal {t.perPersonShort}
+      </span>
+      <span>{t[data.diet]}</span>
+      {data.method !== 'airFryer' && <span>{t[data.method]}</span>}
+    </p>
+    <Image
+      class="dish"
+      style={`view-transition-name: dish-${recipe.id}`}
+      src={data.image}
+      alt=""
+      width={800}
+      height={800}
+      widths={[300, 600, 800]}
+      sizes="(min-width: 40rem) 20rem, 50vw"
+      loading={eager ? 'eager' : 'lazy'}
+    />
+  </a>
+</li>

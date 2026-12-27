@@ -25,8 +25,8 @@ ingredients:
   - { id: chili, item: chili-flakes, amount: 0.5, unit: tsp, name: { en: chili flakes, de: Chiliflocken } }
   - { id: pepper, item: pepper, amount: 1, unit: tsp, name: { en: black pepper, de: schwarzer Pfeffer } }
   - { id: baking-powder, item: baking-powder, amount: 1, unit: tsp, name: { en: baking powder, de: Backpulver } }
-  - { id: oil, item: olive-oil, name: { en: olive oil spray, de: Olivenöl-Spray } }
-  - { id: serve, item: tahini, name: { en: "tahini sauce, lettuce, and tomato to serve", de: "Tahinisauce, Salat und Tomate zum Servieren" } }
+  - { id: oil, item: olive-oil, measure: little, name: { en: olive oil spray, de: Olivenöl-Spray } }
+  - { id: serve, item: tahini, measure: toServe, name: { en: "tahini sauce, lettuce, and tomato", de: "Tahinisauce, Salat und Tomate" } }
 steps:
   - title: { en: Soak overnight, de: Über Nacht einweichen }
     text:
@@ -64,3 +64,16 @@ steps:
       en: Serve 3 falafel per person with tahini sauce and salad.
       de: Pro Person 3 Falafel mit Tahinisauce und Salat servieren.
     uses: [serve]
+tips:
+  storage:
+    en: Keeps up to 4 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 4 Tage im Kühlschrank.
+  reheat:
+    en: Air fry for a few minutes until hot and crisp again.
+    de: Im Airfryer ein paar Minuten garen, bis sie wieder heiß und knusprig sind.
+  freeze:
+    en: Freeze them cooked or raw for up to 2 months. Frozen falafel need a few minutes longer.
+    de: Gegart oder roh bis zu 2 Monate einfrieren. Gefrorene Falafel brauchen ein paar Minuten länger.
+  swap:
+    en: Other dried beans work too, such as black or kidney beans.
+    de: Andere getrocknete Bohnen gehen auch, zum Beispiel schwarze Bohnen oder Kidneybohnen.

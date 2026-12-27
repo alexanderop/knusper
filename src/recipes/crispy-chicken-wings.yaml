@@ -45,3 +45,16 @@ steps:
       de: Schublade schütteln und garen, bis die Haut braun und knusprig ist und das Fleisch mindestens 74 °C hat. Eine volle Schublade braucht bis zu 15 Minuten länger.
     temp: 200
     timer: 5
+tips:
+  storage:
+    en: Keeps up to 4 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt bis zu 4 Tage im Kühlschrank.
+  reheat:
+    en: Air fry at 180 °C for 4 minutes.
+    de: Im Airfryer bei 180 °C 4 Minuten aufwärmen.
+  freeze:
+    en: Freeze for up to 1 month. Thaw in the fridge overnight.
+    de: Bis zu 1 Monat einfrieren. Über Nacht im Kühlschrank auftauen.
+  swap:
+    en: Avocado oil works instead of olive oil.
+    de: Statt Olivenöl geht auch Avocadoöl.

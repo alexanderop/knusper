@@ -11,7 +11,11 @@ interface Props {
 const { recipe, lang } = Astro.props;
 const { data } = recipe;
 const t = ui[lang];
-const { perPerson, uncounted } = recipeNutrition(recipe);
+const { perPerson, perIngredient, uncounted } = recipeNutrition(recipe);
+const counted = data.ingredients.flatMap((item) => {
+  const kcal = perIngredient.get(item.id) ?? 0;
+  return kcal > 0 ? [{ item, kcal }] : [];
+});
 const nutrientLabels = { kcal: t.calories, protein: t.protein, carbs: t.carbs, fat: t.fat, fiber: t.fiber };
 const nutrientUnit = (key: keyof Nutrition) => (key === 'kcal' ? 'kcal' : 'g');
 ---
@@ -40,6 +44,30 @@ const nutrientUnit = (key: keyof Nutrition) => (key === 'kcal' ? 'kcal' : 'g');
       ))}
     </tbody>
   </table>
+  <ui-collapsible class="kcal-details">
+    <ui-collapsible-trigger>
+      <button type="button" aria-expanded="false">
+        {t.perIngredient}
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 9l7 7 7-7"></path>
+        </svg>
+      </button>
+    </ui-collapsible-trigger>
+    <ui-collapsible-panel hidden>
+      <table>
+        <tbody>
+          {counted.map(({ item, kcal }) => (
+            <tr>
+              <th scope="row">{item.name[lang]}</th>
+              <td>
+                <span data-per-person={kcal}>{Math.round(kcal * DEFAULT_PEOPLE)}</span> kcal
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </ui-collapsible-panel>
+  </ui-collapsible>
   <p class="note">
     {t.calculated}{' '}
     <a href="https://world.openfoodfacts.org" rel="noopener">
@@ -60,3 +88,7 @@ const nutrientUnit = (key: keyof Nutrition) => (key === 'kcal' ? 'kcal' : 'g');
     .
   </p>
 </section>
+
+<script>
+  import '@ui-sdk/web/collapsible';
+</script>

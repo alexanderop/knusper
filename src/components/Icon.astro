@@ -1,0 +1,15 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+
+interface Props {
+  name: string;
+}
+const { name } = Astro.props;
+
+const icons = import.meta.glob<{ default: ImageMetadata }>('../assets/icons/*.webp', { eager: true });
+const icon = icons[`../assets/icons/${name}.webp`];
+if (!icon) throw new Error(`No icon named "${name}". Add it to scripts/make-icons.ts and run: pnpm icon:image <set>`);
+---
+
+<Image src={icon.default} alt="" width={144} height={144} loading="eager" />

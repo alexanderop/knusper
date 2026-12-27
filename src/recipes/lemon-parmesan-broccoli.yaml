@@ -45,3 +45,10 @@ steps:
       en: Toss the hot broccoli with the lemon, parmesan, and chili flakes in a bowl.
       de: Heißen Brokkoli in einer Schüssel mit Zitrone, Parmesan und Chiliflocken mischen.
     uses: [lemon, parmesan, chili]
+tips:
+  storage:
+    en: Keeps up to 5 days in the fridge.
+    de: Hält bis zu 5 Tage im Kühlschrank.
+  reheat:
+    en: Warm it in the air fryer at 175 °C.
+    de: Im Airfryer bei 175 °C aufwärmen.

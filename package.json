@@ -16,6 +16,7 @@
     "preview": "astro preview",
     "recipe:read": "node scripts/read-recipe.ts",
     "recipe:image": "node scripts/make-image.ts",
+    "icon:image": "node scripts/make-icons.ts",
     "ingredient:image": "node scripts/make-ingredient.ts",
     "ingredient:nutrition": "node scripts/find-nutrition.ts"
   },

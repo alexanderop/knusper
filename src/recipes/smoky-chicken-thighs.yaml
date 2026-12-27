@@ -39,3 +39,13 @@ steps:
       de: Hähnchen wenden. Es ist fertig, wenn die dickste Stelle innen 74 °C erreicht. Große Stücke brauchen bis zu 2 Minuten länger.
     temp: 200
     timer: 8
+tips:
+  storage:
+    en: Keeps 3 to 4 days in the fridge, in an airtight container.
+    de: Hält luftdicht verpackt 3 bis 4 Tage im Kühlschrank.
+  reheat:
+    en: Air fry at 180 °C for 2 to 3 minutes.
+    de: Im Airfryer bei 180 °C 2 bis 3 Minuten aufwärmen.
+  freeze:
+    en: Freeze for 2 to 3 months. Thaw in the fridge overnight.
+    de: 2 bis 3 Monate einfrieren. Über Nacht im Kühlschrank auftauen.

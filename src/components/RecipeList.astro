@@ -1,0 +1,31 @@
+---
+import { arrange } from '../arrange';
+import { ui, type Lang } from '../i18n';
+import type { Recipe } from '../recipes';
+import Icon from './Icon.astro';
+import RecipeTile from './RecipeTile.astro';
+
+interface Props {
+  recipes: Recipe[];
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+// Phones, tablets, and laptops show 2 to 5 tiles in a row. The script takes over for filtered lists.
+const recipes = arrange(Astro.props.recipes, ({ data }) => data.color, [2, 3, 4, 5]);
+---
+
+<ul class="recipes">
+  {recipes.map((recipe, index) => (
+    <RecipeTile recipe={recipe} lang={lang} eager={index < 4} />
+  ))}
+</ul>
+<div class="nothing" data-empty hidden>
+  <Icon name="nothing" />
+  <h2>{t.nothingFound}</h2>
+  <ui-button data-reset>
+    <button type="button" class="button">
+      {t.resetFilters}
+    </button>
+  </ui-button>
+</div>
