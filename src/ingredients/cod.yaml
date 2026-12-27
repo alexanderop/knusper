@@ -1,0 +1,5 @@
+name: { en: Cod, de: Kabeljau }
+draw: two thick raw white cod fillets without skin
+search: categories:"en:cod-fillets"
+grams: { piece: 115 }
+nutrition: { product: "3270160740611", kcal: 77, protein: 18, carbs: 0, fat: 0.6, fiber: 0 }

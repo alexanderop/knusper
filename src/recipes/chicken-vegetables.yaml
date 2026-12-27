@@ -1,0 +1,48 @@
+title: { en: Chicken with vegetables, de: Hähnchen mit Gemüse }
+summary:
+  en: Chicken and colorful vegetables cook together in one drawer. Dinner in about 20 minutes.
+  de: Hähnchen und buntes Gemüse garen zusammen in einer Schublade. Abendessen in rund 20 Minuten.
+source: { name: Low Carb Spark, url: "https://www.lowcarbspark.com/air-fryer-chicken-and-vegetables/" }
+image: ./chicken-vegetables.webp
+imagePrompt: Browned bite-size chicken breast cubes with roasted zucchini half-moons, red and yellow bell pepper pieces and red onion wedges, dusted with dried Italian herbs, in a shallow white bowl
+color: pink
+diet: meat
+servings: 4
+time: { prep: 10, cook: 12 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [12, 15], plate: upper, peoplePerDrawer: 2, basis: source }
+# The source also has broccoli, garlic powder, paprika, and chili powder. Left out to stay at five ingredients.
+ingredients:
+  - { id: chicken, item: chicken-breast, amount: 450, unit: g, name: { en: "chicken breast", de: "Hähnchenbrust" } }
+  - { id: zucchini, item: zucchini, amount: 1, unit: piece, name: { en: "medium zucchini", de: "mittelgroße Zucchini" } }
+  - { id: bell-pepper, item: bell-pepper, amount: 1, unit: piece, name: { en: "bell pepper", de: "Paprika" } }
+  - { id: onion, item: onion, amount: 1, unit: piece, name: { en: "red onion", de: "rote Zwiebel" } }
+  - { id: herbs, item: italian-herbs, amount: 2, unit: tsp, name: { en: "dried Italian herbs", de: "getrocknete italienische Kräuter" } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tbsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: salt, item: salt, amount: 1, unit: tsp, name: { en: "salt", de: "Salz" } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: "black pepper", de: "schwarzer Pfeffer" } }
+steps:
+  - title: { en: Cut everything, de: Alles schneiden }
+    text:
+      en: Cut the chicken, zucchini, bell pepper, and onion into bite-size pieces. Equal pieces are done at the same time.
+      de: Hähnchen, Zucchini, Paprika und Zwiebel in mundgerechte Stücke schneiden. Gleich große Stücke werden gleichzeitig fertig.
+    uses: [chicken, zucchini, bell-pepper, onion]
+  - title: { en: Season, de: Würzen }
+    text:
+      en: Toss everything in a bowl with the oil, herbs, salt, and pepper.
+      de: Alles in einer Schüssel mit Öl, Kräutern, Salz und Pfeffer mischen.
+    uses: [oil, herbs, salt, pepper]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the upper position. Spread everything on it in one layer, as far as it fits.
+      de: Crisper-Platte in die obere Position einsetzen. Alles möglichst in einer Lage darauf verteilen.
+    temp: 200
+    timer: 6
+  - title: { en: Shake and finish, de: Schütteln und fertig garen }
+    text:
+      en: Shake the drawer and cook again. It is done when the thickest piece of chicken reaches 74 °C inside. That can take up to 3 minutes more.
+      de: Schublade schütteln und weitergaren. Fertig ist es, wenn das dickste Stück Hähnchen innen 74 °C hat. Das kann bis zu 3 Minuten länger dauern.
+    temp: 200
+    timer: 6

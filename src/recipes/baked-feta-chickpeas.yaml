@@ -1,0 +1,54 @@
+title: { en: Baked feta with chickpeas, de: Ofen-Feta mit Kichererbsen }
+summary:
+  en: Soft feta, burst tomatoes, and chickpeas from one dish. Filling without any meat.
+  de: Weicher Feta, geplatzte Tomaten und Kichererbsen aus einer Form. Macht ganz ohne Fleisch satt.
+source: { name: Smitten Kitchen, url: "https://smittenkitchen.com/2021/02/baked-feta-with-tomatoes-and-chickpeas/" }
+image: ./baked-feta-chickpeas.webp
+imagePrompt: A small round white ceramic baking dish with a golden baked block of feta in the middle, surrounded by burst roasted cherry tomatoes and chickpeas in olive oil, sprinkled with chopped parsley
+color: sky
+diet: vegetarian
+servings: 4
+time: { prep: 10, cook: 25 }
+method: airFryer
+# The source bakes at 200 °C in the oven. The Ninja manual says to go 10 °C lower.
+temp: 190
+course: main
+ninja: { minutes: [25, 30], plate: lower, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: feta, item: feta, amount: 225, unit: g, name: { en: "feta, in one block", de: "Feta am Stück" } }
+  - { id: tomatoes, item: cherry-tomato, amount: 500, unit: g, name: { en: "cherry tomatoes", de: "Kirschtomaten" } }
+  - { id: chickpeas, item: chickpeas-canned, amount: 2, unit: can, name: { en: "chickpeas (240 g drained each)", de: "Kichererbsen (je 240 g abgetropft)" } }
+  - { id: garlic, item: garlic, amount: 4, unit: clove, name: { en: "garlic, thinly sliced", de: "Knoblauch in dünnen Scheiben" } }
+  - { id: parsley, item: parsley, amount: 2, unit: tbsp, grams: 4, name: { en: "fresh parsley, chopped", de: "frische Petersilie, gehackt" } }
+  # The source uses 8 tbsp. Two are enough to coat everything and save about 180 kcal per person.
+  - { id: oil, item: olive-oil, amount: 2, unit: tbsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: salt, item: salt, amount: 0.5, unit: tsp, name: { en: "salt", de: "Salz" } }
+  - { id: pepper, item: pepper, measure: toTaste, name: { en: "black pepper", de: "schwarzer Pfeffer" } }
+steps:
+  - title: { en: Fill the dish, de: Form füllen }
+    text:
+      en: Take an ovenproof dish that fits into the drawer. Lay the feta in the middle and the tomatoes around it. Toss the tomatoes with the oil, garlic, salt, and pepper.
+      de: Eine ofenfeste Form nehmen, die in die Schublade passt. Feta in die Mitte legen, Tomaten drumherum. Tomaten mit Öl, Knoblauch, Salz und Pfeffer mischen.
+    uses: [feta, tomatoes, garlic, oil, salt, pepper]
+  - title: { en: Bake the tomatoes, de: Tomaten backen }
+    text:
+      en: Put the crisper plate in the lower position and set the dish on it. Bake until the tomatoes get juicy.
+      de: Crisper-Platte in die untere Position einsetzen und die Form daraufstellen. Backen, bis die Tomaten Saft abgeben.
+    temp: 190
+    timer: 15
+  - title: { en: Add the chickpeas, de: Kichererbsen dazu }
+    text:
+      en: Drain and rinse the chickpeas and stir them into the tomatoes. Careful, the dish is hot. Bake until the feta gets some color, up to 5 minutes more if needed.
+      de: Kichererbsen abgießen, abspülen und unter die Tomaten rühren. Vorsicht, die Form ist heiß. Backen, bis der Feta etwas Farbe bekommt, bei Bedarf bis zu 5 Minuten länger.
+    uses: [chickpeas]
+    temp: 190
+    timer: 10
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Scatter the parsley on top. Stir the soft feta in or serve it in pieces. Bread goes well with it.
+      de: Mit Petersilie bestreuen. Den weichen Feta unterrühren oder in Stücken servieren. Dazu passt Brot.
+    uses: [parsley]
+tips:
+  swap:
+    en: Soft goat cheese works instead of feta, and thin onion slices instead of garlic. Dill, basil, or mint are good instead of parsley.
+    de: Statt Feta geht weicher Ziegenkäse, statt Knoblauch dünne Zwiebelscheiben. Statt Petersilie passen Dill, Basilikum oder Minze.

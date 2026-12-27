@@ -1,0 +1,52 @@
+title: { en: Salmon with asparagus, de: Lachs mit Spargel }
+summary:
+  en: The salmon cooks on top of the asparagus. One drawer, a quarter of an hour, done.
+  de: Der Lachs gart direkt auf dem Spargel. Eine Schublade, eine Viertelstunde, fertig.
+source: { name: Eat the Gains, url: "https://eatthegains.com/air-fryer-salmon-asparagus/" }
+image: ./salmon-asparagus.webp
+imagePrompt: Two juicy roasted salmon fillets coated with chopped dill and parsley, lying on a bed of roasted green asparagus spears, with one lemon wedge, on a white plate
+color: butter
+diet: fish
+servings: 2
+time: { prep: 5, cook: 10 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [10, 12], plate: upper, peoplePerDrawer: 2, basis: chart }
+ingredients:
+  - { id: salmon, item: salmon, amount: 2, unit: piece, name: { en: "salmon fillets (170 g each)", de: "Lachsfilets (je 170 g)" } }
+  - { id: asparagus, item: asparagus, amount: 450, unit: g, name: { en: "green asparagus", de: "grüner Spargel" } }
+  - { id: lemon, item: lemon, amount: 1.5, unit: tbsp, name: { en: "lemon juice", de: "Zitronensaft" } }
+  - { id: dill, item: dill, amount: 2, unit: tbsp, name: { en: "fresh dill, roughly chopped", de: "frischer Dill, grob gehackt" } }
+  - { id: parsley, item: parsley, amount: 2, unit: tbsp, grams: 4, name: { en: "fresh parsley, roughly chopped", de: "frische Petersilie, grob gehackt" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
+steps:
+  - title: { en: Mix the herbs, de: Kräuter mischen }
+    text:
+      en: Stir the lemon juice, oil, dill, and parsley together. Add salt and pepper.
+      de: Zitronensaft, Öl, Dill und Petersilie verrühren. Salzen und pfeffern.
+    uses: [lemon, oil, dill, parsley, salt]
+  - title: { en: Coat everything, de: Alles einreiben }
+    text:
+      en: Snap off the woody ends of the asparagus. Spread three quarters of the herb mix on the salmon and toss the asparagus in the rest.
+      de: Holzige Enden vom Spargel abbrechen. Drei Viertel der Kräutermischung auf dem Lachs verteilen und den Spargel im Rest wenden.
+    uses: [salmon, asparagus]
+  - title: { en: Load the drawer, de: Schublade füllen }
+    text:
+      en: Put the crisper plate in the upper position. Spread the asparagus on it and lay the salmon on top, with space between the fillets.
+      de: Crisper-Platte in die obere Position einsetzen. Spargel darauf verteilen und den Lachs mit etwas Abstand darauflegen.
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Cook for 10 minutes, then check. The fish is done when it flakes easily with a fork. Thick fillets need up to 2 minutes more.
+      de: 10 Minuten garen, dann nachsehen. Der Fisch ist fertig, wenn er sich leicht mit der Gabel zerteilen lässt. Dicke Filets brauchen bis zu 2 Minuten länger.
+    temp: 200
+    timer: 10
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Add a little more lemon juice if you like and eat right away.
+      de: Nach Belieben noch etwas Zitronensaft darübergeben und gleich essen.
+tips:
+  reheat:
+    en: Cooking for tomorrow? Take the salmon out 1 or 2 minutes earlier, so it stays juicy when you warm it up.
+    de: Für morgen gekocht? Den Lachs 1 bis 2 Minuten früher herausnehmen, dann bleibt er beim Aufwärmen saftig.

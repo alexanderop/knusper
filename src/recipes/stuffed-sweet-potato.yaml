@@ -1,0 +1,52 @@
+title: { en: Stuffed sweet potato, de: Süßkartoffel mit Bohnen }
+summary:
+  en: A whole soft sweet potato, filled with limey black beans and cool yogurt.
+  de: Eine ganze weiche Süßkartoffel mit schwarzen Bohnen, Limette und kühlem Joghurt.
+source: { name: Salt & Lavender, url: "https://www.saltandlavender.com/healthy-stuffed-sweet-potatoes/" }
+image: ./stuffed-sweet-potato.webp
+imagePrompt: Two whole roasted sweet potatoes cut open lengthwise with soft bright orange flesh, filled with shiny black beans and a dollop of white Greek yogurt dusted with cumin, with a lime wedge, on a white plate
+color: mint
+diet: vegetarian
+servings: 2
+time: { prep: 5, cook: 35 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [35, 45], plate: lower, peoplePerDrawer: 4, basis: chart }
+# The source also has chili powder, and avocado and herbs as toppings. Left out to stay at five ingredients.
+ingredients:
+  - { id: potatoes, item: sweet-potato, amount: 2, unit: piece, grams: 200, name: { en: "sweet potatoes (about 200 g each)", de: "Süßkartoffeln (je etwa 200 g)" } }
+  - { id: beans, item: black-beans, amount: 340, unit: g, name: { en: "canned black beans, drained", de: "schwarze Bohnen aus der Dose, abgetropft" } }
+  - { id: lime, item: lime, amount: 0.5, unit: piece, name: { en: "lime, juice only", de: "Limette, nur der Saft" } }
+  - { id: cumin, item: cumin, amount: 0.25, unit: tsp, name: { en: "ground cumin", de: "gemahlener Kreuzkümmel" } }
+  - { id: yogurt, item: greek-yogurt, measure: toTaste, name: { en: "plain Greek yogurt", de: "griechischer Naturjoghurt" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
+steps:
+  - title: { en: Pierce the potatoes, de: Kartoffeln einstechen }
+    text:
+      en: Scrub the sweet potatoes and leave the skin on. Pierce each one three times with a fork, so steam can get out.
+      de: Süßkartoffeln abbürsten und die Schale dranlassen. Jede dreimal mit einer Gabel einstechen, damit Dampf entweichen kann.
+    uses: [potatoes]
+  - title: { en: First half, de: Erste Hälfte }
+    text:
+      en: Put the crisper plate in the lower position and lay the sweet potatoes on it.
+      de: Crisper-Platte in die untere Position einsetzen und die Süßkartoffeln darauflegen.
+    temp: 200
+    timer: 18
+  - title: { en: Turn and finish, de: Wenden und fertig garen }
+    text:
+      en: Turn the sweet potatoes. They are done when a fork slides in without effort. Big ones need up to 10 minutes more.
+      de: Süßkartoffeln wenden. Sie sind fertig, wenn eine Gabel ganz leicht hineingleitet. Große brauchen bis zu 10 Minuten länger.
+    temp: 200
+    timer: 17
+  - title: { en: Mix the beans, de: Bohnen mischen }
+    text:
+      en: Rinse and drain the beans. Mix them with the lime juice, oil, cumin, salt, and pepper.
+      de: Bohnen abspülen und abtropfen lassen. Mit Limettensaft, Öl, Kreuzkümmel, Salz und Pfeffer mischen.
+    uses: [beans, lime, oil, cumin, salt]
+  - title: { en: Fill and serve, de: Füllen und servieren }
+    text:
+      en: Cut the sweet potatoes open lengthwise and press the flesh down with a spoon. Fill in the beans and put yogurt on top.
+      de: Süßkartoffeln längs aufschneiden und das Innere mit einem Löffel etwas flach drücken. Bohnen hineingeben und Joghurt daraufsetzen.
+    uses: [yogurt]

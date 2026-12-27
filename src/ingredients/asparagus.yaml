@@ -1,0 +1,4 @@
+name: { en: Green asparagus, de: Grüner Spargel }
+draw: small bundle of fresh green asparagus spears
+search: green asparagus
+nutrition: { product: "0020000126364", kcal: 22.2, protein: 2.2, carbs: 3.3, fat: 0, fiber: 1.1 }

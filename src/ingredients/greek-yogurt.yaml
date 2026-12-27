@@ -1,0 +1,5 @@
+name: { en: Greek yogurt, de: Griechischer Joghurt }
+draw: small bowl of thick white Greek yogurt with a swirl on top
+search: greek yogurt nature
+grams: { tbsp: 18 }
+nutrition: { product: "5350066700181", kcal: 105, protein: 8.2, carbs: 4.4, fat: 6.2, fiber: 0 }

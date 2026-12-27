@@ -1,0 +1,45 @@
+title: { en: Cod with a herb crust, de: Kabeljau mit Kräuterkruste }
+summary:
+  en: Lean white fish under a crunchy crust of breadcrumbs, parsley, and lemon.
+  de: Magerer weißer Fisch unter einer knusprigen Kruste aus Semmelbröseln, Petersilie und Zitrone.
+source: { name: Dinner Tonight (Texas A&M), url: "https://dinnertonight.tamu.edu/recipe/parsley-crusted-fish/" }
+image: ./herb-crusted-cod.webp
+imagePrompt: Two thick white cod fillets with a golden brown breadcrumb crust speckled with green parsley and lemon zest, one flaking open to show white fish inside, with a lemon wedge, on a white plate
+color: tomato
+diet: fish
+servings: 4
+time: { prep: 10, cook: 9 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [9, 10], plate: upper, peoplePerDrawer: 2, basis: chart }
+ingredients:
+  - { id: cod, item: cod, amount: 4, unit: piece, name: { en: "cod fillets (115 g each)", de: "Kabeljaufilets (je 115 g)" } }
+  - { id: crumbs, item: panko, amount: 80, unit: g, name: { en: "breadcrumbs or panko", de: "Semmelbrösel oder Panko" } }
+  - { id: parsley, item: parsley, amount: 1, unit: tbsp, grams: 4, name: { en: "fresh parsley, finely chopped", de: "frische Petersilie, fein gehackt" } }
+  - { id: lemon, item: lemon, amount: 2, unit: tsp, grams: 2, name: { en: "grated lemon zest", de: "abgeriebene Zitronenschale" } }
+  - { id: garlic, item: garlic, amount: 1, unit: clove, name: { en: "garlic, finely chopped", de: "Knoblauch, fein gehackt" } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tbsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: salt, item: salt, amount: 0.25, unit: tsp, name: { en: "salt", de: "Salz" } }
+  - { id: pepper, item: pepper, amount: 0.25, unit: tsp, name: { en: "black pepper", de: "schwarzer Pfeffer" } }
+steps:
+  - title: { en: Mix the crust, de: Kruste mischen }
+    text:
+      en: Mix the breadcrumbs, parsley, lemon zest, garlic, salt, and pepper on a flat plate.
+      de: Semmelbrösel, Petersilie, Zitronenschale, Knoblauch, Salz und Pfeffer auf einem flachen Teller mischen.
+    uses: [crumbs, parsley, lemon, garlic, salt, pepper]
+  - title: { en: Coat the fish, de: Fisch panieren }
+    text:
+      en: Pat the cod dry. Brush one side with the oil and press that side firmly into the crumbs.
+      de: Kabeljau trocken tupfen. Eine Seite mit dem Öl bestreichen und fest in die Brösel drücken.
+    uses: [cod, oil]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: Put the crisper plate in the upper position. Lay the fillets on it with the crust up. The fish is done when it flakes easily and reaches 63 °C inside. Thick fillets need a little longer.
+      de: Crisper-Platte in die obere Position einsetzen. Filets mit der Kruste nach oben darauflegen. Der Fisch ist fertig, wenn er sich leicht zerteilen lässt und innen 63 °C hat. Dicke Filets brauchen etwas länger.
+    temp: 200
+    timer: 9
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: Lift the fillets out with a spatula, so the crust stays on. Squeeze the rest of the lemon over them.
+      de: Filets mit einem Pfannenwender herausheben, damit die Kruste hält. Den Rest der Zitrone darüber auspressen.
