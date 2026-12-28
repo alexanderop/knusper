@@ -1,0 +1,53 @@
+title: { en: Roasted potatoes and carrots, de: Kartoffeln und Möhren }
+summary:
+  en: "Golden potato pieces and sweet roasted carrots with rosemary. The perfect side for pork tenderloin."
+  de: "Knusprige Kartoffelstücke und süße geröstete Möhren mit Rosmarin. Die passende Beilage zum Schweinefilet."
+source: { name: Ninja SL400 Quick Start Guide, url: "https://cdn.shopify.com/s/files/1/0282/2625/6999/files/SL400-Quick_Start_Guide.pdf" }
+image: ./potatoes-carrots.webp
+imagePrompt: Crispy golden roasted small potato cubes and beautifully caramelized orange carrot pieces dotted with dried rosemary and black pepper in a shallow ivory bowl
+color: lilac
+diet: vegan
+servings: 2
+time: { prep: 10, cook: 25 }
+method: airFryer
+temp: 200
+course: side
+ninja: { minutes: [25, 28], plate: lower, peoplePerDrawer: 2, basis: chart }
+ingredients:
+  - { id: potatoes, item: potato, amount: 300, unit: g, name: { en: "potatoes", de: "Kartoffeln" } }
+  - { id: carrots, item: carrot, amount: 250, unit: g, name: { en: "carrots", de: "Möhren" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: rosemary, item: rosemary, amount: 1, unit: tsp, name: { en: "dried rosemary", de: "getrockneter Rosmarin" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
+steps:
+  - title: { en: Cut the vegetables, de: Gemüse schneiden }
+    text:
+      en: "Scrub the potatoes and peel the carrots. Cut them into even pieces about 1.5 cm wide and pat them dry."
+      de: "Kartoffeln abbürsten und Möhren schälen. In gleichmäßige Stücke von etwa 1,5 cm schneiden und trocken tupfen."
+    uses: [potatoes, carrots]
+  - title: { en: Season, de: Würzen }
+    text:
+      en: "Toss the vegetables with oil, rosemary, salt, and pepper."
+      de: "Das Gemüse mit Öl, Rosmarin, Salz und Pfeffer mischen."
+    uses: [oil, rosemary, salt]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: "Put the crisper plate in the lower position. Spread the vegetables out as evenly as possible. For dinner with pork tenderloin, use zone 2 and SYNC with zone 1."
+      de: "Crisper-Platte in die untere Position einsetzen. Gemüse möglichst gleichmäßig darauf verteilen. Zum Schweinefilet die Zone 2 verwenden und mit Zone 1 per SYNC abstimmen."
+    temp: 200
+    timer: 8
+  - title: { en: Shake, de: Schütteln }
+    text:
+      en: "Shake the drawer to turn the vegetables and cook again."
+      de: "Die Schublade schütteln und das Gemüse weitergaren."
+    temp: 200
+    timer: 8
+  - title: { en: Shake and finish, de: Wenden und fertig garen }
+    text:
+      en: "Toss once more and cook until golden brown and tender. A full drawer may need up to 3 minutes more."
+      de: "Noch einmal durchschütteln und goldbraun und weich garen. Eine volle Schublade braucht eventuell bis zu 3 Minuten länger."
+    temp: 200
+    timer: 9
+protein:
+  - { item: quark, amount: 200, unit: g, diet: vegetarian, text: { en: "Herb quark as a dip", de: "Kräuterquark zum Dippen" } }
+  - { item: smoked-tofu, amount: 150, unit: g, diet: vegan, text: { en: "Roasted smoked tofu on the side", de: "Gerösteter Räuchertofu dazu" } }
