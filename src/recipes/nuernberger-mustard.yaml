@@ -1,0 +1,43 @@
+title: { en: Nuremberg sausages with mustard, de: Nürnberger mit Senf }
+summary:
+  en: "Golden, pre-cooked Nuremberg sausages with mustard. Serve with crispy potato noodles from the second drawer and optional sauerkraut."
+  de: "Goldbraune, vorgebrühte Nürnberger mit Senf. Dazu knusprige Schupfnudeln aus der zweiten Schublade und nach Wunsch Sauerkraut."
+source: { name: Ninja SL400 Quick Start Guide, url: "https://cdn.shopify.com/s/files/1/0282/2625/6999/files/SL400-Quick_Start_Guide.pdf" }
+image: ./nuernberger-mustard.webp
+imagePrompt: Golden short thin Nuremberg sausages with a dollop of mustard and a small portion of sauerkraut on an ivory plate
+color: mint
+diet: meat
+servings: 2
+time: { prep: 1, cook: 8 }
+method: airFryer
+temp: 200
+course: main
+ninja: { minutes: [8, 11], plate: upper, peoplePerDrawer: 2, basis: chart }
+ingredients:
+  - { id: sausages, item: nuernberger, amount: 200, unit: g, name: { en: "pre-cooked Nuremberg sausages", de: "vorgebrühte Nürnberger" } }
+  - { id: mustard, item: mustard, measure: toServe, name: { en: "medium mustard", de: "mittelscharfer Senf" } }
+steps:
+  - title: { en: Arrange, de: Einlegen }
+    text:
+      en: "Place the crisper plate in the upper position in zone 1. Lay the chilled, pre-cooked sausages on the plate in a single layer. No extra oil is needed."
+      de: "Crisper-Platte in Zone 1 in die obere Position einsetzen. Die gekühlten, vorgebrühten Würstchen nebeneinander darauflegen. Zusätzliches Öl ist nicht nötig."
+    uses: [sausages]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: "Set AIR FRY to 200 °C. For dinner with potato noodles use zone 2 at 180 °C and press SYNC."
+      de: "AIR FRY auf 200 °C einstellen. Für Schupfnudeln die zweite Schublade bei 180 °C verwenden und SYNC drücken."
+    temp: 200
+    timer: 4
+  - title: { en: Turn and finish, de: Wenden und fertig garen }
+    text:
+      en: "Turn and continue cooking until evenly browned. Check the centre with a thermometer: heat to at least 70 °C for 2 minutes. Allow up to 3 minutes more or continue if needed. Follow the packaging if it gives different heating instructions; this recipe is for pre-cooked sausages, not raw ones."
+      de: "Würstchen wenden und gleichmäßig bräunen. Mit einem Thermometer im Kern prüfen: mindestens 70 °C für 2 Minuten. Bei Bedarf bis zu 3 Minuten länger garen oder weitergaren. Abweichende Hinweise auf der Packung beachten; das Rezept ist für vorgebrühte und nicht für rohe Würstchen."
+    temp: 200
+    timer: 4
+  - title: { en: Serve, de: Servieren }
+    text:
+      en: "Serve the sausages with mustard and crispy potato noodles. Add ready-to-eat sauerkraut if you like."
+      de: "Die Nürnberger mit Senf und knusprigen Schupfnudeln servieren. Nach Wunsch verzehrfertiges Sauerkraut dazugeben."
+    uses: [mustard]
+protein:
+  - { item: quark, amount: 200, unit: g, diet: vegetarian, text: { en: "Herb quark on the side", de: "Kräuterquark als Beilage" } }

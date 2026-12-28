@@ -1,0 +1,4 @@
+name: { en: Potato noodles, de: Schupfnudeln }
+draw: a small pile of pale tapered fresh German potato noodles
+search: Schupfnudeln
+nutrition: { product: "9010437050531", kcal: 148, protein: 3, carbs: 30, fat: 1.2, fiber: 2.4 }
