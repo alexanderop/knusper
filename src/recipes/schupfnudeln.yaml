@@ -1,0 +1,39 @@
+title: { en: Crispy potato noodles, de: Knusprige Schupfnudeln }
+summary:
+  en: "Golden potato noodles with a crisp crust and soft centre. Serve with Nuremberg sausages and mustard or sauerkraut."
+  de: "Goldbraune Schupfnudeln mit knuspriger Kruste und weichem Kern. Dazu Nürnberger mit Senf oder Sauerkraut."
+source: { name: Küchenstübchen, url: "https://kuechenstuebchen.de/schupfnudeln-aus-der-heissluftfritteuse-schnell-knusprig/" }
+image: ./schupfnudeln.webp
+imagePrompt: Crispy golden brown tapered German potato noodles in a shallow ivory bowl
+color: lilac
+diet: vegetarian
+servings: 4
+time: { prep: 10, cook: 10 }
+method: airFryer
+temp: 180
+course: side
+ninja: { minutes: [10, 15], plate: lower, peoplePerDrawer: 2, basis: source }
+ingredients:
+  - { id: noodles, item: schupfnudeln, amount: 500, unit: g, name: { en: "fresh or thawed potato noodles", de: "frische oder aufgetaute Schupfnudeln" } }
+  - { id: oil, item: olive-oil, amount: 1, unit: tbsp, name: { en: "olive oil", de: "Olivenöl" } }
+steps:
+  - title: { en: Coat with oil, de: Mit Öl mischen }
+    text:
+      en: "Toss the potato noodles with oil in a bowl."
+      de: "Schupfnudeln in einer Schüssel mit dem Öl vermischen."
+    uses: [noodles, oil]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: "Put the crisper plate in the lower position. Spread the potato noodles out in a single layer. Cook at 180 °C; for dinner with Nuremberg sausages set the other drawer to 200 °C and use SYNC."
+      de: "Crisper-Platte in die untere Position einsetzen. Die Schupfnudeln nebeneinander verteilen. Bei 180 °C garen; zu Nürnbergern die andere Schublade auf 200 °C einstellen und SYNC verwenden."
+    temp: 180
+    timer: 5
+  - title: { en: Shake and finish, de: Schütteln und fertig garen }
+    text:
+      en: "Shake the drawer. Cook until golden on the outside and hot inside. If necessary, add up to 5 minutes."
+      de: "Die Schublade schütteln. Weitergaren, bis die Schupfnudeln außen goldbraun und innen heiß sind. Bei Bedarf bis zu 5 Minuten länger garen."
+    temp: 180
+    timer: 5
+protein:
+  - { item: quark, amount: 200, unit: g, diet: vegetarian, text: { en: "Herb quark as a dip", de: "Kräuterquark zum Dippen" } }
+  - { item: egg, amount: 2, unit: piece, diet: vegetarian, text: { en: "Two fried eggs on the side", de: "Zwei Spiegeleier dazu" } }
