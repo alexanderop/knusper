@@ -1,0 +1,75 @@
+title: { en: Penne with ground turkey, de: Penne mit Putenhack }
+summary:
+  en: The penne cook right in the tomato and basil sauce. Parmesan and cherry tomatoes go on top for the last ten minutes.
+  de: Die Penne garen direkt in der Tomatensauce mit Basilikum. Für die letzten zehn Minuten kommen Parmesan und Cherrytomaten obendrauf.
+source: { name: Heissluftfritteuse-Rezepte, url: "https://www.youtube.com/watch?v=umkfC9ZZnKg" }
+image: ./turkey-penne.webp
+imagePrompt: "A generous serving of ridged penne coated in red tomato and basil sauce with lots of browned crumbled ground turkey, melted Parmesan and roasted cherry tomato halves on a shallow turquoise ceramic plate"
+color: lilac
+diet: meat
+# The video shows one batch with no serving count. Prep follows the visible hands-on footage.
+servings: 3
+time: { prep: 3, cook: 32 }
+method: airFryer
+temp: 180
+course: main
+ninja: { minutes: [32, 35], plate: upper, peoplePerDrawer: 3, basis: source }
+ingredients:
+  - { id: turkey, item: ground-turkey, amount: 400, unit: g, name: { en: ground turkey, de: Putenhackfleisch } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: salt, de: Salz } }
+  - { id: pepper, item: pepper, measure: toTaste, name: { en: black pepper, de: schwarzer Pfeffer } }
+  - { id: paprika, item: paprika, measure: toTaste, name: { en: sweet paprika, de: Paprikapulver edelsüß } }
+  - { id: garlic, item: garlic-powder, measure: toTaste, name: { en: garlic powder, de: Knoblauchpulver } }
+  - { id: sauce, item: tomato-basil-sauce, amount: 200, unit: g, name: { en: tomato and basil sauce, de: Tomatensauce mit Basilikum } }
+  - { id: water, item: water, amount: 150, unit: ml, name: { en: warm water, de: warmes Wasser } }
+  - { id: pasta, item: penne, amount: 200, unit: g, name: { en: dry penne, de: ungekochte Penne } }
+  - { id: cheese, item: parmesan, measure: toTaste, name: { en: Parmesan, de: Parmesan } }
+  - { id: tomatoes, item: cherry-tomato, amount: 150, unit: g, name: { en: cherry tomatoes, de: Cherrytomaten } }
+steps:
+  - title: { en: Season the turkey, de: Hack würzen }
+    text:
+      en: "Break up the turkey in an ovenproof dish that fits the drawer. Mix in the salt, pepper, paprika and garlic powder."
+      de: "Putenhack in einer ofenfesten Form zerteilen, die in die Schublade passt. Salz, Pfeffer, Paprikapulver und Knoblauchpulver untermischen."
+    uses: [turkey, salt, pepper, paprika, garlic]
+  - title: { en: Thin the sauce, de: Sauce anrühren }
+    text:
+      en: Stir the warm water into the tomato and basil sauce.
+      de: Die Tomatensauce mit dem warmen Wasser verrühren.
+    uses: [sauce, water]
+  - title: { en: Brown the turkey, de: Hack anbraten }
+    text:
+      en: Set the dish on the crisper plate in the upper position and air fry the turkey.
+      de: Die Form auf die Crisper-Platte in der oberen Position stellen und das Hack anbraten.
+    temp: 200
+    timer: 10
+  - title: { en: Add the penne, de: Penne dazugeben }
+    text:
+      en: "Break up any large clumps of turkey. Stir in the dry penne and sauce, pressing the pasta down into the liquid."
+      de: "Größere Hackstücke zerteilen. Ungekochte Penne und Sauce unterrühren, dann die Nudeln in die Flüssigkeit drücken."
+    uses: [pasta]
+  - title: { en: Cook the pasta, de: Nudeln garen }
+    text:
+      en: Lower the temperature and cook the penne in the sauce.
+      de: Temperatur senken und die Penne in der Sauce garen.
+    temp: 180
+    timer: 12
+  - title: { en: Stir, de: Umrühren }
+    text:
+      en: Stir thoroughly so the penne on top get another coating of sauce.
+      de: "Gründlich umrühren, damit auch die oberen Penne wieder mit Sauce bedeckt sind."
+  - title: { en: Grate the Parmesan, de: Parmesan reiben }
+    text:
+      en: Finely grate the Parmesan over the pasta.
+      de: Parmesan fein über die Nudeln reiben.
+    uses: [cheese]
+  - title: { en: Add the tomatoes, de: Tomaten darauflegen }
+    text:
+      en: Halve the cherry tomatoes and arrange them cut side down on the cheese.
+      de: Cherrytomaten halbieren und mit der Schnittfläche nach unten auf den Käse legen.
+    uses: [tomatoes]
+  - title: { en: Finish cooking, de: Fertig garen }
+    text:
+      en: "Cook for 10 minutes. Check that the turkey has reached 74 °C at the centre, then taste a penne. If still firm, cook for up to 3 minutes longer."
+      de: "10 Minuten weitergaren. Prüfen, ob das Putenhack im Kern 74 °C erreicht hat, dann eine Nudel probieren. Ist sie noch zu fest, bis zu 3 Minuten länger garen."
+    temp: 180
+    timer: 10
