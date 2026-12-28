@@ -1,0 +1,6 @@
+name: { en: Rosemary, de: Rosmarin }
+draw: small bowl of dried rosemary needles with a rosemary sprig
+pantry: spices
+search: categories:"en:rosemary"
+grams: { tsp: 1.2 }
+nutrition: { product: "03011249", kcal: 328, protein: 4.9, carbs: 21.5, fat: 15.2, fiber: 42.6 }

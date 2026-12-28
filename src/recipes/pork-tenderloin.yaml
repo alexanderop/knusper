@@ -1,0 +1,49 @@
+title: { en: Pork tenderloin, de: Schweinefilet }
+summary:
+  en: "Lean pork with a golden paprika crust. Serve with roasted potatoes and carrots from the second drawer."
+  de: "Mageres Schweinefilet mit würziger Paprikakruste. Dazu Kartoffeln und Möhren aus der zweiten Schublade."
+source: { name: Ninja SL400 Quick Start Guide, url: "https://cdn.shopify.com/s/files/1/0282/2625/6999/files/SL400-Quick_Start_Guide.pdf" }
+image: ./pork-tenderloin.webp
+imagePrompt: Golden-brown roasted pork tenderloin sliced into thick medallions with a paprika and garlic crust on a shallow cream ceramic plate
+color: mint
+diet: meat
+servings: 2
+time: { prep: 10, cook: 22, rest: 5 }
+method: airFryer
+temp: 190
+course: main
+ninja: { minutes: [22, 27], plate: lower, peoplePerDrawer: 4, basis: chart }
+ingredients:
+  - { id: pork, item: pork-tenderloin, amount: 400, unit: g, name: { en: "whole pork tenderloin", de: "Schweinefilet am Stück" } }
+  - { id: oil, item: olive-oil, amount: 2, unit: tsp, name: { en: "olive oil", de: "Olivenöl" } }
+  - { id: paprika, item: paprika, amount: 1, unit: tsp, name: { en: "paprika", de: "Paprikapulver" } }
+  - { id: garlic, item: garlic-powder, amount: 0.5, unit: tsp, name: { en: "garlic powder", de: "Knoblauchpulver" } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: "salt and pepper", de: "Salz und Pfeffer" } }
+steps:
+  - title: { en: Trim and dry, de: Parieren und trocknen }
+    text:
+      en: "Trim the silver skin with a sharp knife. Pat the meat dry with kitchen paper. Do not wash raw meat. Keep it separate from the vegetables."
+      de: "Silberhaut mit einem scharfen Messer entfernen. Fleisch mit Küchenpapier trocken tupfen. Rohes Fleisch nicht abwaschen und vom Gemüse getrennt halten."
+    uses: [pork]
+  - title: { en: Season, de: Würzen }
+    text:
+      en: "Rub the whole tenderloin with oil, paprika, garlic powder, salt, and pepper."
+      de: "Das Filet am Stück mit Öl, Paprikapulver, Knoblauchpulver, Salz und Pfeffer einreiben."
+    uses: [oil, paprika, garlic, salt]
+  - title: { en: Air fry, de: Garen }
+    text:
+      en: "Put the crisper plate in the lower position in zone 1. Lay the whole tenderloin on the plate and cook at 190 °C. For dinner with potatoes and carrots, use the other drawer at 200 °C and SYNC."
+      de: "Crisper-Platte in Zone 1 in die untere Position einsetzen. Das Filet am Stück darauflegen und bei 190 °C garen. Für Kartoffeln und Möhren die zweite Schublade bei 200 °C mit SYNC verwenden."
+    temp: 190
+    timer: 11
+  - title: { en: Turn and finish, de: Wenden und fertig garen }
+    text:
+      en: "Turn the tenderloin and continue cooking. Check the centre of the thickest part with a meat thermometer: it must reach at least 70 °C for 2 minutes. Depending on thickness, allow 5 more minutes and continue if necessary. Temperature matters more than time."
+      de: "Filet wenden und weitergaren. Mit dem Fleischthermometer an der dicksten Stelle prüfen: Mindestens 70 °C im Kern für 2 Minuten. Je nach Dicke bis zu 5 Minuten länger garen und bei Bedarf weitergaren. Entscheidend ist die Kerntemperatur."
+    temp: 190
+    timer: 11
+  - title: { en: Rest and slice, de: Ruhen lassen und schneiden }
+    text:
+      en: "Rest the cooked meat for 5 minutes before cutting it into thick slices. Serve with the vegetables."
+      de: "Das gegarte Fleisch 5 Minuten ruhen lassen und in dicke Scheiben schneiden. Mit dem Gemüse servieren."
+    timer: 5
