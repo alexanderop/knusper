@@ -1,0 +1,51 @@
+title: { en: Sausage gnocchi with broccoli, de: Bratwurst-Gnocchi mit Brokkoli }
+summary:
+  en: Golden potato gnocchi and browned Nuremberg sausages with crisp broccoli and lemon. No added oil is needed.
+  de: Goldbraune Gnocchi mit Nürnberger Würstchen, knackigem Brokkoli und einem Spritzer Zitrone. Kein zusätzliches Öl nötig.
+source: { name: Instant Pot (adapted), url: "https://instantpot.com/blogs/recipes/air-fried-sausage-and-broccoli-gnocchi" }
+image: ./sausage-gnocchi.webp
+imagePrompt: A generous shallow ivory ceramic plate of crispy golden ridged oval potato gnocchi mixed with small browned pieces of short Nuremberg pork sausages and vivid fresh roasted green broccoli florets, lightly glossy from the sausage fat, a lemon wedge on the plate and speckled black pepper
+color: sky
+diet: meat
+# Our adaptation of the one-drawer source for two larger portions with pre-cooked Nuremberg sausages.
+servings: 2
+time: { prep: 15, cook: 15 }
+method: airFryer
+temp: 195
+course: main
+ninja: { minutes: [15, 15], plate: upper, peoplePerDrawer: 1, basis: source }
+ingredients:
+  - { id: gnocchi, item: gnocchi, amount: 400, unit: g, name: { en: fresh potato gnocchi, de: frische Kartoffel-Gnocchi } }
+  - { id: sausage, item: nuernberger, amount: 300, unit: g, name: { en: pre-cooked Nuremberg sausages, de: vorgebrühte Nürnberger } }
+  - { id: broccoli, item: broccoli, amount: 500, unit: g, name: { en: broccoli florets, de: Brokkoliröschen } }
+  - { id: garlic, item: garlic, amount: 2, unit: clove, name: { en: garlic, de: Knoblauch } }
+  - { id: pepper, item: pepper, measure: toTaste, name: { en: black pepper, de: schwarzer Pfeffer } }
+  - { id: lemon, item: lemon, amount: 2, unit: tsp, name: { en: lemon juice, de: Zitronensaft } }
+steps:
+  - title: { en: Cut the sausages, de: Würstchen schneiden }
+    text:
+      en: Cut the pre-cooked sausages into bite-sized pieces.
+      de: Die vorgebrühten Würstchen in mundgerechte Stücke schneiden.
+    uses: [sausage]
+  - title: { en: Mix the ingredients, de: Zutaten mischen }
+    text:
+      en: Cut the broccoli into small florets. Mix with the uncooked fresh gnocchi, sausage pieces and minced garlic, then season with pepper. No extra oil is needed as the sausage releases fat.
+      de: Brokkoli in kleine Röschen teilen. Mit den frischen ungekochten Gnocchi, den Wurststücken und fein gehacktem Knoblauch mischen; mit Pfeffer würzen. Die Würstchen geben beim Garen Fett ab.
+    uses: [broccoli, gnocchi, garlic, pepper]
+  - title: { en: Start cooking, de: Airfryer starten }
+    text:
+      en: Set the crisper plates in the upper position. Divide the mixture between drawers as needed and spread it loosely. Select AIR FRY at 195 °C for 15 minutes; use MATCH for two drawers.
+      de: Die Crisper-Platten in die obere Position einsetzen. Die Mischung bei Bedarf auf beide Schubladen verteilen und locker ausbreiten. AIR FRY auf 195 °C und 15 Minuten einstellen; bei zwei Schubladen MATCH verwenden.
+    temp: 195
+    timer: 7
+  - title: { en: Shake and finish, de: Schütteln und fertig garen }
+    text:
+      en: Shake well to distribute the rendered fat. Continue until the gnocchi are golden and the broccoli is crisp. Check the centre of the sausage with a thermometer; it must reach at least 70 °C for 2 minutes. Cook longer if necessary and follow the package instructions.
+      de: Kräftig schütteln, damit sich das ausgetretene Fett verteilt. Weitergaren, bis die Gnocchi goldbraun und der Brokkoli knusprig ist. Würstchen im Kern mit einem Thermometer prüfen; mindestens 70 °C für 2 Minuten erreichen. Bei Bedarf weitergaren und die Hinweise auf der Packung beachten.
+    temp: 195
+    timer: 8
+  - title: { en: Add lemon, de: Mit Zitrone servieren }
+    text:
+      en: Drizzle lemon juice over the hot mixture and serve immediately.
+      de: Die heiße Mischung mit Zitronensaft beträufeln und sofort servieren.
+    uses: [lemon]

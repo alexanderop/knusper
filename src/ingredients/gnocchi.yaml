@@ -1,0 +1,5 @@
+name: { en: Potato gnocchi, de: Kartoffel-Gnocchi }
+draw: a small pile of fresh uncooked pale golden potato gnocchi with oval ridged shapes
+search: Henglein Gnocchi
+# Current product label from GLOBUS: https://produkte.globus.de/nudeln-reis-konserven/frische-teigwaren/4001163134218/kartoffel-gnocchi
+nutrition: { product: "4001163134218", kcal: 133, protein: 2.6, carbs: 27, fat: 1.1, fiber: 2.1 }
