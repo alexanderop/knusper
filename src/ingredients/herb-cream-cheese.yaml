@@ -1,0 +1,5 @@
+name: { en: Herb cream cheese, de: Kräuterfrischkäse }
+draw: small ceramic bowl of smooth white cream cheese speckled with chopped green herbs
+search: Kräuterfrischkäse
+grams: { tbsp: 15 }
+nutrition: { product: "4311501641439", kcal: 241, protein: 4.5, carbs: 3.5, fat: 23, fiber: 0 }

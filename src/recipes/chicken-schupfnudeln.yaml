@@ -1,0 +1,62 @@
+title: { en: Creamy chicken with potato noodles, de: Cremige Schupfnudeln mit Hähnchen }
+summary:
+  en: Golden potato noodles and tender chicken in a creamy herb sauce with peas and carrots. All in one pan.
+  de: Goldbraune Schupfnudeln und zartes Hähnchen in einer cremigen Kräutersauce mit Erbsen und Möhren. Alles aus einer Pfanne.
+source: { name: Gaumenfreundin, url: "https://www.gaumenfreundin.de/schupfnudelpfanne/" }
+image: ./chicken-schupfnudeln.webp
+imagePrompt: "A shallow ivory bowl of golden browned tapered German potato noodles, pieces of golden chicken breast, green peas, orange diced carrots and a light creamy herb sauce with chopped parsley"
+color: mint
+diet: meat
+servings: 4
+time: { prep: 5, cook: 15 }
+method: stove
+course: main
+ingredients:
+  - { id: chicken, item: chicken-breast, amount: 400, unit: g, name: { en: chicken breast, de: Hähnchenbrust } }
+  - { id: oil-chicken, item: olive-oil, amount: 1, unit: tbsp, name: { en: olive oil for chicken, de: Olivenöl für das Hähnchen } }
+  - { id: salt, item: salt, measure: toTaste, name: { en: salt and pepper, de: Salz und Pfeffer } }
+  - { id: noodles, item: schupfnudeln, amount: 500, unit: g, name: { en: chilled potato noodles, de: Schupfnudeln aus dem Kühlregal } }
+  - { id: oil-noodles, item: olive-oil, amount: 1, unit: tbsp, name: { en: olive oil for noodles, de: Olivenöl für die Schupfnudeln } }
+  - { id: broth, item: vegetable-broth, amount: 300, unit: ml, name: { en: vegetable broth, de: Gemüsebrühe } }
+  - { id: cheese, item: herb-cream-cheese, amount: 3, unit: tbsp, name: { en: herb cream cheese, de: Kräuterfrischkäse } }
+  - { id: vegetables, item: peas-carrots, amount: 300, unit: g, name: { en: frozen peas and carrots, de: TK-Erbsen und Möhren } }
+  - { id: parsley, item: parsley, amount: 1, unit: tbsp, grams: 1.5, name: { en: chopped parsley, de: gehackte Petersilie } }
+steps:
+  - title: { en: Prepare chicken, de: Hähnchen vorbereiten }
+    text:
+      en: Cut the chicken into small even pieces and season with salt and pepper.
+      de: Hähnchen in gleich große kleine Stücke schneiden und mit Salz und Pfeffer würzen.
+    uses: [chicken, salt]
+  - title: { en: Brown the chicken, de: Hähnchen anbraten }
+    text:
+      en: "Heat the oil in a large pan and fry the chicken all around. When it reaches 74 °C in the centre, transfer it to a clean bowl."
+      de: "Das Öl in einer großen Pfanne erhitzen und das Hähnchen von allen Seiten braten. Sobald es im Kern 74 °C erreicht hat, in eine saubere Schüssel geben."
+    uses: [oil-chicken]
+    timer: 5
+  - title: { en: Fry the noodles, de: Schupfnudeln braten }
+    text:
+      en: Heat the remaining oil in the same pan and fry the potato noodles until golden. Set them aside with the chicken.
+      de: Das restliche Öl in derselben Pfanne erhitzen und die Schupfnudeln goldbraun braten. Zum Hähnchen in die Schüssel geben.
+    uses: [noodles, oil-noodles]
+    timer: 5
+  - title: { en: Make the sauce, de: Sauce anrühren }
+    text:
+      en: Pour the broth into the pan and whisk in the cream cheese until smooth.
+      de: Brühe in die Pfanne gießen und den Frischkäse glatt einrühren.
+    uses: [broth, cheese]
+  - title: { en: Simmer the vegetables, de: Gemüse köcheln lassen }
+    text:
+      en: "Stir the frozen vegetables and parsley into the sauce, bring to a boil and simmer over medium heat until cooked through. Allow longer if the vegetable packaging requires it."
+      de: "TK-Gemüse und Petersilie in die Sauce rühren, aufkochen und bei mittlerer Hitze köcheln lassen, bis das Gemüse gar ist. Falls auf der Packung eine längere Garzeit steht, entsprechend weitergaren."
+    uses: [vegetables, parsley]
+    timer: 5
+  - title: { en: Combine and serve, de: Alles zusammenführen }
+    text:
+      en: "Return the chicken and noodles to the pan, toss in the sauce and heat through. Season to taste."
+      de: "Hähnchen und Schupfnudeln zurück in die Pfanne geben, in der Sauce wenden und vollständig erhitzen. Abschmecken und servieren."
+tips:
+  swap:
+    en: Try broccoli or cauliflower instead of peas and carrots.
+    de: Statt Erbsen und Möhren passen auch Brokkoli oder Blumenkohl.
+protein:
+  - { item: chicken-breast, amount: 100, unit: g, diet: meat, text: { en: Add more chicken breast to the pan, de: Mehr Hähnchenbrust in die Pfanne geben } }
