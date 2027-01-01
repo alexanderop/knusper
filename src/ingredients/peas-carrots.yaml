@@ -1,0 +1,4 @@
+name: { en: Peas and carrots, de: Erbsen und Möhren }
+draw: small pile of green peas mixed with orange diced carrots
+search: frozen peas carrots
+nutrition: { product: "3083680049528", kcal: 57, protein: 4, carbs: 6.5, fat: 0.6, fiber: 4.7 }

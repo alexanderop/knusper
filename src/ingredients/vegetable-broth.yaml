@@ -1,0 +1,7 @@
+name: { en: Vegetable broth, de: Gemüsebrühe }
+draw: small transparent glass jug of clear golden vegetable broth
+search: vegetable broth
+pantry: dry
+grams: { ml: 1 }
+per: 100 ml
+nutrition: { product: "0078742151496", kcal: 4.2, protein: 0, carbs: 0.8, fat: 0, fiber: 0 }
